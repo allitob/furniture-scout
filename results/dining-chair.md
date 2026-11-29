@@ -1,6 +1,6 @@
 # Dining chairs
 
-Updated 2026-11-28 16:25 UTC · 142 listings · 0 kr–50.000 kr per piece
+Updated 2026-11-29 16:32 UTC · 142 listings · 0 kr–50.000 kr per piece
 
 [← all categories](../results.md)
 
@@ -611,6 +611,17 @@ Updated 2026-11-28 16:25 UTC · 142 listings · 0 kr–50.000 kr per piece
 
 ---
 
+**5/10** · **30.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/4-grair-stolar-ur-ilvu/5308866/"><img src="https://img.bland.is/album/img/159703/m/20261128222443_0.jpg" width="320"></a>
+
+[4 gráir stólar úr Ilvu](https://bland.is/til-solu/heimilid/stofa/4-grair-stolar-ur-ilvu/5308866/)  
+<sub>Bland (notað)</sub>
+
+<sub>The chair has an upholstered seat and back, but features metal legs and lacks the wooden elements and curved design typical of mid-century Scandinavian style.</sub>
+
+---
+
 **5/10** · **30.320 kr <sub>was 37.900 kr</sub>**
 
 <a href="https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/"><img src="https://modern.is/wp-content/uploads/2020/08/Arper-Aava4leg-300x300.jpg" width="320"></a>
@@ -652,16 +663,5 @@ Updated 2026-11-28 16:25 UTC · 142 listings · 0 kr–50.000 kr per piece
 <sub>ILVA</sub>
 
 <sub>The candidate chair features a solid wood frame with tapered legs and a curved back, but its black color and faux leather seat deviate from the warm, light-toned and fabric-upholstered style of the references.</sub>
-
----
-
-**5/10** · **31.920 kr <sub>was 39.900 kr</sub>**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=BASTIA-Bordstofustoll-flettad-svartlakkadir-beykifaetur"><img src="https://www.ilva.is/library/Images/Products/V011273.jpg?proc=366x366" width="320"></a>
-
-[BASTIA Borðstofustóll fléttað/svartlakkaðir beykifætur](https://www.ilva.is/stok-vara/?ProductName=BASTIA-Bordstofustoll-flettad-svartlakkadir-beykifaetur)  
-<sub>ILVA</sub>
-
-<sub>The chair has a mid-century Scandinavian look with a solid wood frame and a warm tone, but the woven seat differs from the upholstered style desired.</sub>
 
 ---

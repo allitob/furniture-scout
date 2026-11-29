@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-11-28 16:25 UTC · 418 listings · 0 kr–400.000 kr
+Updated 2026-11-29 16:32 UTC · 406 listings · 0 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -116,7 +116,7 @@ Updated 2026-11-28 16:25 UTC · 418 listings · 0 kr–400.000 kr
 
 ---
 
-**8/10** · **169.900 kr**
+**8/10** · **169.900 kr** · uppselt
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=CANTON-Tungusofi-haegri-hvitur-med-16-cm-keilulaga-eikarfotum"><img src="https://www.ilva.is/library/Images/Products/V014328.jpg?proc=366x366" width="320"></a>
 
@@ -303,17 +303,6 @@ Updated 2026-11-28 16:25 UTC · 418 listings · 0 kr–400.000 kr
 
 ---
 
-**8/10** · **351.920 kr**
-
-<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/zola-sofi/"><img src="https://modern.is/wp-content/uploads/2025/08/img-1565-1-300x300.jpg" width="320"></a>
-
-[Zola sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/zola-sofi/)  
-<sub>Módern</sub>
-
-<sub>The candidate sofa is in a light neutral color with a soft woven fabric, featuring a relaxed design with plush cushions, rounded arms, and a clean, simple silhouette similar to the references.</sub>
-
----
-
 **8/10** · **367.493 kr <sub>was 391.992 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/nelson-hornsofi-vinstri-hevre-beige-bb/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/01/104835098002-Nelson-hornsofi-haegri-Hevre-beige-Bb-1-copy.webp" width="320"></a>
@@ -432,17 +421,6 @@ Updated 2026-11-28 16:25 UTC · 418 listings · 0 kr–400.000 kr
 <sub>ILVA</sub>
 
 <sub>The sofa has a light cream color and simple lines, matching the overall aesthetic. However, it lacks relaxed, plush cushions and features slightly more angular arms, which differ from the target's soft, rounded style.</sub>
-
----
-
-**7/10** · **169.900 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=CANTON-Tungusofi-vinstri-hvitur-med-16-cm-keilulaga-eikarfotum"><img src="https://www.ilva.is/library/Images/Products/V014327.jpg?proc=366x366" width="320"></a>
-
-[CANTON Tungusófi vinstri hvítur með 16 cm keilulaga eikarfótum](https://www.ilva.is/stok-vara/?ProductName=CANTON-Tungusofi-vinstri-hvitur-med-16-cm-keilulaga-eikarfotum)  
-<sub>ILVA</sub>
-
-<sub>The candidate sofa is light cream in color and fits the L-shaped corner style with simple lines, but lacks the plush cushions and soft, rounded arms of the reference.</sub>
 
 ---
 
@@ -655,7 +633,7 @@ Updated 2026-11-28 16:25 UTC · 418 listings · 0 kr–400.000 kr
 
 ---
 
-**6/10** · **6.000 kr** · 🆕
+**6/10** · **6.000 kr**
 
 <a href="https://bland.is/til-solu/heimilid/stofa/2ja-og-3ja-saeta-sofi/5308637/"><img src="https://img.bland.is/album/img/365474/m/20261128113839_0.jpg" width="320"></a>
 
@@ -663,5 +641,27 @@ Updated 2026-11-28 16:25 UTC · 418 listings · 0 kr–400.000 kr
 <sub>Bland (notað)</sub>
 
 <sub>The candidate sofa has a light fabric and simple lines, but lacks the desired L-shape and low, deep proportions.</sub>
+
+---
+
+**6/10** · **25.000 kr**
+
+<a href="https://bland.is/til-solu/heimilid/stofa/sofabed-150x230cm-/5305997/"><img src="https://img.bland.is/album/img/427317/m/20261116145741_0.jpg" width="320"></a>
+
+[Sofabed 150x230cm .](https://bland.is/til-solu/heimilid/stofa/sofabed-150x230cm-/5305997/)  
+<sub>Bland (notað)</sub>
+
+<sub>The sofa has simple lines, is an L-shaped corner, and has short, likely wooden legs, but the color is darker than desired and lacks the plushness of the reference.</sub>
+
+---
+
+**6/10** · **35.992 kr**
+
+<a href="https://jysk.is/stok-vara/SKIBBY-sofaeining-midja-sandlitud/"><img src="https://jysk.is/library/Images/products/P013091.jpg?proc=366x366" width="320"></a>
+
+[SKIBBY sófaeining miðja sandlituð](https://jysk.is/stok-vara/SKIBBY-sofaeining-midja-sandlitud/)  
+<sub>JYSK</sub>
+
+<sub>The color and fabric are suitable, but the blocky style and lack of cushioned look do not fully match the relaxed aesthetic.</sub>
 
 ---
