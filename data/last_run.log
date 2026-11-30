@@ -1,33 +1,36 @@
-Epal: 9595 products in catalog
-Snúran: 766 products in catalog
-Bland: 618 listings scanned
-Húsgagnahöllin: 111 matching products
+Epal: 9589 products in catalog
+Snúran: 719 products in catalog
+Bland: failed https://bland.is/solutorg/heimilid/stofa-sofi/?categoryId=29: HTTPSConnectionPool(host='bland.is', port=443): Max retries exceeded with url: /solutorg/heimilid/stofa-sofi/?categoryId=29 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bland.is', port=443) at 0x7c3572c56c90>, 'Connection to bland.is timed out. (connect timeout=30)'))
+Bland: failed https://bland.is/solutorg/heimilid/eldhus-badherbergi/?categoryId=30: HTTPSConnectionPool(host='bland.is', port=443): Max retries exceeded with url: /solutorg/heimilid/eldhus-badherbergi/?categoryId=30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bland.is', port=443) at 0x7c357309d550>, 'Connection to bland.is timed out. (connect timeout=30)'))
+Bland: failed https://bland.is/solutorg/heimilid/antik-husgogn/?categoryId=114: HTTPSConnectionPool(host='bland.is', port=443): Max retries exceeded with url: /solutorg/heimilid/antik-husgogn/?categoryId=114 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bland.is', port=443) at 0x7c357309e2a0>, 'Connection to bland.is timed out. (connect timeout=30)'))
+Bland: 0 listings scanned
+Húsgagnahöllin: 107 matching products
 Módern: 46 listings parsed from HTML
 Línan: 36 listings parsed from HTML
-ILVA: 87 listings parsed from HTML
+ILVA: 86 listings parsed from HTML
 JYSK: 62 listings parsed from HTML
-[dining-table] 259 candidates within budget (from 11321 listings)
-[dining-table] Opened 94 listing pages for details
-[dining-table] 110 pass price/size filters
-[dining-table] Scored 2 listings with gpt-4o
+[dining-table] 226 candidates within budget (from 10645 listings)
+[dining-table] Opened 85 listing pages for details
+[dining-table] 85 pass price/size filters
+[dining-table] Scored 0 listings with gpt-4o
 [dining-table] Notify: 0 new strong matches
-Húsgagnahöllin: 68 matching products
-Módern: 75 listings parsed from HTML
+Húsgagnahöllin: 66 matching products
+Módern: 76 listings parsed from HTML
 Línan: 33 listings parsed from HTML
 ILVA: 79 listings parsed from HTML
 JYSK: 120 listings parsed from HTML
-[dining-chair] 235 candidates within budget (from 11354 listings)
-[dining-chair] Opened 2 listing pages for details
-[dining-chair] 235 pass price/size filters
-[dining-chair] Scored 2 listings with gpt-4o
+[dining-chair] 202 candidates within budget (from 10682 listings)
+[dining-chair] Opened 0 listing pages for details
+[dining-chair] 202 pass price/size filters
+[dining-chair] Scored 0 listings with gpt-4o
 [dining-chair] Notify: 0 new strong matches
 Húsgagnahöllin: 161 matching products
-Módern: 102 listings parsed from HTML
+Módern: 105 listings parsed from HTML
 Línan: 36 listings parsed from HTML
-ILVA: 158 listings parsed from HTML
+ILVA: 157 listings parsed from HTML
 JYSK: 135 listings parsed from HTML
-[sofa] 436 candidates within budget (from 11571 listings)
-[sofa] Opened 6 listing pages for details
-[sofa] 435 pass price/size filters
-[sofa] Scored 5 listings with gpt-4o
+[sofa] 378 candidates within budget (from 10902 listings)
+[sofa] Opened 0 listing pages for details
+[sofa] 378 pass price/size filters
+[sofa] Scored 0 listings with gpt-4o
 [sofa] Notify: 0 new strong matches
