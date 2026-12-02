@@ -1,6 +1,6 @@
 # Dining chairs
 
-Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
+Updated 2026-12-02 05:01 UTC · 129 listings · 0 kr–50.000 kr per piece
 
 [← all categories](../results.md)
 
@@ -10,7 +10,7 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 <a href="https://jysk.is/stok-vara/EJSING-bordstofustoll-beige-eik/"><img src="https://jysk.is/library/Images/products/P011137.jpg?proc=366x366" width="320"></a>
 
-[CYBER MONDAY 24% VINSÆL EJSING borðstofustóll beige/eik](https://jysk.is/stok-vara/EJSING-bordstofustoll-beige-eik/)  
+[HELGARTILBOÐ 24% VINSÆL EJSING borðstofustóll beige/eik](https://jysk.is/stok-vara/EJSING-bordstofustoll-beige-eik/)  
 <sub>JYSK</sub>
 
 <sub>The chair has a solid wood frame with slim round tapered legs and a curved upholstered backrest, matching the mid-century Scandinavian aesthetic described.</sub>
@@ -43,21 +43,10 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 <a href="https://jysk.is/stok-vara/EJSING-bordstofustoll-beige-dokk-eik/"><img src="https://jysk.is/library/Images/products/P012993.jpg?proc=366x366" width="320"></a>
 
-[CYBER MONDAY 24% VINSÆL EJSING borðstofustóll beige/dökk eik](https://jysk.is/stok-vara/EJSING-bordstofustoll-beige-dokk-eik/)  
+[HELGARTILBOÐ 24% VINSÆL EJSING borðstofustóll beige/dökk eik](https://jysk.is/stok-vara/EJSING-bordstofustoll-beige-dokk-eik/)  
 <sub>JYSK</sub>
 
 <sub>The chair has a solid wood frame with a warm tone and rounded, tapered legs, resembling the mid-century Scandinavian style, although the back rest and overall proportions differ slightly from the references.</sub>
-
----
-
-**8/10** · **22.990 kr**
-
-<a href="https://jysk.is/stok-vara/GUDERUP-bordstofustoll-dokk-eik-natur/"><img src="https://jysk.is/library/Images/products/P010965.jpg?proc=366x366" width="320"></a>
-
-[CYBER MONDAY 23% VINSÆL GUDERUP borðstofustóll dökk eik/natur](https://jysk.is/stok-vara/GUDERUP-bordstofustoll-dokk-eik-natur/)  
-<sub>JYSK</sub>
-
-<sub>The chair features a solid wood frame with slim, tapered legs and a curved back rest, closely aligning with the target look.</sub>
 
 ---
 
@@ -69,6 +58,17 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 <sub>ILVA</sub>
 
 <sub>The chair features a wood frame with rounded joints, tapered legs, and an upholstered seat, aligning well with the desired aesthetic.</sub>
+
+---
+
+**8/10** · **29.990 kr**
+
+<a href="https://jysk.is/stok-vara/GUDERUP-bordstofustoll-dokk-eik-natur/"><img src="https://jysk.is/library/Images/products/P010965.jpg?proc=366x366" width="320"></a>
+
+[GUDERUP borðstofustóll dökk eik/natur](https://jysk.is/stok-vara/GUDERUP-bordstofustoll-dokk-eik-natur/)  
+<sub>JYSK</sub>
+
+<sub>The chair features a solid wood frame with slim, tapered legs and a curved back rest, closely aligning with the target look.</sub>
 
 ---
 
@@ -120,21 +120,10 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 <a href="https://jysk.is/stok-vara/LYNGHOLM-bordstofustoll-eik-svartur-PU/"><img src="https://jysk.is/library/Images/products/P002099.jpg?proc=366x366" width="320"></a>
 
-[CYBER MONDAY 26% VINSÆL LYNGHOLM borðstofustóll eik/svartur PU](https://jysk.is/stok-vara/LYNGHOLM-bordstofustoll-eik-svartur-PU/)  
+[HELGARTILBOÐ 26% VINSÆL LYNGHOLM borðstofustóll eik/svartur PU](https://jysk.is/stok-vara/LYNGHOLM-bordstofustoll-eik-svartur-PU/)  
 <sub>JYSK</sub>
 
 <sub>The chair has a solid wood frame with tapered legs and a curved backrest, aligning well with the mid-century Scandinavian style, although the seat material and color do not fully match the desired light cream fabric.</sub>
-
----
-
-**7/10** · **22.990 kr**
-
-<a href="https://jysk.is/stok-vara/GUDERUP-bordstofustoll-eik-natur/"><img src="https://jysk.is/library/Images/products/P007389.jpg?proc=366x366" width="320"></a>
-
-[CYBER MONDAY 23% VINSÆL GUDERUP borðstofustóll eik/natur](https://jysk.is/stok-vara/GUDERUP-bordstofustoll-eik-natur/)  
-<sub>JYSK</sub>
-
-<sub>The chair has a wood frame in a warm tone, slim tapered legs, and a curved backrest, but the seat is woven instead of upholstered.</sub>
 
 ---
 
@@ -146,6 +135,17 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 <sub>ILVA</sub>
 
 <sub>The candidate chair has a wooden frame with tapered legs and a curved backrest, fitting the mid-century Scandinavian style, but the seat upholstery is dark green instead of light cream/oatmeal.</sub>
+
+---
+
+**7/10** · **29.990 kr**
+
+<a href="https://jysk.is/stok-vara/GUDERUP-bordstofustoll-eik-natur/"><img src="https://jysk.is/library/Images/products/P007389.jpg?proc=366x366" width="320"></a>
+
+[GUDERUP borðstofustóll eik/natur](https://jysk.is/stok-vara/GUDERUP-bordstofustoll-eik-natur/)  
+<sub>JYSK</sub>
+
+<sub>The chair has a wood frame in a warm tone, slim tapered legs, and a curved backrest, but the seat is woven instead of upholstered.</sub>
 
 ---
 
@@ -193,29 +193,18 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**7/10** · **47.992 kr <sub>was 48.382 kr</sub>**
-
-<a href="https://husgagnahollin.is/vara/billund-bordstofustoll-1360-hv-oliub-eik-svart-le/"><img src="https://husgagnahollin.is/wp-content/uploads/2023/05/Billund-bordstofustoll-1360-hv.oliub_.-eiksvart-le.jpg" width="320"></a>
-
-[Billund borðstofustóll 1360 hv.olíub. eik/svart le](https://husgagnahollin.is/vara/billund-bordstofustoll-1360-hv-oliub-eik-svart-le/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The chair has a solid wood frame, slim round tapered legs, and a curved back rest, matching the mid-century Scandinavian aesthetic, but the seat fabric is darker than desired.</sub>
-
----
-
 **6/10** · **12.990 kr**
 
 <a href="https://jysk.is/stok-vara/EJSING-bordstofustoll-brunn-ljos-eik/"><img src="https://jysk.is/library/Images/products/P012994.jpg?proc=366x366" width="320"></a>
 
-[CYBER MONDAY 24% EJSING borðstofustóll brúnn/ljós eik](https://jysk.is/stok-vara/EJSING-bordstofustoll-brunn-ljos-eik/)  
+[HELGARTILBOÐ 24% EJSING borðstofustóll brúnn/ljós eik](https://jysk.is/stok-vara/EJSING-bordstofustoll-brunn-ljos-eik/)  
 <sub>JYSK</sub>
 
 <sub>The chair has a mid-century Scandinavian look with wooden legs and an upholstered seat but lacks the lighter fabric color and wood tone of the reference.</sub>
 
 ---
 
-**6/10** · **17.592 kr <sub>was 21.990 kr</sub>**
+**6/10** · **21.990 kr**
 
 <a href="https://husgagnahollin.is/vara/altea-bordstofustoll-lord-22-beige-svartir-jarnfaetur/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/09/Altea-bordstofustoll-Lord-22-beige-svartir-jarnfaetur-1.jpg" width="320"></a>
 
@@ -226,36 +215,14 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**6/10** · **19.990 kr**
-
-<a href="https://jysk.is/stok-vara/ISLEV-bordstofustoll-eik/"><img src="https://jysk.is/library/Images/products/P009224.jpg?proc=366x366" width="320"></a>
-
-[CYBER MONDAY 26% VINSÆL ISLEV borðstofustóll eik](https://jysk.is/stok-vara/ISLEV-bordstofustoll-eik/)  
-<sub>JYSK</sub>
-
-<sub>The chair has a Scandinavian look with solid wood and simple design, though the woven seat and back rest differ from the upholstered seat requirement.</sub>
-
----
-
-**6/10** · **19.990 kr**
+**6/10** · **24.990 kr**
 
 <a href="https://jysk.is/stok-vara/LARVIK-bordstofustoll-stal-krem/"><img src="https://jysk.is/library/Images/products/P012348.jpg?proc=366x366" width="320"></a>
 
-[CYBER MONDAY 20% NÝTT LARVIK borðstofustóll stál/krem](https://jysk.is/stok-vara/LARVIK-bordstofustoll-stal-krem/)  
+[LARVIK borðstofustóll stál/krem](https://jysk.is/stok-vara/LARVIK-bordstofustoll-stal-krem/)  
 <sub>JYSK</sub>
 
 <sub>The candidate chair has a light cream upholstered seat but features black metal legs, which deviates from the desired solid wood frame.</sub>
-
----
-
-**6/10** · **19.990 kr**
-
-<a href="https://jysk.is/stok-vara/BOVRUP-bordstofustoll-eik/"><img src="https://jysk.is/library/Images/products/P011493.jpg?proc=366x366" width="320"></a>
-
-[CYBER MONDAY 33% BOVRUP borðstofustóll eik](https://jysk.is/stok-vara/BOVRUP-bordstofustoll-eik/)  
-<sub>JYSK</sub>
-
-<sub>The chair is made of wood and fabric with a curved back, but the legs are not tapered and the design is more angular.</sub>
 
 ---
 
@@ -263,7 +230,7 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 <a href="https://jysk.is/stok-vara/LYKSBORG-stoll-eik-krem/"><img src="https://jysk.is/library/Images/products/P002394.jpg?proc=366x366" width="320"></a>
 
-[CYBER MONDAY 23% VINSÆL LYKSBORG stóll eik/krem](https://jysk.is/stok-vara/LYKSBORG-stoll-eik-krem/)  
+[HELGARTILBOÐ 23% VINSÆL LYKSBORG stóll eik/krem](https://jysk.is/stok-vara/LYKSBORG-stoll-eik-krem/)  
 <sub>JYSK</sub>
 
 <sub>The chair has a solid wood frame with a curved back and upholstered seat, but the back design slightly deviates from the preferred bent wood style.</sub>
@@ -272,23 +239,34 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 **6/10** · **26.990 kr**
 
+<a href="https://jysk.is/stok-vara/ISLEV-bordstofustoll-eik/"><img src="https://jysk.is/library/Images/products/P009224.jpg?proc=366x366" width="320"></a>
+
+[ISLEV borðstofustóll eik](https://jysk.is/stok-vara/ISLEV-bordstofustoll-eik/)  
+<sub>JYSK</sub>
+
+<sub>The chair has a Scandinavian look with solid wood and simple design, though the woven seat and back rest differ from the upholstered seat requirement.</sub>
+
+---
+
+**6/10** · **26.990 kr**
+
 <a href="https://jysk.is/stok-vara/LYKSBORG-stoll-dokk-eik-dokksandlitadur/"><img src="https://jysk.is/library/Images/products/P002304.jpg?proc=366x366" width="320"></a>
 
-[CYBER MONDAY 23% LYKSBORG stóll dökk eik/dökksandlitaður](https://jysk.is/stok-vara/LYKSBORG-stoll-dokk-eik-dokksandlitadur/)  
+[HELGARTILBOÐ 23% LYKSBORG stóll dökk eik/dökksandlitaður](https://jysk.is/stok-vara/LYKSBORG-stoll-dokk-eik-dokksandlitadur/)  
 <sub>JYSK</sub>
 
 <sub>The chair has a mid-century design with round tapered legs and a wood frame, but the spindle back and darker tone deviate from the target aesthetic.</sub>
 
 ---
 
-**6/10** · **28.493 kr <sub>was 30.392 kr</sub>**
+**6/10** · **29.990 kr**
 
-<a href="https://husgagnahollin.is/vara/swan-bordstofustoll-eik-boucle-graenn/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/53701004-SWAN-CHAIR-FOREST-GREEN-BOUCLE_1.webp" width="320"></a>
+<a href="https://jysk.is/stok-vara/BOVRUP-bordstofustoll-eik/"><img src="https://jysk.is/library/Images/products/P011493.jpg?proc=366x366" width="320"></a>
 
-[Swan borðstofustóll eik/Bouclé grænn](https://husgagnahollin.is/vara/swan-bordstofustoll-eik-boucle-graenn/)  
-<sub>Húsgagnahöllin</sub>
+[BOVRUP borðstofustóll eik](https://jysk.is/stok-vara/BOVRUP-bordstofustoll-eik/)  
+<sub>JYSK</sub>
 
-<sub>The chair has a solid wood frame with round tapered legs and a curved back, aligning somewhat with the mid-century Scandinavian style, but the green upholstery and lack of light fabric reduce the match.</sub>
+<sub>The chair is made of wood and fabric with a curved back, but the legs are not tapered and the design is more angular.</sub>
 
 ---
 
@@ -358,17 +336,6 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**6/10** · **33.743 kr**
-
-<a href="https://husgagnahollin.is/vara/orion-bordstofustoll-natur-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/11/MC35108NA-Orion-bordstofustoll-natur-eik-1.webp" width="320"></a>
-
-[Orion borðstofustóll natur eik](https://husgagnahollin.is/vara/orion-bordstofustoll-natur-eik/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>Fits the general mid-century Scandinavian aesthetic with wood frame and curved back, but lacks the upholstered seat.</sub>
-
----
-
 **6/10** · **35.920 kr <sub>was 44.900 kr</sub>** · uppselt
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=NORRLAND-Bordstofustoll-flettad-svartlakkadir-eikarfaetur"><img src="https://www.ilva.is/library/Images/Products/V011118.jpg?proc=366x366" width="320"></a>
@@ -377,6 +344,17 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 <sub>ILVA</sub>
 
 <sub>The chair has a solid wood frame with a Scandinavian mid-century design, but with black lacquered legs and a seat that doesn't fully match the light cream/oatmeal color preference.</sub>
+
+---
+
+**6/10** · **37.990 kr**
+
+<a href="https://husgagnahollin.is/vara/swan-bordstofustoll-eik-boucle-graenn/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/53701004-SWAN-CHAIR-FOREST-GREEN-BOUCLE_1.webp" width="320"></a>
+
+[Swan borðstofustóll eik/Bouclé grænn](https://husgagnahollin.is/vara/swan-bordstofustoll-eik-boucle-graenn/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The chair has a solid wood frame with round tapered legs and a curved back, aligning somewhat with the mid-century Scandinavian style, but the green upholstery and lack of light fabric reduce the match.</sub>
 
 ---
 
@@ -391,29 +369,7 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**6/10** · **41.243 kr <sub>was 43.992 kr</sub>**
-
-<a href="https://husgagnahollin.is/vara/nyborg-bordstofustoll-1326-hvitoliuborin-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2023/05/Nyborg-bordstofustoll-1326-hvitoliuborin-eik.jpg" width="320"></a>
-
-[Nyborg borðstofustóll 1326 hvítolíuborin eik](https://husgagnahollin.is/vara/nyborg-bordstofustoll-1326-hvitoliuborin-eik/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>Matches the wood frame and tapered legs but has a faux leather seat and lacks the curved upholstered back.</sub>
-
----
-
-**6/10** · **41.243 kr <sub>was 43.992 kr</sub>**
-
-<a href="https://husgagnahollin.is/vara/nyborg-bordstofustoll-1326-oliuborin-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2023/05/Nyborg-bordstofustoll-1326-oliuborin-eik.jpg" width="320"></a>
-
-[Nyborg borðstofustóll 1326 olíuborin eik](https://husgagnahollin.is/vara/nyborg-bordstofustoll-1326-oliuborin-eik/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>Matches the overall aesthetic with solid wood frame and mid-century design but lacks an upholstered seat in cream/oatmeal fabric.</sub>
-
----
-
-**6/10** · **42.320 kr**
+**6/10** · **42.320 kr** · uppselt
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=NEWTON-Bordstofustoll-off-white-reyklitadir-eikarfaetur"><img src="https://www.ilva.is/library/Images/Products/V012584.jpg?proc=366x366" width="320"></a>
 
@@ -435,25 +391,14 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**5/10** · **11.990 kr**
+**6/10** · **44.990 kr**
 
-<a href="https://jysk.is/stok-vara/PEBRINGE-bordstofustoll-velour-grar-eik/"><img src="https://jysk.is/library/Images/products/P002129.jpg?proc=366x366" width="320"></a>
+<a href="https://husgagnahollin.is/vara/orion-bordstofustoll-natur-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/11/MC35108NA-Orion-bordstofustoll-natur-eik-1.webp" width="320"></a>
 
-[CYBER MONDAY 40% VINSÆL PEBRINGE borðstofustóll velour grár/eik](https://jysk.is/stok-vara/PEBRINGE-bordstofustoll-velour-grar-eik/)  
-<sub>JYSK</sub>
+[Orion borðstofustóll natur eik](https://husgagnahollin.is/vara/orion-bordstofustoll-natur-eik/)  
+<sub>Húsgagnahöllin</sub>
 
-<sub>While it has slim tapered legs, the quilted upholstery and high-back make it bulkier and more modern than the mid-century Scandinavian style sought.</sub>
-
----
-
-**5/10** · **11.992 kr**
-
-<a href="https://jysk.is/stok-vara/THORUP-bordstofustoll-beige-eikarlitadir-faetur/"><img src="https://jysk.is/library/Images/products/P009219.jpg?proc=366x366" width="320"></a>
-
-[THORUP borðstofustóll beige/eikarlitaðir fætur](https://jysk.is/stok-vara/THORUP-bordstofustoll-beige-eikarlitadir-faetur/)  
-<sub>JYSK</sub>
-
-<sub>The chair has wood legs and a fabric seat, but lacks the curved backrest and slim tapered legs that define the mid-century Scandinavian look.</sub>
+<sub>Fits the general mid-century Scandinavian aesthetic with wood frame and curved back, but lacks the upholstered seat.</sub>
 
 ---
 
@@ -461,7 +406,7 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 <a href="https://jysk.is/stok-vara/ADSLEV-bordstofustoll-olivugraenn-eikar-faetur/"><img src="https://jysk.is/library/Images/products/P007517.jpg?proc=366x366" width="320"></a>
 
-[CYBER MONDAY 35% ADSLEV borðstofustóll olivugrænn / eikar fætur](https://jysk.is/stok-vara/ADSLEV-bordstofustoll-olivugraenn-eikar-faetur/)  
+[HELGARTILBOÐ 35% ADSLEV borðstofustóll olivugrænn / eikar fætur](https://jysk.is/stok-vara/ADSLEV-bordstofustoll-olivugraenn-eikar-faetur/)  
 <sub>JYSK</sub>
 
 <sub>The chair has wooden legs and an upholstered seat, but the design is bulkier with armrests and lacks the refined, slim lines of mid-century Scandinavian design.</sub>
@@ -479,6 +424,39 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 ---
 
+**5/10** · **14.990 kr**
+
+<a href="https://jysk.is/stok-vara/THORUP-bordstofustoll-beige-eikarlitadir-faetur/"><img src="https://jysk.is/library/Images/products/P009219.jpg?proc=366x366" width="320"></a>
+
+[THORUP borðstofustóll beige/eikarlitaðir fætur](https://jysk.is/stok-vara/THORUP-bordstofustoll-beige-eikarlitadir-faetur/)  
+<sub>JYSK</sub>
+
+<sub>The chair has wood legs and a fabric seat, but lacks the curved backrest and slim tapered legs that define the mid-century Scandinavian look.</sub>
+
+---
+
+**5/10** · **14.990 kr <sub>was 15.992 kr</sub>**
+
+<a href="https://jysk.is/stok-vara/SOTTRUP-bordstofustoll-beige-svartur/"><img src="https://jysk.is/library/Images/products/P011139.jpg?proc=366x366" width="320"></a>
+
+[HELGARTILBOÐ 25% SOTTRUP borðstofustóll beige/svartur](https://jysk.is/stok-vara/SOTTRUP-bordstofustoll-beige-svartur/)  
+<sub>JYSK</sub>
+
+<sub>The candidate is a dining chair with upholstered fabric and wood, fitting broadly with the mid-century style but with bulkier proportions and black legs.</sub>
+
+---
+
+**5/10** · **15.000 kr**
+
+<a href="https://bland.is/til-solu/heimilid/stofa/fjorir-harbo-bordstofustolar-til-solu/5308297/"><img src="https://img.bland.is/album/img/344424/m/20261126201126_0.jpg" width="320"></a>
+
+[Fjórir HARBO borðstofustólar til sölu](https://bland.is/til-solu/heimilid/stofa/fjorir-harbo-bordstofustolar-til-solu/5308297/)  
+<sub>Bland (notað)</sub>
+
+<sub>The chair has the appropriate use of fabric and wood, but its legs are metal and design is bulkier compared to the mid-century Scandinavian style.</sub>
+
+---
+
 **5/10** · **15.920 kr <sub>was 19.900 kr</sub>**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=MAREK-Bordstofustoll-brunn-svartir-malmfaetur"><img src="https://www.ilva.is/library/Images/Products/V010434.jpg?proc=366x366" width="320"></a>
@@ -490,7 +468,7 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**5/10** · **15.992 kr <sub>was 19.990 kr</sub>**
+**5/10** · **19.990 kr**
 
 <a href="https://husgagnahollin.is/vara/evander-bordstofustoll-munich-brunn/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/11/Evander-bordstofustoll-Munich-brunn-MC3540441-1.webp" width="320"></a>
 
@@ -501,18 +479,18 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**5/10** · **15.992 kr**
+**5/10** · **19.990 kr**
 
-<a href="https://jysk.is/stok-vara/SOTTRUP-bordstofustoll-beige-svartur/"><img src="https://jysk.is/library/Images/products/P011139.jpg?proc=366x366" width="320"></a>
+<a href="https://jysk.is/stok-vara/PEBRINGE-bordstofustoll-velour-grar-eik/"><img src="https://jysk.is/library/Images/products/P002129.jpg?proc=366x366" width="320"></a>
 
-[SOTTRUP borðstofustóll beige/svartur](https://jysk.is/stok-vara/SOTTRUP-bordstofustoll-beige-svartur/)  
+[PEBRINGE borðstofustóll velour grár/eik](https://jysk.is/stok-vara/PEBRINGE-bordstofustoll-velour-grar-eik/)  
 <sub>JYSK</sub>
 
-<sub>The candidate is a dining chair with upholstered fabric and wood, fitting broadly with the mid-century style but with bulkier proportions and black legs.</sub>
+<sub>While it has slim tapered legs, the quilted upholstery and high-back make it bulkier and more modern than the mid-century Scandinavian style sought.</sub>
 
 ---
 
-**5/10** · **18.193 kr**
+**5/10** · **25.990 kr**
 
 <a href="https://husgagnahollin.is/vara/lean-bordstofustoll-brunn-carson-brunn/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/04/Luna-bordstofustoll-brunnCarson-brunn-C3455BL400-2.webp" width="320"></a>
 
@@ -523,7 +501,7 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**5/10** · **18.193 kr**
+**5/10** · **25.990 kr**
 
 <a href="https://husgagnahollin.is/vara/lean-bordstofustoll-svartur-carson-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/04/Luna-bordstofustoll-svarturCarson-beige-C3455BR111-2.webp" width="320"></a>
 
@@ -531,39 +509,6 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 <sub>Húsgagnahöllin</sub>
 
 <sub>The chair has a curved back and upholstered seat but features metal legs instead of a wood frame, which deviates from the mid-century Scandinavian style.</sub>
-
----
-
-**5/10** · **19.990 kr**
-
-<a href="https://jysk.is/stok-vara/BOVRUP-bordstofustoll-dokk-eik/"><img src="https://jysk.is/library/Images/products/P011494.jpg?proc=366x366" width="320"></a>
-
-[CYBER MONDAY 33% BOVRUP borðstofustóll dökk eik](https://jysk.is/stok-vara/BOVRUP-bordstofustoll-dokk-eik/)  
-<sub>JYSK</sub>
-
-<sub>The candidate chair is a dining chair but its bulky build, darker wood tone, and overall heavier style do not match the slim, mid-century Scandinavian aesthetic desired.</sub>
-
----
-
-**5/10** · **22.493 kr <sub>was 23.992 kr</sub>**
-
-<a href="https://husgagnahollin.is/vara/swan-bordstofustoll-graenn-boucle/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/10/Swan-bordstofustoll-graenn-boucle-47521002.jpg" width="320"></a>
-
-[Swan borðstofustóll Bouclé grænn](https://husgagnahollin.is/vara/swan-bordstofustoll-graenn-boucle/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The chair has a modern design, but features like the metal legs and dark upholstery deviate from the desired mid-century Scandinavian style with solid wood and light fabric.</sub>
-
----
-
-**5/10** · **22.493 kr <sub>was 23.992 kr</sub>**
-
-<a href="https://husgagnahollin.is/vara/eleanor-bordstofustoll-mind-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/04/B3088170-Eleanor-bordstofustoll-Mind-beige-2.webp" width="320"></a>
-
-[Eleanor borðstofustóll Mind beige](https://husgagnahollin.is/vara/eleanor-bordstofustoll-mind-beige/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The chair is upholstered and has rounded edges but does not have a wooden frame or the slim, tapered legs typical of mid-century Scandinavian design.</sub>
 
 ---
 
@@ -578,14 +523,36 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**5/10** · **30.320 kr <sub>was 37.900 kr</sub>**
+**5/10** · **29.990 kr**
 
-<a href="https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/"><img src="https://modern.is/wp-content/uploads/2020/08/Arper-Aava4leg-300x300.jpg" width="320"></a>
+<a href="https://husgagnahollin.is/vara/swan-bordstofustoll-graenn-boucle/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/10/Swan-bordstofustoll-graenn-boucle-47521002.jpg" width="320"></a>
 
-[Aava stóll](https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/)  
-<sub>Módern</sub>
+[Swan borðstofustóll Bouclé grænn](https://husgagnahollin.is/vara/swan-bordstofustoll-graenn-boucle/)  
+<sub>Húsgagnahöllin</sub>
 
-<sub>The candidate chair has a Scandinavian style but features plastic seat shells and metal legs, which don't align with the mid-century wood-only aesthetic and upholstered seat preference.</sub>
+<sub>The chair has a modern design, but features like the metal legs and dark upholstery deviate from the desired mid-century Scandinavian style with solid wood and light fabric.</sub>
+
+---
+
+**5/10** · **29.990 kr**
+
+<a href="https://husgagnahollin.is/vara/eleanor-bordstofustoll-mind-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/04/B3088170-Eleanor-bordstofustoll-Mind-beige-2.webp" width="320"></a>
+
+[Eleanor borðstofustóll Mind beige](https://husgagnahollin.is/vara/eleanor-bordstofustoll-mind-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The chair is upholstered and has rounded edges but does not have a wooden frame or the slim, tapered legs typical of mid-century Scandinavian design.</sub>
+
+---
+
+**5/10** · **29.990 kr**
+
+<a href="https://jysk.is/stok-vara/BOVRUP-bordstofustoll-dokk-eik/"><img src="https://jysk.is/library/Images/products/P011494.jpg?proc=366x366" width="320"></a>
+
+[BOVRUP borðstofustóll dökk eik](https://jysk.is/stok-vara/BOVRUP-bordstofustoll-dokk-eik/)  
+<sub>JYSK</sub>
+
+<sub>The candidate chair is a dining chair but its bulky build, darker wood tone, and overall heavier style do not match the slim, mid-century Scandinavian aesthetic desired.</sub>
 
 ---
 
@@ -633,6 +600,17 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 ---
 
+**5/10** · **37.900 kr**
+
+<a href="https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/"><img src="https://modern.is/wp-content/uploads/2020/08/Arper-Aava4leg-300x300.jpg" width="320"></a>
+
+[Aava stóll](https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/)  
+<sub>Módern</sub>
+
+<sub>The candidate chair has a Scandinavian style but features plastic seat shells and metal legs, which don't align with the mid-century wood-only aesthetic and upholstered seat preference.</sub>
+
+---
+
 **5/10** · **45.520 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=NEWTON-Bordstofustoll-svart-ledur-mattlakkadir-eikarfaetur"><img src="https://www.ilva.is/library/Images/Products/V011449.jpg?proc=366x366" width="320"></a>
@@ -663,5 +641,27 @@ Updated 2026-11-30 20:31 UTC · 132 listings · 0 kr–50.000 kr per piece
 <sub>ILVA</sub>
 
 <sub>The chair has a wood frame and mid-century design, but the woven seat and back don't match the upholstered look desired.</sub>
+
+---
+
+**5/10** · **47.920 kr** · 🆕
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=BASTIA-Bordstofustoll-med-ormum-flettad-mattlakkadir-eikarfaetur"><img src="https://www.ilva.is/library/Images/Products/V011528.jpg?proc=366x366" width="320"></a>
+
+[BASTIA Borðstofustóll með örmum fléttað/mattlakkaðir eikarfætur](https://www.ilva.is/stok-vara/?ProductName=BASTIA-Bordstofustoll-med-ormum-flettad-mattlakkadir-eikarfaetur)  
+<sub>ILVA</sub>
+
+<sub>The chair has a Scandinavian design with a wooden frame and woven seat, but the splayed legs and armrests deviate from the target curved style.</sub>
+
+---
+
+**4/10** · **7.495 kr <sub>was 7.995 kr</sub>**
+
+<a href="https://jysk.is/stok-vara/JONSTRUP-stoll-hvitur-PU-eikarlitadir-stalfaetur/"><img src="https://jysk.is/library/Images/products/P011411.jpg?proc=366x366" width="320"></a>
+
+[HELGARTILBOÐ 25% JONSTRUP stóll hvítur/PU eikarlitaðir stálfætur](https://jysk.is/stok-vara/JONSTRUP-stoll-hvitur-PU-eikarlitadir-stalfaetur/)  
+<sub>JYSK</sub>
+
+<sub>The chair features metal legs and a smooth plastic seat, which does not match the mid-century Scandinavian aesthetic with wood and fabric detailing.</sub>
 
 ---
