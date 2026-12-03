@@ -1,33 +1,33 @@
-Epal: 9584 products in catalog
+Epal: 9585 products in catalog
 Snúran: 717 products in catalog
-Bland: 616 listings scanned
-Húsgagnahöllin: 107 matching products
+Bland: 618 listings scanned
+Húsgagnahöllin: 106 matching products
 Módern: 46 listings parsed from HTML
-Línan: 0 listings parsed from HTML
+Línan: 31 listings parsed from HTML
 ILVA: 86 listings parsed from HTML
 JYSK: 62 listings parsed from HTML
-[dining-table] 237 candidates within budget (from 11218 listings)
-[dining-table] Opened 82 listing pages for details
-[dining-table] 100 pass price/size filters
+[dining-table] 228 candidates within budget (from 11251 listings)
+[dining-table] Opened 76 listing pages for details
+[dining-table] 97 pass price/size filters
 [dining-table] Scored 1 listings with gpt-4o
 [dining-table] Notify: 0 new strong matches
-Húsgagnahöllin: 66 matching products
-Módern: 77 listings parsed from HTML
-Línan: 0 listings parsed from HTML
+Húsgagnahöllin: 65 matching products
+Módern: 74 listings parsed from HTML
+Línan: 33 listings parsed from HTML
 ILVA: 79 listings parsed from HTML
 JYSK: 120 listings parsed from HTML
-[dining-chair] 220 candidates within budget (from 11259 listings)
-[dining-chair] Opened 6 listing pages for details
-[dining-chair] 220 pass price/size filters
-[dining-chair] Scored 6 listings with gpt-4o
+[dining-chair] 210 candidates within budget (from 11291 listings)
+[dining-chair] Opened 2 listing pages for details
+[dining-chair] 210 pass price/size filters
+[dining-chair] Scored 2 listings with gpt-4o
 [dining-chair] Notify: 0 new strong matches
-Húsgagnahöllin: 159 matching products
-Módern: 99 listings parsed from HTML
-Línan: 0 listings parsed from HTML
+Húsgagnahöllin: 158 matching products
+Módern: 105 listings parsed from HTML
+Línan: 36 listings parsed from HTML
 ILVA: 152 listings parsed from HTML
 JYSK: 135 listings parsed from HTML
-[sofa] 342 candidates within budget (from 11462 listings)
-[sofa] Opened 12 listing pages for details
-[sofa] 341 pass price/size filters
-[sofa] Scored 11 listings with gpt-4o
-[sofa] Notify: 0 new strong matches
+[sofa] 325 candidates within budget (from 11506 listings)
+[sofa] Opened 7 listing pages for details
+[sofa] 324 pass price/size filters
+[sofa] Scored 6 listings with gpt-4o
+[sofa] Notify: posted 1 new matches to issue #1
