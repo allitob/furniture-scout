@@ -1,33 +1,33 @@
-Epal: 9585 products in catalog
-Snúran: 717 products in catalog
-Bland: 618 listings scanned
+Epal: 9588 products in catalog
+Snúran: 715 products in catalog
+Bland: 623 listings scanned
 Húsgagnahöllin: 106 matching products
 Módern: 46 listings parsed from HTML
 Línan: 31 listings parsed from HTML
-ILVA: 86 listings parsed from HTML
+ILVA: 85 listings parsed from HTML
 JYSK: 62 listings parsed from HTML
-[dining-table] 228 candidates within budget (from 11251 listings)
+[dining-table] 227 candidates within budget (from 11256 listings)
 [dining-table] Opened 76 listing pages for details
-[dining-table] 97 pass price/size filters
+[dining-table] 95 pass price/size filters
 [dining-table] Scored 1 listings with gpt-4o
 [dining-table] Notify: 0 new strong matches
 Húsgagnahöllin: 65 matching products
-Módern: 74 listings parsed from HTML
+Módern: 76 listings parsed from HTML
 Línan: 33 listings parsed from HTML
 ILVA: 79 listings parsed from HTML
 JYSK: 120 listings parsed from HTML
-[dining-chair] 210 candidates within budget (from 11291 listings)
-[dining-chair] Opened 2 listing pages for details
+[dining-chair] 210 candidates within budget (from 11299 listings)
+[dining-chair] Opened 0 listing pages for details
 [dining-chair] 210 pass price/size filters
-[dining-chair] Scored 2 listings with gpt-4o
+[dining-chair] Scored 0 listings with gpt-4o
 [dining-chair] Notify: 0 new strong matches
 Húsgagnahöllin: 158 matching products
-Módern: 105 listings parsed from HTML
+Módern: 102 listings parsed from HTML
 Línan: 36 listings parsed from HTML
 ILVA: 152 listings parsed from HTML
 JYSK: 135 listings parsed from HTML
-[sofa] 325 candidates within budget (from 11506 listings)
-[sofa] Opened 7 listing pages for details
-[sofa] 324 pass price/size filters
-[sofa] Scored 6 listings with gpt-4o
-[sofa] Notify: posted 1 new matches to issue #1
+[sofa] 344 candidates within budget (from 11509 listings)
+[sofa] Opened 5 listing pages for details
+[sofa] 344 pass price/size filters
+[sofa] Scored 5 listings with gpt-4o
+[sofa] Notify: 0 new strong matches
