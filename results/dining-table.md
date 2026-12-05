@@ -1,6 +1,6 @@
 # Dining tables
 
-Updated 2026-12-04 16:26 UTC · 83 listings · 5.000 kr–400.000 kr
+Updated 2026-12-05 16:37 UTC · 82 listings · 5.000 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -149,6 +149,17 @@ Updated 2026-12-04 16:26 UTC · 83 listings · 5.000 kr–400.000 kr
 
 ---
 
+**6/10** · **80.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/bordstofubord/5309101/"><img src="https://img.bland.is/album/img/113552/m/20261129193346_0.jpg" width="320"></a>
+
+[Borðstofuborð](https://bland.is/til-solu/heimilid/stofa/bordstofubord/5309101/)  
+<sub>Bland (notað) · 120/220 cm</sub>
+
+<sub>The candidate has a slim wood veneer top and a simple design, but the dark, straight legs and geometric pattern diverge from the mid-century Scandinavian aesthetic.</sub>
+
+---
+
 **6/10** · **99.990 kr**
 
 <a href="https://jysk.is/stok-vara/LYNGVIG-bordstofubord-95x180-260-cm-dokk-eik/"><img src="https://jysk.is/library/Images/products/P012986.jpg?proc=366x366" width="320"></a>
@@ -292,17 +303,6 @@ Updated 2026-12-04 16:26 UTC · 83 listings · 5.000 kr–400.000 kr
 
 ---
 
-**5/10** · **20.000 kr**
-
-<a href="https://bland.is/til-solu/heimilid/stofa/stort-bord-og-8-stolar/5308298/"><img src="https://img.bland.is/album/img/207083/m/20261126201258_0.jpg" width="320"></a>
-
-[Stórt borð og 8 stólar](https://bland.is/til-solu/heimilid/stofa/stort-bord-og-8-stolar/5308298/)  
-<sub>Bland (notað) · size?</sub>
-
-<sub>The table is solid wood with rounded corners and traditional styling, but lacks the mid-century Scandinavian design and has a different leg style.</sub>
-
----
-
 **5/10** · **29.990 kr**
 
 <a href="https://jysk.is/stok-vara/JEGIND-bordstofubord-80x130-cm-eik-svart/"><img src="https://jysk.is/library/Images/products/P007358.jpg?proc=366x366" width="320"></a>
@@ -314,7 +314,7 @@ Updated 2026-12-04 16:26 UTC · 83 listings · 5.000 kr–400.000 kr
 
 ---
 
-**5/10** · **30.000 kr** · 🆕
+**5/10** · **30.000 kr**
 
 <a href="https://bland.is/til-solu/heimilid/stofa/ikea-bord/5310201/"><img src="https://img.bland.is/album/img/363793/m/20261203213838_0.jpg" width="320"></a>
 
