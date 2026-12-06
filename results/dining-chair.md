@@ -1,6 +1,6 @@
 # Dining chairs
 
-Updated 2026-12-05 16:37 UTC · 125 listings · 0 kr–50.000 kr per piece
+Updated 2026-12-06 16:37 UTC · 125 listings · 0 kr–50.000 kr per piece
 
 [← all categories](../results.md)
 
@@ -402,6 +402,17 @@ Updated 2026-12-05 16:37 UTC · 125 listings · 0 kr–50.000 kr per piece
 
 ---
 
+**5/10** · **2.500 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/eldhus-og-badherbergi/stolar-norraryd/5310859/"><img src="https://img.bland.is/album/img/157101/m/20261206095805_0.jpg" width="320"></a>
+
+[Stólar Norraryd](https://bland.is/til-solu/heimilid/eldhus-og-badherbergi/stolar-norraryd/5310859/)  
+<sub>Bland (notað)</sub>
+
+<sub>The chair is a dining chair with a Scandinavian design but lacks the warmth of natural wood tone and textile upholstery, instead featuring a painted finish and different backrest style.</sub>
+
+---
+
 **5/10** · **12.990 kr**
 
 <a href="https://jysk.is/stok-vara/ADSLEV-bordstofustoll-olivugraenn-eikar-faetur/"><img src="https://jysk.is/library/Images/products/P007517.jpg?proc=366x366" width="320"></a>
@@ -553,17 +564,6 @@ Updated 2026-12-05 16:37 UTC · 125 listings · 0 kr–50.000 kr per piece
 <sub>Húsgagnahöllin</sub>
 
 <sub>The chair is upholstered and has rounded edges but does not have a wooden frame or the slim, tapered legs typical of mid-century Scandinavian design.</sub>
-
----
-
-**5/10** · **37.900 kr**
-
-<a href="https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/"><img src="https://modern.is/wp-content/uploads/2020/08/Arper-Aava4leg-300x300.jpg" width="320"></a>
-
-[Aava stóll](https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/)  
-<sub>Módern</sub>
-
-<sub>The candidate chair has a Scandinavian style but features plastic seat shells and metal legs, which don't align with the mid-century wood-only aesthetic and upholstered seat preference.</sub>
 
 ---
 

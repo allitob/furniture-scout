@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-05 16:37 UTC · 313 listings · 0 kr–400.000 kr
+Updated 2026-12-06 16:37 UTC · 313 listings · 0 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -91,17 +91,6 @@ Updated 2026-12-05 16:37 UTC · 313 listings · 0 kr–400.000 kr
 <sub>ILVA</sub>
 
 <sub>The sofa has a light cream color, simple clean lines, short wooden legs, and an L-shaped design, matching the relaxed and minimalist aesthetic.</sub>
-
----
-
-**8/10** · **189.800 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white-1"><img src="https://www.ilva.is/library/Images/Products/V009686.png?proc=366x366" width="320"></a>
-
-[AIMEE Tungusófi vinstri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white-1)  
-<sub>ILVA</sub>
-
-<sub>The sofa has an off-white color, soft fabric, clean lines, hidden legs, and fits the L-shaped design preference.</sub>
 
 ---
 
@@ -206,12 +195,23 @@ Updated 2026-12-05 16:37 UTC · 313 listings · 0 kr–400.000 kr
 
 **7/10** · **189.800 kr**
 
-<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white-1"><img src="https://www.ilva.is/library/Images/Products/V009685.png?proc=366x366" width="320"></a>
+<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white"><img src="https://www.ilva.is/library/Images/Products/V009685.png?proc=366x366" width="320"></a>
 
-[AIMEE Tungusófi hægri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white-1)  
+[AIMEE Tungusófi hægri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white)  
 <sub>ILVA</sub>
 
-<sub>The candidate sofa has a light cream color and soft woven appearance with clean simple lines, matching the target aesthetic, though it lacks the plushness and visible wooden legs of the references.</sub>
+<sub>The sofa matches the color and fabric criteria, with clean lines and a low profile, but the lack of plush back cushions reduces the match score.</sub>
+
+---
+
+**7/10** · **189.800 kr**
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white"><img src="https://www.ilva.is/library/Images/Products/V009686.png?proc=366x366" width="320"></a>
+
+[AIMEE Tungusófi vinstri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white)  
+<sub>ILVA</sub>
+
+<sub>The sofa has an off-white color and woven fabric that fits the aesthetic, but the design is more minimalist and lacks the plush, relaxed look of the references.</sub>
 
 ---
 
@@ -402,17 +402,6 @@ Updated 2026-12-05 16:37 UTC · 313 listings · 0 kr–400.000 kr
 
 ---
 
-**6/10** · **49.000 kr**
-
-<a href="https://bland.is/til-solu/heimilid/stofa/sofi-hornsofi-eins-og-nyr/5306997/"><img src="https://img.bland.is/album/img/422272/m/20261122103230_0.jpg" width="320"></a>
-
-[Sófi Hornsófi eins og nýr](https://bland.is/til-solu/heimilid/stofa/sofi-hornsofi-eins-og-nyr/5306997/)  
-<sub>Bland (notað)</sub>
-
-<sub>The candidate sofa is a light, woven fabric with a relaxed, modern design, but the visible black legs and slightly cooler tone diverge from the reference look.</sub>
-
----
-
 **6/10** · **52.000 kr**
 
 <a href="https://bland.is/til-solu/heimilid/stofa/sofabed-210x280cm/5309107/"><img src="https://img.bland.is/album/img/434301/m/20261129194342_0.jpg" width="320"></a>
@@ -520,6 +509,17 @@ Updated 2026-12-05 16:37 UTC · 313 listings · 0 kr–400.000 kr
 <sub>ILVA</sub>
 
 <sub>The color and fabric are suitable, but the style is more blocky and structured than the relaxed look desired.</sub>
+
+---
+
+**6/10** · **149.900 kr** · 🆕
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=CANTON-Sofi-3ja-saeta-hvitur-med-16-cm-hringlaga-svortum-vidarfotum"><img src="https://www.ilva.is/library/Images/Products/V014821.jpg?proc=366x366" width="320"></a>
+
+[CANTON Sófi 3ja sæta hvítur með 16 cm hringlaga svörtum viðarfótum](https://www.ilva.is/stok-vara/?ProductName=CANTON-Sofi-3ja-saeta-hvitur-med-16-cm-hringlaga-svortum-vidarfotum)  
+<sub>ILVA</sub>
+
+<sub>The sofa matches in material and color but lacks the deep, plush design and corner configuration preferred.</sub>
 
 ---
 
