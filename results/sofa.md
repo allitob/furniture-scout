@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-06 16:37 UTC · 313 listings · 0 kr–400.000 kr
+Updated 2026-12-07 21:02 UTC · 306 listings · 0 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -94,6 +94,17 @@ Updated 2026-12-06 16:37 UTC · 313 listings · 0 kr–400.000 kr
 
 ---
 
+**8/10** · **189.800 kr**
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white-1"><img src="https://www.ilva.is/library/Images/Products/V009686.png?proc=366x366" width="320"></a>
+
+[AIMEE Tungusófi vinstri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white-1)  
+<sub>ILVA</sub>
+
+<sub>The sofa has an off-white color, soft fabric, clean lines, hidden legs, and fits the L-shaped design preference.</sub>
+
+---
+
 **8/10** · **249.700 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white-med-midjueiningu"><img src="https://www.ilva.is/library/Images/Products/V011412.jpg?proc=366x366" width="320"></a>
@@ -135,6 +146,17 @@ Updated 2026-12-06 16:37 UTC · 313 listings · 0 kr–400.000 kr
 <sub>Húsgagnahöllin</sub>
 
 <sub>The candidate sofa has a light cream color, soft fabric, plush back cushions, rounded arms, clean lines, and hidden legs, fitting well with the target aesthetic.</sub>
+
+---
+
+**8/10** · **384.900 kr**
+
+<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/"><img src="https://modern.is/wp-content/uploads/2025/08/Photoroom_20250819_014254-2-300x300.png" width="320"></a>
+
+[Bib sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/)  
+<sub>Módern</sub>
+
+<sub>The candidate sofa has a similar off-white woven fabric, with soft rounded arms and clean simple lines, matching the desired aesthetic.</sub>
 
 ---
 
@@ -195,23 +217,12 @@ Updated 2026-12-06 16:37 UTC · 313 listings · 0 kr–400.000 kr
 
 **7/10** · **189.800 kr**
 
-<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white"><img src="https://www.ilva.is/library/Images/Products/V009685.png?proc=366x366" width="320"></a>
+<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white-1"><img src="https://www.ilva.is/library/Images/Products/V009685.png?proc=366x366" width="320"></a>
 
-[AIMEE Tungusófi hægri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white)  
+[AIMEE Tungusófi hægri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white-1)  
 <sub>ILVA</sub>
 
-<sub>The sofa matches the color and fabric criteria, with clean lines and a low profile, but the lack of plush back cushions reduces the match score.</sub>
-
----
-
-**7/10** · **189.800 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white"><img src="https://www.ilva.is/library/Images/Products/V009686.png?proc=366x366" width="320"></a>
-
-[AIMEE Tungusófi vinstri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white)  
-<sub>ILVA</sub>
-
-<sub>The sofa has an off-white color and woven fabric that fits the aesthetic, but the design is more minimalist and lacks the plush, relaxed look of the references.</sub>
+<sub>The candidate sofa has a light cream color and soft woven appearance with clean simple lines, matching the target aesthetic, though it lacks the plushness and visible wooden legs of the references.</sub>
 
 ---
 
@@ -512,7 +523,7 @@ Updated 2026-12-06 16:37 UTC · 313 listings · 0 kr–400.000 kr
 
 ---
 
-**6/10** · **149.900 kr** · 🆕
+**6/10** · **149.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=CANTON-Sofi-3ja-saeta-hvitur-med-16-cm-hringlaga-svortum-vidarfotum"><img src="https://www.ilva.is/library/Images/Products/V014821.jpg?proc=366x366" width="320"></a>
 
@@ -578,6 +589,17 @@ Updated 2026-12-06 16:37 UTC · 313 listings · 0 kr–400.000 kr
 
 ---
 
+**6/10** · **219.990 kr**
+
+<a href="https://husgagnahollin.is/vara/eugene-sofi-3s-hip-10-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/03/690332AHIP10-∙-Eugene-sofi-3s-Hip-10-beige-1.webp" width="320"></a>
+
+[Eugene sófi 3s Hip 10 beige](https://husgagnahollin.is/vara/eugene-sofi-3s-hip-10-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The sofa has a light color and soft fabric but contrasting metal legs and straight lines give it a more structured style.</sub>
+
+---
+
 **6/10** · **229.000 kr**
 
 <a href="https://snuran.is/products/furnhouse-maggie-tungusofi-haegri-tunga-tau-grar-serpontun-3-4vikur-1"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/selena-3-seater-sofa-beige.jpg?v=1742138638" width="320"></a>
@@ -597,17 +619,6 @@ Updated 2026-12-06 16:37 UTC · 313 listings · 0 kr–400.000 kr
 <sub>Húsgagnahöllin</sub>
 
 <sub>The candidate is light in color and made of woven fabric, but it features tufting and lacks the loose back cushions and L-shape preferred.</sub>
-
----
-
-**6/10** · **239.900 kr**
-
-<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/pixel-sofi/"><img src="https://modern.is/wp-content/uploads/2023/05/5febccea2eeb4269cd913176728f0318-300x300.jpg" width="320"></a>
-
-[Pixel Modular sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/pixel-sofi/)  
-<sub>Módern</sub>
-
-<sub>The candidate sofa has a modular design and woven fabric that fits the broad category, but the tufted cushions and darker tone deviate from the target aesthetic.</sub>
 
 ---
 
@@ -652,16 +663,5 @@ Updated 2026-12-06 16:37 UTC · 313 listings · 0 kr–400.000 kr
 <sub>JYSK</sub>
 
 <sub>The candidate sofa is a light greige color and has a woven look, with clean lines and an L-shape, matching the general style but with visible legs and less plushness.</sub>
-
----
-
-**6/10** · **299.990 kr** · uppselt
-
-<a href="https://jysk.is/stok-vara/LIDO-tungusofi-vinstri-stone/"><img src="https://jysk.is/library/Images/products/P007673.jpg?proc=366x366" width="320"></a>
-
-[LIDO tungusófi vinstri stone](https://jysk.is/stok-vara/LIDO-tungusofi-vinstri-stone/)  
-<sub>JYSK</sub>
-
-<sub>The sofa has a suitable color and fabric but features more angular lines and visible legs, differing from the desired relaxed, rounded style.</sub>
 
 ---

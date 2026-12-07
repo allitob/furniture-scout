@@ -1,6 +1,6 @@
 # Dining tables
 
-Updated 2026-12-06 16:37 UTC · 79 listings · 5.000 kr–400.000 kr
+Updated 2026-12-07 21:02 UTC · 77 listings · 5.000 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -83,7 +83,7 @@ Updated 2026-12-06 16:37 UTC · 79 listings · 5.000 kr–400.000 kr
 
 ---
 
-**7/10** · **40.000 kr** · 🆕
+**7/10** · **40.000 kr**
 
 <a href="https://bland.is/til-solu/heimilid/stofa/bordstofubord/5310765/"><img src="https://img.bland.is/album/img/219922/m/20261205194934_0.jpg" width="320"></a>
 
@@ -94,7 +94,7 @@ Updated 2026-12-06 16:37 UTC · 79 listings · 5.000 kr–400.000 kr
 
 ---
 
-**7/10** · **115.900 kr**
+**7/10** · **115.900 kr** · uppselt
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=RICHMONT-Bordstofubord-med-fiskibeinamynstri-160x95cm-reyklitadur-eikarsponn"><img src="https://www.ilva.is/library/Images/Products/V013193.jpg?proc=366x366" width="320"></a>
 
@@ -358,17 +358,6 @@ Updated 2026-12-06 16:37 UTC · 79 listings · 5.000 kr–400.000 kr
 
 ---
 
-**4/10** · **30.000 kr** · 🆕
-
-<a href="https://bland.is/til-solu/heimilid/stofa/bord/5308463/"><img src="https://img.bland.is/album/img/376636/m/20261127161751_0.jpg" width="320"></a>
-
-[Borð](https://bland.is/til-solu/heimilid/stofa/bord/5308463/)  
-<sub>Bland (notað) · 120/220 cm</sub>
-
-<sub>The candidate lacks the warm wood tone, rounded edges, and exhibits a more modern design with a black matte finish.</sub>
-
----
-
 **4/10** · **39.990 kr**
 
 <a href="https://jysk.is/stok-vara/ALSTED-bordstofubord-90x160-cm-dokk-eikarlitad/"><img src="https://jysk.is/library/Images/products/P012995.jpg?proc=366x366" width="320"></a>
@@ -388,17 +377,6 @@ Updated 2026-12-06 16:37 UTC · 79 listings · 5.000 kr–400.000 kr
 <sub>JYSK · 140/200/220 cm</sub>
 
 <sub>The table has a slim top with tapered legs but the ceramic material and the color do not match the warm wood aesthetic.</sub>
-
----
-
-**4/10** · **60.000 kr**
-
-<a href="https://bland.is/til-solu/heimilid/stofa/hay-bord-120-cm-i-thvermal/5307218/"><img src="https://img.bland.is/album/img/299151/m/20261122184903_0.jpg" width="320"></a>
-
-[HAY Borð 120 cm í þvermál](https://bland.is/til-solu/heimilid/stofa/hay-bord-120-cm-i-thvermal/5307218/)  
-<sub>Bland (notað) · size?</sub>
-
-<sub>The table has a slim top and slightly tapered legs, but the color and finish do not align with the warm wood tones and matte finish of the reference images.</sub>
 
 ---
 
@@ -663,5 +641,27 @@ Updated 2026-12-06 16:37 UTC · 79 listings · 5.000 kr–400.000 kr
 <sub>JYSK · 160/200/220 cm</sub>
 
 <sub>The table features a metal base and darker wood finish, lacking the warm wood tone, slim top, and wooden legs typical of mid-century Scandinavian style.</sub>
+
+---
+
+**3/10** · **139.990 kr**
+
+<a href="https://jysk.is/stok-vara/ROSLEV-bordstofubord-95x160-cm-ljos-eik-svart/"><img src="https://jysk.is/library/Images/products/P011573.jpg?proc=366x366" width="320"></a>
+
+[ROSLEV borðstofuborð 95x160 cm ljós eik/svart](https://jysk.is/stok-vara/ROSLEV-bordstofubord-95x160-cm-ljos-eik-svart/)  
+<sub>JYSK · 160/200/220 cm</sub>
+
+<sub>The table features a light wood top and metal legs, which does not fit the mid-century Scandinavian style of warm wood tones and wooden legs.</sub>
+
+---
+
+**3/10** · **199.990 kr**
+
+<a href="https://jysk.is/stok-vara/OREBRO-bordstofubord-o120-120x160-200-H75-cm-svart/"><img src="https://jysk.is/library/Images/products/P010726.jpg?proc=366x366" width="320"></a>
+
+[ÖREBRO borðstofuborð ø120 (120x160/200) H75 cm svart](https://jysk.is/stok-vara/OREBRO-bordstofubord-o120-120x160-200-H75-cm-svart/)  
+<sub>JYSK · 160/200/220 cm</sub>
+
+<sub>The table's dark wood finish and sculptural base do not align with the mid-century Scandinavian aesthetic of natural wood tones and simple leg designs.</sub>
 
 ---
