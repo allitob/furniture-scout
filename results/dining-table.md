@@ -1,6 +1,6 @@
 # Dining tables
 
-Updated 2026-12-07 21:02 UTC · 77 listings · 5.000 kr–400.000 kr
+Updated 2026-12-08 19:48 UTC · 76 listings · 5.000 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -50,6 +50,17 @@ Updated 2026-12-07 21:02 UTC · 77 listings · 5.000 kr–400.000 kr
 
 ---
 
+**8/10** · **115.900 kr**
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=RICHMONT-Bordstofubord-med-fiskibeinamynstri-160x95cm-oliuborinn-eikarsponn"><img src="https://www.ilva.is/library/Images/Products/V013192.jpg?proc=366x366" width="320"></a>
+
+[RICHMONT Borðstofuborð með fiskibeinamynstri 160x95cm olíuborinn eikarspónn](https://www.ilva.is/stok-vara/?ProductName=RICHMONT-Bordstofubord-med-fiskibeinamynstri-160x95cm-oliuborinn-eikarsponn)  
+<sub>ILVA · 160 cm</sub>
+
+<sub>The table features a warm, oiled oak finish with a slim top, softly rounded edges, and tapered legs, aligning well with the mid-century Scandinavian aesthetic.</sub>
+
+---
+
 **8/10** · **131.849 kr <sub>was 146.499 kr</sub>**
 
 <a href="https://snuran.is/products/skovby-bordstofubord-staekanlegt-120-serpontun"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/120-4-Copy.png?v=1769187455" width="320"></a>
@@ -94,7 +105,7 @@ Updated 2026-12-07 21:02 UTC · 77 listings · 5.000 kr–400.000 kr
 
 ---
 
-**7/10** · **115.900 kr** · uppselt
+**7/10** · **115.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=RICHMONT-Bordstofubord-med-fiskibeinamynstri-160x95cm-reyklitadur-eikarsponn"><img src="https://www.ilva.is/library/Images/Products/V013193.jpg?proc=366x366" width="320"></a>
 
@@ -531,17 +542,6 @@ Updated 2026-12-07 21:02 UTC · 77 listings · 5.000 kr–400.000 kr
 <sub>Módern · 92/132/150/153/232/253 cm</sub>
 
 <sub>The table has a similar form with tapered legs and a slim top, but the light wood color and possibly veneer top do not match the warm wood tone of the reference style.</sub>
-
----
-
-**3/10** · **10.000 kr**
-
-<a href="https://bland.is/til-solu/heimilid/stofa/bord/5308174/"><img src="https://img.bland.is/album/img/404066/m/20261126135334_0.jpg" width="320"></a>
-
-[Borð](https://bland.is/til-solu/heimilid/stofa/bord/5308174/)  
-<sub>Bland (notað) · 180 cm</sub>
-
-<sub>The candidate table has a slim top but features a metal base and lacks the warm, tapered wooden legs of the mid-century Scandinavian style.</sub>
 
 ---
 

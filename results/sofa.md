@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-07 21:02 UTC · 306 listings · 0 kr–400.000 kr
+Updated 2026-12-08 19:48 UTC · 317 listings · 0 kr–400.000 kr · 1 not scored yet
 
 [← all categories](../results.md)
 
@@ -446,6 +446,17 @@ Updated 2026-12-07 21:02 UTC · 306 listings · 0 kr–400.000 kr
 
 ---
 
+**6/10** · **60.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/soderhamn-thriggja-saeta-sofi-og-saetiseining-fridtun/5311378/"><img src="https://img.bland.is/album/img/194547/m/20261207213723_0.jpg" width="320"></a>
+
+[SÖDERHAMN Þriggja sæta sófi og Sætiseining Fridtun](https://bland.is/til-solu/heimilid/stofa/soderhamn-thriggja-saeta-sofi-og-saetiseining-fridtun/5311378/)  
+<sub>Bland (notað)</sub>
+
+<sub>The sofa has a light cream colour and a soft woven fabric, but it lacks rounded arms and plush cushions, and the legs are not hidden.</sub>
+
+---
+
 **6/10** · **79.990 kr**
 
 <a href="https://jysk.is/stok-vara/SKEJBY-sofaeining-vinstri-tungu-endi-an-bak-sand/"><img src="https://jysk.is/library/Images/products/P011032.jpg?proc=366x366" width="320"></a>
@@ -531,6 +542,17 @@ Updated 2026-12-07 21:02 UTC · 306 listings · 0 kr–400.000 kr
 <sub>ILVA</sub>
 
 <sub>The sofa matches in material and color but lacks the deep, plush design and corner configuration preferred.</sub>
+
+---
+
+**6/10** · **150.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/nylegur-sofi-ur-husgagnahollinni/5311401/"><img src="https://img.bland.is/album/img/69429/m/20261207224443_0.jpg" width="320"></a>
+
+[Nýlegur sófi úr Húsgagnahöllinni](https://bland.is/til-solu/heimilid/stofa/nylegur-sofi-ur-husgagnahollinni/5311401/)  
+<sub>Bland (notað)</sub>
+
+<sub>The color and fabric are appropriate, but the tufting and modern design language diverge from the relaxed look in the references.</sub>
 
 ---
 
@@ -622,6 +644,17 @@ Updated 2026-12-07 21:02 UTC · 306 listings · 0 kr–400.000 kr
 
 ---
 
+**6/10** · **239.900 kr**
+
+<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/pixel-sofi/"><img src="https://modern.is/wp-content/uploads/2023/05/5febccea2eeb4269cd913176728f0318-300x300.jpg" width="320"></a>
+
+[Pixel Modular sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/pixel-sofi/)  
+<sub>Módern</sub>
+
+<sub>The candidate sofa has a modular design and woven fabric that fits the broad category, but the tufted cushions and darker tone deviate from the target aesthetic.</sub>
+
+---
+
 **6/10** · **239.990 kr**
 
 <a href="https://husgagnahollin.is/vara/nes-sofi-3s-forza-5504-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2022/05/Nes-sofi-sofar-3s-Forza-5504-beige-SOF306943.jpg" width="320"></a>
@@ -630,38 +663,5 @@ Updated 2026-12-07 21:02 UTC · 306 listings · 0 kr–400.000 kr
 <sub>Húsgagnahöllin</sub>
 
 <sub>The sofa has a woven fabric in a light tone and simple design but lacks the L-shape or chaise and has visible legs, which differ from the reference aesthetics.</sub>
-
----
-
-**6/10** · **299.000 kr**
-
-<a href="https://bland.is/til-solu/heimilid/stofa/camerich-clouds-sofi/5309017/"><img src="https://img.bland.is/album/img/268659/m/20261129141547_0.jpg" width="320"></a>
-
-[Camerich clouds sófi](https://bland.is/til-solu/heimilid/stofa/camerich-clouds-sofi/5309017/)  
-<sub>Bland (notað)</sub>
-
-<sub>The candidate sofa has clean lines and soft back cushions, but the color and fabric texture do not fully match the light cream and warm greige aesthetic.</sub>
-
----
-
-**6/10** · **299.990 kr**
-
-<a href="https://husgagnahollin.is/vara/willow-sofi-4ja-saeta-hevre-ljos-beige-bm/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/07/Willow-sofi-4ja-saeta-Hevre-ljos-beige-Bm-103234098006-copy-1.webp" width="320"></a>
-
-[Willow sófi 4ja sæta Hevre ljós beige Bm](https://husgagnahollin.is/vara/willow-sofi-4ja-saeta-hevre-ljos-beige-bm/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The sofa has the right color and fabric but lacks the L-shape or chaise preference, and the legs are not hidden or wooden.</sub>
-
----
-
-**6/10** · **299.990 kr**
-
-<a href="https://jysk.is/stok-vara/LIDO-tungusofi-haegri-stone/"><img src="https://jysk.is/library/Images/products/P007672.jpg?proc=366x366" width="320"></a>
-
-[LIDO tungusófi hægri stone](https://jysk.is/stok-vara/LIDO-tungusofi-haegri-stone/)  
-<sub>JYSK</sub>
-
-<sub>The candidate sofa is a light greige color and has a woven look, with clean lines and an L-shape, matching the general style but with visible legs and less plushness.</sub>
 
 ---
