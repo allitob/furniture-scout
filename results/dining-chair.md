@@ -1,6 +1,6 @@
 # Dining chairs
 
-Updated 2026-12-08 19:48 UTC · 124 listings · 0 kr–50.000 kr per piece
+Updated 2026-12-09 22:46 UTC · 123 listings · 0 kr–50.000 kr per piece
 
 [← all categories](../results.md)
 
@@ -39,7 +39,7 @@ Updated 2026-12-08 19:48 UTC · 124 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**8/10** · **12.990 kr** · uppselt
+**8/10** · **12.990 kr**
 
 <a href="https://jysk.is/stok-vara/EJSING-bordstofustoll-beige-dokk-eik/"><img src="https://jysk.is/library/Images/products/P012993.jpg?proc=366x366" width="320"></a>
 
@@ -116,7 +116,7 @@ Updated 2026-12-08 19:48 UTC · 124 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**7/10** · **16.990 kr**
+**7/10** · **22.990 kr**
 
 <a href="https://jysk.is/stok-vara/LYNGHOLM-bordstofustoll-eik-svartur-PU/"><img src="https://jysk.is/library/Images/products/P002099.jpg?proc=366x366" width="320"></a>
 
@@ -413,17 +413,6 @@ Updated 2026-12-08 19:48 UTC · 124 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**5/10** · **12.990 kr**
-
-<a href="https://jysk.is/stok-vara/ADSLEV-bordstofustoll-olivugraenn-eikar-faetur/"><img src="https://jysk.is/library/Images/products/P007517.jpg?proc=366x366" width="320"></a>
-
-[ADSLEV borðstofustóll olivugrænn / eikar fætur](https://jysk.is/stok-vara/ADSLEV-bordstofustoll-olivugraenn-eikar-faetur/)  
-<sub>JYSK</sub>
-
-<sub>The chair has wooden legs and an upholstered seat, but the design is bulkier with armrests and lacks the refined, slim lines of mid-century Scandinavian design.</sub>
-
----
-
 **5/10** · **14.990 kr**
 
 <a href="https://jysk.is/stok-vara/THORUP-bordstofustoll-beige-eikarlitadir-faetur/"><img src="https://jysk.is/library/Images/products/P009219.jpg?proc=366x366" width="320"></a>
@@ -432,28 +421,6 @@ Updated 2026-12-08 19:48 UTC · 124 listings · 0 kr–50.000 kr per piece
 <sub>JYSK</sub>
 
 <sub>The chair has wood legs and a fabric seat, but lacks the curved backrest and slim tapered legs that define the mid-century Scandinavian look.</sub>
-
----
-
-**5/10** · **14.990 kr <sub>was 15.992 kr</sub>**
-
-<a href="https://jysk.is/stok-vara/SOTTRUP-bordstofustoll-beige-svartur/"><img src="https://jysk.is/library/Images/products/P011139.jpg?proc=366x366" width="320"></a>
-
-[SOTTRUP borðstofustóll beige/svartur](https://jysk.is/stok-vara/SOTTRUP-bordstofustoll-beige-svartur/)  
-<sub>JYSK</sub>
-
-<sub>The candidate is a dining chair with upholstered fabric and wood, fitting broadly with the mid-century style but with bulkier proportions and black legs.</sub>
-
----
-
-**5/10** · **15.000 kr**
-
-<a href="https://bland.is/til-solu/heimilid/stofa/fjorir-harbo-bordstofustolar-til-solu/5308297/"><img src="https://img.bland.is/album/img/344424/m/20261126201126_0.jpg" width="320"></a>
-
-[Fjórir HARBO borðstofustólar til sölu](https://bland.is/til-solu/heimilid/stofa/fjorir-harbo-bordstofustolar-til-solu/5308297/)  
-<sub>Bland (notað)</sub>
-
-<sub>The chair has the appropriate use of fabric and wood, but its legs are metal and design is bulkier compared to the mid-century Scandinavian style.</sub>
 
 ---
 
@@ -498,6 +465,28 @@ Updated 2026-12-08 19:48 UTC · 124 listings · 0 kr–50.000 kr per piece
 <sub>JYSK</sub>
 
 <sub>The candidate chair is a dining chair but its bulky build, darker wood tone, and overall heavier style do not match the slim, mid-century Scandinavian aesthetic desired.</sub>
+
+---
+
+**5/10** · **19.990 kr**
+
+<a href="https://jysk.is/stok-vara/SOTTRUP-bordstofustoll-beige-svartur/"><img src="https://jysk.is/library/Images/products/P011139.jpg?proc=366x366" width="320"></a>
+
+[SOTTRUP borðstofustóll beige/svartur](https://jysk.is/stok-vara/SOTTRUP-bordstofustoll-beige-svartur/)  
+<sub>JYSK</sub>
+
+<sub>The candidate is a dining chair with upholstered fabric and wood, fitting broadly with the mid-century style but with bulkier proportions and black legs.</sub>
+
+---
+
+**5/10** · **19.990 kr**
+
+<a href="https://jysk.is/stok-vara/ADSLEV-bordstofustoll-olivugraenn-eikar-faetur/"><img src="https://jysk.is/library/Images/products/P007517.jpg?proc=366x366" width="320"></a>
+
+[ADSLEV borðstofustóll olivugrænn / eikar fætur](https://jysk.is/stok-vara/ADSLEV-bordstofustoll-olivugraenn-eikar-faetur/)  
+<sub>JYSK</sub>
+
+<sub>The chair has wooden legs and an upholstered seat, but the design is bulkier with armrests and lacks the refined, slim lines of mid-century Scandinavian design.</sub>
 
 ---
 
@@ -633,18 +622,18 @@ Updated 2026-12-08 19:48 UTC · 124 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**4/10** · **7.495 kr <sub>was 7.995 kr</sub>**
+**4/10** · **9.995 kr**
 
-<a href="https://jysk.is/stok-vara/JONSTRUP-stoll-hvitur-PU-eikarlitadir-stalfaetur/"><img src="https://jysk.is/library/Images/products/P011411.jpg?proc=366x366" width="320"></a>
+<a href="https://jysk.is/stok-vara/JONSTRUP-stoll-koniak-PU-eikarlitadir-stalfaetur/"><img src="https://jysk.is/library/Images/products/P002193.jpg?proc=366x366" width="320"></a>
 
-[JONSTRUP stóll hvítur/PU eikarlitaðir stálfætur](https://jysk.is/stok-vara/JONSTRUP-stoll-hvitur-PU-eikarlitadir-stalfaetur/)  
+[JONSTRUP stóll koníak/PU eikarlitaðir stálfætur](https://jysk.is/stok-vara/JONSTRUP-stoll-koniak-PU-eikarlitadir-stalfaetur/)  
 <sub>JYSK</sub>
 
-<sub>The chair features metal legs and a smooth plastic seat, which does not match the mid-century Scandinavian aesthetic with wood and fabric detailing.</sub>
+<sub>The candidate chair has metal legs and PU material, diverging from the mid-century Scandinavian aesthetic with wooden legs, warm tones, and textured fabric.</sub>
 
 ---
 
-**4/10** · **7.995 kr**
+**4/10** · **9.995 kr**
 
 <a href="https://jysk.is/stok-vara/BISTRUP-stoll-sand-eik/"><img src="https://jysk.is/library/Images/products/P002410.jpg?proc=366x366" width="320"></a>
 
@@ -657,11 +646,22 @@ Updated 2026-12-08 19:48 UTC · 124 listings · 0 kr–50.000 kr per piece
 
 **4/10** · **9.995 kr**
 
-<a href="https://jysk.is/stok-vara/JONSTRUP-stoll-koniak-PU-eikarlitadir-stalfaetur/"><img src="https://jysk.is/library/Images/products/P002193.jpg?proc=366x366" width="320"></a>
+<a href="https://jysk.is/stok-vara/JONSTRUP-stoll-hvitur-PU-eikarlitadir-stalfaetur/"><img src="https://jysk.is/library/Images/products/P011411.jpg?proc=366x366" width="320"></a>
 
-[JONSTRUP stóll koníak/PU eikarlitaðir stálfætur](https://jysk.is/stok-vara/JONSTRUP-stoll-koniak-PU-eikarlitadir-stalfaetur/)  
+[JONSTRUP stóll hvítur/PU eikarlitaðir stálfætur](https://jysk.is/stok-vara/JONSTRUP-stoll-hvitur-PU-eikarlitadir-stalfaetur/)  
 <sub>JYSK</sub>
 
-<sub>The candidate chair has metal legs and PU material, diverging from the mid-century Scandinavian aesthetic with wooden legs, warm tones, and textured fabric.</sub>
+<sub>The chair features metal legs and a smooth plastic seat, which does not match the mid-century Scandinavian aesthetic with wood and fabric detailing.</sub>
+
+---
+
+**4/10** · **16.990 kr**
+
+<a href="https://jysk.is/stok-vara/MELBY-bordstofustoll-ljosbrunn-svartur/"><img src="https://jysk.is/library/Images/products/P011138.jpg?proc=366x366" width="320"></a>
+
+[MELBY borðstofustóll ljósbrúnn/svartur](https://jysk.is/stok-vara/MELBY-bordstofustoll-ljosbrunn-svartur/)  
+<sub>JYSK</sub>
+
+<sub>The chair has metal legs and a fully upholstered seat that do not fit the warm wood aesthetic of mid-century Scandinavian design.</sub>
 
 ---
