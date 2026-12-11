@@ -1,6 +1,6 @@
 # Dining tables
 
-Updated 2026-12-09 22:46 UTC · 69 listings · 5.000 kr–400.000 kr
+Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -124,6 +124,17 @@ Updated 2026-12-09 22:46 UTC · 69 listings · 5.000 kr–400.000 kr
 <sub>Húsgagnahöllin · size?</sub>
 
 <sub>The candidate table has a sleek wood veneer finish and a warm walnut tone fitting the aesthetic, but the modern conical pedestal base diverges from the tapered leg style typical of mid-century Scandinavian design.</sub>
+
+---
+
+**7/10** · **159.990 kr**
+
+<a href="https://husgagnahollin.is/vara/arun-bordstofubord-95x180cm-espresso/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/10/Arun-bordstofubord-95x180cm-espresso-50164710-1.webp" width="320"></a>
+
+[Arun borðstofuborð 95x180cm espresso](https://husgagnahollin.is/vara/arun-bordstofubord-95x180cm-espresso/)  
+<sub>Húsgagnahöllin · 180 cm</sub>
+
+<sub>The table features a warm wood tone and a simple, slim design with tapered legs, fitting the mid-century Scandinavian aesthetic.</sub>
 
 ---
 
@@ -366,17 +377,6 @@ Updated 2026-12-09 22:46 UTC · 69 listings · 5.000 kr–400.000 kr
 <sub>JYSK · 140/200/220 cm</sub>
 
 <sub>The table has a slim top with tapered legs but the ceramic material and the color do not match the warm wood aesthetic.</sub>
-
----
-
-**4/10** · **54.900 kr** · 🆕
-
-<a href="https://bland.is/til-solu/heimilid/stofa/ikea-morbylaanga-bordstofubord-220-100-cm/5311828/"><img src="https://img.bland.is/album/img/434708/m/20261209155309_0.jpg" width="320"></a>
-
-[IKEA MÖRBYLÅNGA borðstofuborð 220  100 cm](https://bland.is/til-solu/heimilid/stofa/ikea-morbylaanga-bordstofubord-220-100-cm/5311828/)  
-<sub>Bland (notað) · 60/220/275 cm</sub>
-
-<sub>The table has a warm wood tone but lacks the mid-century Scandinavian features such as tapered legs and softly rounded edges, instead favoring a modern minimalist design with a split top and square legs.</sub>
 
 ---
 
@@ -633,17 +633,6 @@ Updated 2026-12-09 22:46 UTC · 69 listings · 5.000 kr–400.000 kr
 
 ---
 
-**2/10** · **30.000 kr**
-
-<a href="https://bland.is/til-solu/heimilid/stofa/eldhusbord-og-stolar/5308615/"><img src="https://img.bland.is/album/img/268659/m/20261128110915_0.jpg" width="320"></a>
-
-[Eldhúsborð og stólar](https://bland.is/til-solu/heimilid/stofa/eldhusbord-og-stolar/5308615/)  
-<sub>Bland (notað) · size?</sub>
-
-<sub>The candidate table has a metal base and lacks the warm wood and mid-century design of the references.</sub>
-
----
-
 **2/10** · **34.990 kr**
 
 <a href="https://jysk.is/stok-vara/KRONDAL-bordstofubord-90x180-cm-svart-marmara-utlit/"><img src="https://jysk.is/library/Images/products/P009155.jpg?proc=366x366" width="320"></a>
@@ -663,5 +652,16 @@ Updated 2026-12-09 22:46 UTC · 69 listings · 5.000 kr–400.000 kr
 <sub>Húsgagnahöllin · 180 cm</sub>
 
 <sub>The table has a laminate top and black legs, contrasting with the warm wood, mid-century Scandinavian style desired.</sub>
+
+---
+
+**2/10** · **128.000 kr**
+
+<a href="https://www.epal.is/products/bord-dapple-160x90-h74-cashmere"><img src="https://cdn.shopify.com/s/files/1/0817/4167/6800/files/9db9b341-9b30-47bc-9396-42c3f925b17b.jpg?v=1771298378" width="320"></a>
+
+[Borð DAPPLE 160x90 H74 Cashmere](https://www.epal.is/products/bord-dapple-160x90-h74-cashmere)  
+<sub>Epal · 160 cm</sub>
+
+<sub>The table is metal with a perforated top, which contrasts the warm wood, tapered wood legs, and mid-century style of the reference images.</sub>
 
 ---

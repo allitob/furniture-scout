@@ -1,6 +1,6 @@
 # Dining chairs
 
-Updated 2026-12-09 22:46 UTC · 123 listings · 0 kr–50.000 kr per piece
+Updated 2026-12-11 00:44 UTC · 124 listings · 0 kr–50.000 kr per piece
 
 [← all categories](../results.md)
 
@@ -556,6 +556,17 @@ Updated 2026-12-09 22:46 UTC · 123 listings · 0 kr–50.000 kr per piece
 
 ---
 
+**5/10** · **37.900 kr**
+
+<a href="https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/"><img src="https://modern.is/wp-content/uploads/2020/08/Arper-Aava4leg-300x300.jpg" width="320"></a>
+
+[Aava stóll](https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/)  
+<sub>Módern</sub>
+
+<sub>The candidate chair has a Scandinavian style but features plastic seat shells and metal legs, which don't align with the mid-century wood-only aesthetic and upholstered seat preference.</sub>
+
+---
+
 **5/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=BASTIA-Bordstofustoll-flettad-mattlakkadir-eikarfaetur"><img src="https://www.ilva.is/library/Images/Products/V009188.jpg?proc=366x366" width="320"></a>
@@ -652,16 +663,5 @@ Updated 2026-12-09 22:46 UTC · 123 listings · 0 kr–50.000 kr per piece
 <sub>JYSK</sub>
 
 <sub>The chair features metal legs and a smooth plastic seat, which does not match the mid-century Scandinavian aesthetic with wood and fabric detailing.</sub>
-
----
-
-**4/10** · **16.990 kr**
-
-<a href="https://jysk.is/stok-vara/MELBY-bordstofustoll-ljosbrunn-svartur/"><img src="https://jysk.is/library/Images/products/P011138.jpg?proc=366x366" width="320"></a>
-
-[MELBY borðstofustóll ljósbrúnn/svartur](https://jysk.is/stok-vara/MELBY-bordstofustoll-ljosbrunn-svartur/)  
-<sub>JYSK</sub>
-
-<sub>The chair has metal legs and a fully upholstered seat that do not fit the warm wood aesthetic of mid-century Scandinavian design.</sub>
 
 ---
