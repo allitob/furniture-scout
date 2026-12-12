@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-11 00:44 UTC · 304 listings · 0 kr–400.000 kr · 1 not scored yet
+Updated 2026-12-12 00:51 UTC · 314 listings · 0 kr–400.000 kr · 1 not scored yet
 
 [← all categories](../results.md)
 
@@ -138,6 +138,17 @@ Updated 2026-12-11 00:44 UTC · 304 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
+**8/10** · **384.900 kr**
+
+<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/"><img src="https://modern.is/wp-content/uploads/2025/08/Photoroom_20250819_014254-2-300x300.png" width="320"></a>
+
+[Bib sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/)  
+<sub>Módern</sub>
+
+<sub>The candidate sofa has a similar off-white woven fabric, with soft rounded arms and clean simple lines, matching the desired aesthetic.</sub>
+
+---
+
 **8/10** · **399.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=RUNAR-Hornsofi-haegri-natural"><img src="https://www.ilva.is/library/Images/Products/V011275.jpg?proc=366x366" width="320"></a>
@@ -237,7 +248,7 @@ Updated 2026-12-11 00:44 UTC · 304 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **250.000 kr** · 🆕
+**7/10** · **250.000 kr**
 
 <a href="https://bland.is/til-solu/heimilid/stofa/nyr-friday-horn-tungu-sofi-til-solu/5312130/"><img src="https://img.bland.is/album/img/76698/m/20261210145728_0.jpg" width="320"></a>
 
@@ -578,6 +589,28 @@ Updated 2026-12-11 00:44 UTC · 304 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
+**6/10** · **224.993 kr** · 🆕
+
+<a href="https://husgagnahollin.is/vara/kare-brink-sofi-3s-ottawa-464-brunn/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/Kare-Brink-sofi-3s-Ottawa-464-brunn-28920464-4-c8da68ee.webp" width="320"></a>
+
+[Kare Brink sófi 3s Ottawa 464 brúnn](https://husgagnahollin.is/vara/kare-brink-sofi-3s-ottawa-464-brunn/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The sofa has a soft woven fabric and rounded arms, but is not L-shaped and the color is darker than desired.</sub>
+
+---
+
+**6/10** · **224.993 kr** · 🆕
+
+<a href="https://husgagnahollin.is/vara/kare-brink-sofi-3s-ottawa-120-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/Kare-Brink-sofi-3s-Ottawa-120-beige-28920120-2-987ca90d.webp" width="320"></a>
+
+[Kare Brink sófi 3s Ottawa 120 beige](https://husgagnahollin.is/vara/kare-brink-sofi-3s-ottawa-120-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The sofa has a warm beige color and soft fabric but lacks an L-shape and has visible taller legs.</sub>
+
+---
+
 **6/10** · **229.000 kr**
 
 <a href="https://snuran.is/products/furnhouse-maggie-tungusofi-haegri-tunga-tau-grar-serpontun-3-4vikur-1"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/selena-3-seater-sofa-beige.jpg?v=1742138638" width="320"></a>
@@ -630,38 +663,5 @@ Updated 2026-12-11 00:44 UTC · 304 listings · 0 kr–400.000 kr · 1 not score
 <sub>Bland (notað)</sub>
 
 <sub>The candidate sofa has clean lines and soft back cushions, but the color and fabric texture do not fully match the light cream and warm greige aesthetic.</sub>
-
----
-
-**6/10** · **299.990 kr**
-
-<a href="https://husgagnahollin.is/vara/willow-sofi-4ja-saeta-hevre-ljos-beige-bm/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/07/Willow-sofi-4ja-saeta-Hevre-ljos-beige-Bm-103234098006-copy-1.webp" width="320"></a>
-
-[Willow sófi 4ja sæta Hevre ljós beige Bm](https://husgagnahollin.is/vara/willow-sofi-4ja-saeta-hevre-ljos-beige-bm/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The sofa has the right color and fabric but lacks the L-shape or chaise preference, and the legs are not hidden or wooden.</sub>
-
----
-
-**6/10** · **299.990 kr**
-
-<a href="https://jysk.is/stok-vara/LIDO-tungusofi-haegri-stone/"><img src="https://jysk.is/library/Images/products/P007672.jpg?proc=366x366" width="320"></a>
-
-[LIDO tungusófi hægri stone](https://jysk.is/stok-vara/LIDO-tungusofi-haegri-stone/)  
-<sub>JYSK</sub>
-
-<sub>The candidate sofa is a light greige color and has a woven look, with clean lines and an L-shape, matching the general style but with visible legs and less plushness.</sub>
-
----
-
-**6/10** · **299.990 kr** · uppselt
-
-<a href="https://jysk.is/stok-vara/LIDO-tungusofi-vinstri-stone/"><img src="https://jysk.is/library/Images/products/P007673.jpg?proc=366x366" width="320"></a>
-
-[LIDO tungusófi vinstri stone](https://jysk.is/stok-vara/LIDO-tungusofi-vinstri-stone/)  
-<sub>JYSK</sub>
-
-<sub>The sofa has a suitable color and fabric but features more angular lines and visible legs, differing from the desired relaxed, rounded style.</sub>
 
 ---

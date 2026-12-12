@@ -1,6 +1,6 @@
 # Dining chairs
 
-Updated 2026-12-11 00:44 UTC · 124 listings · 0 kr–50.000 kr per piece
+Updated 2026-12-12 00:51 UTC · 125 listings · 0 kr–50.000 kr per piece
 
 [← all categories](../results.md)
 
@@ -358,7 +358,18 @@ Updated 2026-12-11 00:44 UTC · 124 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**6/10** · **42.320 kr** · uppselt
+**6/10** · **39.900 kr** · 🆕
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=ADLER-Bordstofustoll-graenn-oliubornir-eikarfaetur"><img src="https://www.ilva.is/library/Images/Products/V013326.jpg?proc=366x366" width="320"></a>
+
+[ADLER Borðstofustóll grænn/olíubornir eikarfætur](https://www.ilva.is/stok-vara/?ProductName=ADLER-Bordstofustoll-graenn-oliubornir-eikarfaetur)  
+<sub>ILVA</sub>
+
+<sub>The chair is a dining chair with wood legs and frame, but the upholstery and wood tone differ from the reference images.</sub>
+
+---
+
+**6/10** · **42.320 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=NEWTON-Bordstofustoll-off-white-reyklitadir-eikarfaetur"><img src="https://www.ilva.is/library/Images/Products/V012584.jpg?proc=366x366" width="320"></a>
 
@@ -600,14 +611,14 @@ Updated 2026-12-11 00:44 UTC · 124 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**5/10** · **39.900 kr**
+**5/10** · **39.900 kr** · 🆕
 
-<a href="https://www.ilva.is/stok-vara/?ProductName=BASTIA-Bordstofustoll-flettad-svartlakkadir-beykifaetur"><img src="https://www.ilva.is/library/Images/Products/V011273.jpg?proc=366x366" width="320"></a>
+<a href="https://www.ilva.is/stok-vara/?ProductName=BASTIA-Bordstofustoll-flettad-lakkadir-reyklitadir-beykifaetur"><img src="https://www.ilva.is/library/Images/Products/V011273.jpg?proc=366x366" width="320"></a>
 
-[BASTIA Borðstofustóll fléttað/svartlakkaðir beykifætur](https://www.ilva.is/stok-vara/?ProductName=BASTIA-Bordstofustoll-flettad-svartlakkadir-beykifaetur)  
+[BASTIA Borðstofustóll fléttað lakkaðir/reyklitaðir beykifætur](https://www.ilva.is/stok-vara/?ProductName=BASTIA-Bordstofustoll-flettad-lakkadir-reyklitadir-beykifaetur)  
 <sub>ILVA</sub>
 
-<sub>The chair has a mid-century Scandinavian look with a solid wood frame and a warm tone, but the woven seat differs from the upholstered style desired.</sub>
+<sub>The chair has a wood frame and simple design but lacks the upholstered seat and curved back typical of the target aesthetic.</sub>
 
 ---
 
@@ -652,16 +663,5 @@ Updated 2026-12-11 00:44 UTC · 124 listings · 0 kr–50.000 kr per piece
 <sub>JYSK</sub>
 
 <sub>The chair has slim tapered legs resembling Scandinavian design, but lacks the curved backrest and warmth of the target aesthetic.</sub>
-
----
-
-**4/10** · **9.995 kr**
-
-<a href="https://jysk.is/stok-vara/JONSTRUP-stoll-hvitur-PU-eikarlitadir-stalfaetur/"><img src="https://jysk.is/library/Images/products/P011411.jpg?proc=366x366" width="320"></a>
-
-[JONSTRUP stóll hvítur/PU eikarlitaðir stálfætur](https://jysk.is/stok-vara/JONSTRUP-stoll-hvitur-PU-eikarlitadir-stalfaetur/)  
-<sub>JYSK</sub>
-
-<sub>The chair features metal legs and a smooth plastic seat, which does not match the mid-century Scandinavian aesthetic with wood and fabric detailing.</sub>
 
 ---

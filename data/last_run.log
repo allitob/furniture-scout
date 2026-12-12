@@ -1,34 +1,34 @@
-Epal: 9586 products in catalog
+Epal: 9591 products in catalog
 Snúran: 713 products in catalog
-Bland: 626 listings scanned
-Húsgagnahöllin: 107 matching products
+Bland: 623 listings scanned
+Húsgagnahöllin: 105 matching products
 Módern: 46 listings parsed from HTML
 Línan: 31 listings parsed from HTML
-ILVA: 84 listings parsed from HTML
+ILVA: 87 listings parsed from HTML
 JYSK: 63 listings parsed from HTML
-[dining-table] 207 candidates within budget (from 11256 listings)
-[dining-table] Opened 68 listing pages for details
-[dining-table] 83 pass price/size filters
-[dining-table] Scored 0 listings with gpt-4o
+[dining-table] 209 candidates within budget (from 11259 listings)
+[dining-table] Opened 72 listing pages for details
+[dining-table] 87 pass price/size filters
+[dining-table] Scored 4 listings with gpt-4o
 [dining-table] Notify: 0 new strong matches
-Húsgagnahöllin: 64 matching products
-Módern: 78 listings parsed from HTML
+Húsgagnahöllin: 62 matching products
+Módern: 75 listings parsed from HTML
 Línan: 33 listings parsed from HTML
-ILVA: 79 listings parsed from HTML
+ILVA: 80 listings parsed from HTML
 JYSK: 120 listings parsed from HTML
-[dining-chair] 208 candidates within budget (from 11299 listings)
-[dining-chair] Opened 3 listing pages for details
-[dining-chair] 208 pass price/size filters
-[dining-chair] Scored 3 listings with gpt-4o
+[dining-chair] 210 candidates within budget (from 11297 listings)
+[dining-chair] Opened 4 listing pages for details
+[dining-chair] 210 pass price/size filters
+[dining-chair] Scored 4 listings with gpt-4o
 [dining-chair] Notify: 0 new strong matches
-Húsgagnahöllin: 154 matching products
-Módern: 101 listings parsed from HTML
+Húsgagnahöllin: 157 matching products
+Módern: 111 listings parsed from HTML
 Línan: 36 listings parsed from HTML
-ILVA: 154 listings parsed from HTML
-JYSK: 135 listings parsed from HTML
-[sofa] 335 candidates within budget (from 11505 listings)
-[sofa] Opened 2 listing pages for details
-[sofa] 335 pass price/size filters
+ILVA: 157 listings parsed from HTML
+JYSK: 126 listings parsed from HTML
+[sofa] 345 candidates within budget (from 11514 listings)
+[sofa] Opened 6 listing pages for details
+[sofa] 345 pass price/size filters
 [sofa] score failed for https://www.ilva.is/stok-vara/?ProductName=CANTON-Sofi-3ja-saeta-taupe-med-16-cm-keilulaga-svortum-vidarfotum: 404 Client Error: Not Found for url: https://www.ilva.is/lisalib/getfile.aspx?itemid=&proc=366x366
-[sofa] Scored 2 listings with gpt-4o
-[sofa] Notify: posted 1 new matches to issue #1
+[sofa] Scored 10 listings with gpt-4o
+[sofa] Notify: 0 new strong matches

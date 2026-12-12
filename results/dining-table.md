@@ -1,19 +1,8 @@
 # Dining tables
 
-Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
+Updated 2026-12-12 00:51 UTC · 73 listings · 5.000 kr–400.000 kr
 
 [← all categories](../results.md)
-
----
-
-**9/10** · **218.249 kr <sub>was 242.499 kr</sub>**
-
-<a href="https://snuran.is/products/skovby-bordstofubord-staekkanlegt-sm-112-serpontun-copy"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/111no_a.jpg?v=1791996107" width="320"></a>
-
-[Skovby - borðstofuborð/stækkanlegt  SM 111 - sérpöntun](https://snuran.is/products/skovby-bordstofubord-staekkanlegt-sm-112-serpontun-copy)  
-<sub>Snúran · 145 cm</sub>
-
-<sub>The table features a warm wood tone, softly rounded edges, tapered legs, and a matte finish, fitting well with the mid-century Scandinavian aesthetic.</sub>
 
 ---
 
@@ -25,6 +14,17 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 <sub>Módern · 90/140/180/200/220/240/260/280 cm</sub>
 
 <sub>The table has a slim top with softly rounded edges and tapered, slightly splayed wooden legs, fitting well with the desired mid-century Scandinavian style.</sub>
+
+---
+
+**9/10** · **242.499 kr**
+
+<a href="https://snuran.is/products/skovby-bordstofubord-staekkanlegt-sm-112-serpontun-copy"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/111no_a.jpg?v=1791996107" width="320"></a>
+
+[Skovby - borðstofuborð/stækkanlegt  SM 111 - sérpöntun](https://snuran.is/products/skovby-bordstofubord-staekkanlegt-sm-112-serpontun-copy)  
+<sub>Snúran · 145 cm</sub>
+
+<sub>The table features a warm wood tone, softly rounded edges, tapered legs, and a matte finish, fitting well with the mid-century Scandinavian aesthetic.</sub>
 
 ---
 
@@ -61,7 +61,7 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 
 ---
 
-**8/10** · **131.849 kr <sub>was 146.499 kr</sub>**
+**8/10** · **146.499 kr**
 
 <a href="https://snuran.is/products/skovby-bordstofubord-staekanlegt-120-serpontun"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/120-4-Copy.png?v=1769187455" width="320"></a>
 
@@ -138,17 +138,6 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 
 ---
 
-**7/10** · **311.849 kr <sub>was 346.499 kr</sub>**
-
-<a href="https://snuran.is/products/skovby-bordstofubord-staekkanlegt-sm108-serpontun-copy"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/108n.png?v=1789487819" width="320"></a>
-
-[Skovby - borðstofuborð/stækkanlegt SM 107 - sérpöntun](https://snuran.is/products/skovby-bordstofubord-staekkanlegt-sm108-serpontun-copy)  
-<sub>Snúran · size?</sub>
-
-<sub>The table has a warm wood veneer and Scandinavian style, with softly rounded corners and tapered legs, fitting well with the reference look.</sub>
-
----
-
 **7/10** · **314.900 kr**
 
 <a href="https://modern.is/shop/husgogn/bord/bordstofubord/klassi-bord/"><img src="https://modern.is/wp-content/uploads/2026/09/Klassi_200x100_AC11_Ben50_Rectangulaer_Harlekin-300x300.jpg" width="320"></a>
@@ -160,7 +149,18 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 
 ---
 
-**7/10** · **324.449 kr <sub>was 360.499 kr</sub>**
+**7/10** · **346.499 kr**
+
+<a href="https://snuran.is/products/skovby-bordstofubord-staekkanlegt-sm108-serpontun-copy"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/108n.png?v=1789487819" width="320"></a>
+
+[Skovby - borðstofuborð/stækkanlegt SM 107 - sérpöntun](https://snuran.is/products/skovby-bordstofubord-staekkanlegt-sm108-serpontun-copy)  
+<sub>Snúran · size?</sub>
+
+<sub>The table has a warm wood veneer and Scandinavian style, with softly rounded corners and tapered legs, fitting well with the reference look.</sub>
+
+---
+
+**7/10** · **360.499 kr**
 
 <a href="https://snuran.is/products/skovby-bordstofubord-staekkanlegt-26-serpontun"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/26E_0aa55126-55a5-45e0-9f8e-06687e14618e.png?v=1769187482" width="320"></a>
 
@@ -237,17 +237,6 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 
 ---
 
-**6/10** · **211.949 kr <sub>was 235.499 kr</sub>**
-
-<a href="https://snuran.is/products/skovby-bordstofubord-staekkanlegt-26-serpontun-copy"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/142E_A.jpg?v=1769187522" width="320"></a>
-
-[Skovby - SM 142 borðstofuborð/stækkanlegt  - sérpöntun](https://snuran.is/products/skovby-bordstofubord-staekkanlegt-26-serpontun-copy)  
-<sub>Snúran · 174 cm</sub>
-
-<sub>The table features a solid wood appearance and a slim top with clean lines, fitting the Scandinavian style, but the wood tone is lighter and the legs are less tapered than the reference images.</sub>
-
----
-
 **6/10** · **219.990 kr**
 
 <a href="https://husgagnahollin.is/vara/nola-bordstofubord-95x180-230-oval-reykt-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/06/Nola-bordstofubord-95x180-230-oval-reykt-eik-51552930.webp" width="320"></a>
@@ -259,7 +248,18 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 
 ---
 
-**6/10** · **261.449 kr <sub>was 290.499 kr</sub>**
+**6/10** · **235.499 kr**
+
+<a href="https://snuran.is/products/skovby-bordstofubord-staekkanlegt-26-serpontun-copy"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/142E_A.jpg?v=1769187522" width="320"></a>
+
+[Skovby - SM 142 borðstofuborð/stækkanlegt  - sérpöntun](https://snuran.is/products/skovby-bordstofubord-staekkanlegt-26-serpontun-copy)  
+<sub>Snúran · 174 cm</sub>
+
+<sub>The table features a solid wood appearance and a slim top with clean lines, fitting the Scandinavian style, but the wood tone is lighter and the legs are less tapered than the reference images.</sub>
+
+---
+
+**6/10** · **290.499 kr**
 
 <a href="https://snuran.is/products/skovby-bordstofubord-staekkanlegt-78-serpontun"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/78EMO.png?v=1769187480" width="320"></a>
 
@@ -270,7 +270,7 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 
 ---
 
-**6/10** · **379.900 kr** · uppselt
+**6/10** · **379.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=SKOVBY-SM11-Bordstofubord-183-275x100cm-muskat-laminat-og-mokkalakkadir-eikarfaetur"><img src="https://www.ilva.is/library/Images/Products/V012993.jpg?proc=366x366" width="320"></a>
 
@@ -501,7 +501,7 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 
 ---
 
-**4/10** · **255.149 kr <sub>was 283.499 kr</sub>**
+**4/10** · **283.499 kr**
 
 <a href="https://snuran.is/products/skovby-bordstofubord-staekkanlegt-116-serpontun"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/116EH_A.jpg?v=1769187518" width="320"></a>
 
@@ -509,17 +509,6 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 <sub>Snúran · 142 cm</sub>
 
 <sub>The table has a simple wooden pedestal and smooth edges, but its light color and modern design diverge from the warm, mid-century look of the references.</sub>
-
----
-
-**4/10** · **262.349 kr <sub>was 291.499 kr</sub>**
-
-<a href="https://snuran.is/products/skovby-bordstofubord-staekanlegt-serpontun-2"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/13.jpg?v=1769187874" width="320"></a>
-
-[Skovby - SM 11 borðstofuborð/stækkanlegt - sérpöntun](https://snuran.is/products/skovby-bordstofubord-staekanlegt-serpontun-2)  
-<sub>Snúran · 183 cm</sub>
-
-<sub>The table's dark wood and angular design differ from the mid-century Scandinavian style with warm tones and rounded edges seen in the reference images.</sub>
 
 ---
 
@@ -531,6 +520,28 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 <sub>Módern · 92/132/150/153/232/253 cm</sub>
 
 <sub>The table has a similar form with tapered legs and a slim top, but the light wood color and possibly veneer top do not match the warm wood tone of the reference style.</sub>
+
+---
+
+**4/10** · **291.499 kr**
+
+<a href="https://snuran.is/products/skovby-bordstofubord-staekanlegt-serpontun-2"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/13.jpg?v=1769187874" width="320"></a>
+
+[Skovby - SM 11 borðstofuborð/stækkanlegt - sérpöntun](https://snuran.is/products/skovby-bordstofubord-staekanlegt-serpontun-2)  
+<sub>Snúran · 183 cm</sub>
+
+<sub>The table's dark wood and angular design differ from the mid-century Scandinavian style with warm tones and rounded edges seen in the reference images.</sub>
+
+---
+
+**3/10** · **10.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/bord/5312164/"><img src="https://img.bland.is/album/img/183897/m/20261210143433_0.jpg" width="320"></a>
+
+[Borð](https://bland.is/til-solu/heimilid/stofa/bord/5312164/)  
+<sub>Bland (notað) · size?</sub>
+
+<sub>The candidate table has a veneered wood surface but features a square shape and patterned design which do not align with the mid-century Scandinavian style of the references.</sub>
 
 ---
 
@@ -589,6 +600,28 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 
 ---
 
+**3/10** · **209.900 kr** · 🆕
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=TRUE-Bordstofubord-160x95cm-straight-faetur-graoliuborin-gegnheil-eik"><img src="https://www.ilva.is/library/Images/Products/V004521.jpg?proc=366x366" width="320"></a>
+
+[TRUE Borðstofuborð 160x95cm straight fætur gráolíuborin gegnheil eik](https://www.ilva.is/stok-vara/?ProductName=TRUE-Bordstofubord-160x95cm-straight-faetur-graoliuborin-gegnheil-eik)  
+<sub>ILVA · 160 cm</sub>
+
+<sub>The table has a solid wood top but features straight, metal legs which do not match the mid-century Scandinavian style of tapered or splayed wooden legs.</sub>
+
+---
+
+**3/10** · **219.900 kr** · 🆕
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=TRUE-Bordstofubord-160x95cm-trapeza-faetur-graoliuborin-gegnheil-eik"><img src="https://www.ilva.is/library/Images/Products/V004523.jpg?proc=366x366" width="320"></a>
+
+[TRUE Borðstofuborð 160x95cm trapeza fætur gráolíuborin gegnheil eik](https://www.ilva.is/stok-vara/?ProductName=TRUE-Bordstofubord-160x95cm-trapeza-faetur-graoliuborin-gegnheil-eik)  
+<sub>ILVA · 160 cm</sub>
+
+<sub>The table has a wood top but features metal legs and a more industrial style, which does not align with the warm wood and mid-century Scandinavian aesthetic.</sub>
+
+---
+
 **3/10** · **287.920 kr <sub>was 359.900 kr</sub>**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=MAGNOLIA-Bordstofubord-O150x75cm-gratt-travertin-mattlakkadur-eikarsponn"><img src="https://www.ilva.is/library/Images/Products/V014109.jpg?proc=366x366" width="320"></a>
@@ -597,17 +630,6 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 <sub>ILVA · 150 cm</sub>
 
 <sub>The table features a matte travertine top with an oak base, which deviates from the warm wood and mid-century style of the references.</sub>
-
----
-
-**3/10** · **310.049 kr <sub>was 344.499 kr</sub>**
-
-<a href="https://snuran.is/products/copy-of-skovby-bordstofubord-staekanlegt-11-serpontun"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/Addatitle_2_340d01c7-80fe-4694-9fd7-512f9d4ee125.jpg?v=1769187893" width="320"></a>
-
-[Skovby - SM 23 borðstofuborð/stækkanlegt  - sérpöntun](https://snuran.is/products/copy-of-skovby-bordstofubord-staekanlegt-11-serpontun)  
-<sub>Snúran · 150 cm</sub>
-
-<sub>The table is light wood and has a simple design, but lacks the mid-century Scandinavian features such as rounded edges, tapered legs, and a warm wood tone.</sub>
 
 ---
 
@@ -622,6 +644,17 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 
 ---
 
+**3/10** · **344.499 kr**
+
+<a href="https://snuran.is/products/copy-of-skovby-bordstofubord-staekanlegt-11-serpontun"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/Addatitle_2_340d01c7-80fe-4694-9fd7-512f9d4ee125.jpg?v=1769187893" width="320"></a>
+
+[Skovby - SM 23 borðstofuborð/stækkanlegt  - sérpöntun](https://snuran.is/products/copy-of-skovby-bordstofubord-staekanlegt-11-serpontun)  
+<sub>Snúran · 150 cm</sub>
+
+<sub>The table is light wood and has a simple design, but lacks the mid-century Scandinavian features such as rounded edges, tapered legs, and a warm wood tone.</sub>
+
+---
+
 **2/10** · **12.000 kr**
 
 <a href="https://bland.is/til-solu/heimilid/eldhus-og-badherbergi/bordstofubord/5308159/"><img src="https://img.bland.is/album/img/394627/m/20261126131452_0.jpg" width="320"></a>
@@ -630,38 +663,5 @@ Updated 2026-12-11 00:44 UTC · 69 listings · 5.000 kr–400.000 kr
 <sub>Bland (notað) · size?</sub>
 
 <sub>The candidate table is sleek and minimalist with a pedestal base, but it lacks the warm wood tone and mid-century elements seen in the reference images.</sub>
-
----
-
-**2/10** · **34.990 kr**
-
-<a href="https://jysk.is/stok-vara/KRONDAL-bordstofubord-90x180-cm-svart-marmara-utlit/"><img src="https://jysk.is/library/Images/products/P009155.jpg?proc=366x366" width="320"></a>
-
-[KRONDAL borðstofuborð 90x180 cm svart/marmara útlit](https://jysk.is/stok-vara/KRONDAL-bordstofubord-90x180-cm-svart-marmara-utlit/)  
-<sub>JYSK · 180/200/220 cm</sub>
-
-<sub>The candidate table has a marble appearance, straight edges, and a block base, contrasting with the warm wood and mid-century design of the references.</sub>
-
----
-
-**2/10** · **119.990 kr**
-
-<a href="https://husgagnahollin.is/vara/single-bordstofubord-90x180-svart-hvitt/"><img src="https://husgagnahollin.is/wp-content/uploads/2019/08/Single-bordstofubord-90x180-svarthvitt-scaled.jpg" width="320"></a>
-
-[Single borðstofuborð 90×180/270 svart/hvítt](https://husgagnahollin.is/vara/single-bordstofubord-90x180-svart-hvitt/)  
-<sub>Húsgagnahöllin · 180 cm</sub>
-
-<sub>The table has a laminate top and black legs, contrasting with the warm wood, mid-century Scandinavian style desired.</sub>
-
----
-
-**2/10** · **128.000 kr**
-
-<a href="https://www.epal.is/products/bord-dapple-160x90-h74-cashmere"><img src="https://cdn.shopify.com/s/files/1/0817/4167/6800/files/9db9b341-9b30-47bc-9396-42c3f925b17b.jpg?v=1771298378" width="320"></a>
-
-[Borð DAPPLE 160x90 H74 Cashmere](https://www.epal.is/products/bord-dapple-160x90-h74-cashmere)  
-<sub>Epal · 160 cm</sub>
-
-<sub>The table is metal with a perforated top, which contrasts the warm wood, tapered wood legs, and mid-century style of the reference images.</sub>
 
 ---
