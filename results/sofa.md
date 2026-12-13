@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-12 23:24 UTC · 288 listings · 0 kr–400.000 kr · 1 not scored yet
+Updated 2026-12-13 23:13 UTC · 310 listings · 0 kr–400.000 kr · 1 not scored yet
 
 [← all categories](../results.md)
 
@@ -204,7 +204,7 @@ Updated 2026-12-12 23:24 UTC · 288 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **169.900 kr** · 🆕
+**7/10** · **169.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=CANTON-Tungusofi-vinstri-hvitur-med-16-cm-keilulaga-reyklitudum-eikarfotum"><img src="https://www.ilva.is/library/Images/Products/V014338.jpg?proc=366x366" width="320"></a>
 
@@ -256,6 +256,17 @@ Updated 2026-12-12 23:24 UTC · 288 listings · 0 kr–400.000 kr · 1 not score
 <sub>Húsgagnahöllin</sub>
 
 <sub>The sofa is a light greige color with a woven fabric, has rounded arms and clean lines, but its back cushions are more structured and the legs are metallic, slightly differing from the target style.</sub>
+
+---
+
+**7/10** · **250.000 kr**
+
+<a href="https://bland.is/til-solu/heimilid/stofa/nyr-friday-horn-tungu-sofi-til-solu/5312130/"><img src="https://img.bland.is/album/img/76698/m/20261210145728_0.jpg" width="320"></a>
+
+[Nýr Friday horn-tungu sófi til sölu](https://bland.is/til-solu/heimilid/stofa/nyr-friday-horn-tungu-sofi-til-solu/5312130/)  
+<sub>Bland (notað)</sub>
+
+<sub>The sofa is a light greige color, with a woven fabric and an L-shaped design, fitting the preferred style and materials, although it has a more structured and less plush appearance compared to the references.</sub>
 
 ---
 
@@ -490,6 +501,17 @@ Updated 2026-12-12 23:24 UTC · 288 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
+**6/10** · **150.000 kr**
+
+<a href="https://bland.is/til-solu/heimilid/stofa/nylegur-sofi-ur-husgagnahollinni/5311401/"><img src="https://img.bland.is/album/img/69429/m/20261207224443_0.jpg" width="320"></a>
+
+[Nýlegur sófi úr Húsgagnahöllinni](https://bland.is/til-solu/heimilid/stofa/nylegur-sofi-ur-husgagnahollinni/5311401/)  
+<sub>Bland (notað)</sub>
+
+<sub>The color and fabric are appropriate, but the tufting and modern design language diverge from the relaxed look in the references.</sub>
+
+---
+
 **6/10** · **179.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=CLEVELANDTungusofihaegriantelope-med-reyklitudum-fotum"><img src="https://www.ilva.is/library/Images/Products/V013288.jpg?proc=366x366" width="320"></a>
@@ -641,27 +663,5 @@ Updated 2026-12-12 23:24 UTC · 288 listings · 0 kr–400.000 kr · 1 not score
 <sub>JYSK</sub>
 
 <sub>The sofa has a suitable color and fabric but features more angular lines and visible legs, differing from the desired relaxed, rounded style.</sub>
-
----
-
-**6/10** · **309.900 kr**
-
-<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/panorama-sofaeiningar/"><img src="https://modern.is/wp-content/uploads/2023/02/22-0182192-300x300.jpg" width="320"></a>
-
-[Panorama sófaeiningar](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/panorama-sofaeiningar/)  
-<sub>Módern</sub>
-
-<sub>The candidate sofa has a woven fabric and a modern design, but the color is darker than the reference and lacks the soft, relaxed look with back cushions.</sub>
-
----
-
-**6/10** · **319.990 kr**
-
-<a href="https://husgagnahollin.is/vara/kos-sofi-3s-jump-beige-bm/"><img src="https://husgagnahollin.is/wp-content/uploads/2019/09/Kos-sofi-3s-Jump-beige-Bm-scaled.jpg" width="320"></a>
-
-[Kos sófi 3s Jump beige Bm](https://husgagnahollin.is/vara/kos-sofi-3s-jump-beige-bm/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The sofa has a light, neutral color and a simple, modern design, but has visible metal legs and lacks the corner or chaise shape preferred.</sub>
 
 ---
