@@ -1,6 +1,6 @@
 # Dining tables
 
-Updated 2026-12-13 23:13 UTC · 72 listings · 5.000 kr–400.000 kr
+Updated 2026-12-15 04:05 UTC · 73 listings · 5.000 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -91,6 +91,17 @@ Updated 2026-12-13 23:13 UTC · 72 listings · 5.000 kr–400.000 kr
 <sub>Bland (notað) · size?</sub>
 
 <sub>The table has a warm wood tone and a slim top, but its base lacks the tapered or splayed legs typical of mid-century style.</sub>
+
+---
+
+**7/10** · **60.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/hay-bord-120-cm-i-thvermal/5313384/"><img src="https://img.bland.is/album/img/299151/m/20261214203207_0.jpg" width="320"></a>
+
+[HAY Borð 120 cm í þvermál](https://bland.is/til-solu/heimilid/stofa/hay-bord-120-cm-i-thvermal/5313384/)  
+<sub>Bland (notað) · size?</sub>
+
+<sub>The table shows a slim, rounded top and a matte, warm wood tone, fitting the style, but the photo doesn't reveal details of the legs or base.</sub>
 
 ---
 
@@ -303,7 +314,7 @@ Updated 2026-12-13 23:13 UTC · 72 listings · 5.000 kr–400.000 kr
 
 ---
 
-**5/10** · **40.000 kr** · 🆕
+**5/10** · **40.000 kr**
 
 <a href="https://bland.is/til-solu/heimilid/stofa/bordstofubord/5312723/"><img src="https://img.bland.is/album/img/219922/m/20261212163725_0.jpg" width="320"></a>
 
@@ -534,7 +545,7 @@ Updated 2026-12-13 23:13 UTC · 72 listings · 5.000 kr–400.000 kr
 
 ---
 
-**3/10** · **10.000 kr**
+**3/10** · **5.000 kr <sub>was 10.000 kr</sub>**
 
 <a href="https://bland.is/til-solu/heimilid/stofa/bord/5312164/"><img src="https://img.bland.is/album/img/183897/m/20261210143433_0.jpg" width="320"></a>
 
@@ -652,16 +663,5 @@ Updated 2026-12-13 23:13 UTC · 72 listings · 5.000 kr–400.000 kr
 <sub>Snúran · 150 cm</sub>
 
 <sub>The table is light wood and has a simple design, but lacks the mid-century Scandinavian features such as rounded edges, tapered legs, and a warm wood tone.</sub>
-
----
-
-**2/10** · **12.000 kr**
-
-<a href="https://bland.is/til-solu/heimilid/eldhus-og-badherbergi/bordstofubord/5308159/"><img src="https://img.bland.is/album/img/394627/m/20261126131452_0.jpg" width="320"></a>
-
-[Borðstofuborð](https://bland.is/til-solu/heimilid/eldhus-og-badherbergi/bordstofubord/5308159/)  
-<sub>Bland (notað) · size?</sub>
-
-<sub>The candidate table is sleek and minimalist with a pedestal base, but it lacks the warm wood tone and mid-century elements seen in the reference images.</sub>
 
 ---
