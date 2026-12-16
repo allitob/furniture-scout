@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-16 03:14 UTC · 306 listings · 0 kr–400.000 kr · 1 not scored yet
+Updated 2026-12-16 18:26 UTC · 334 listings · 0 kr–400.000 kr · 1 not scored yet
 
 [← all categories](../results.md)
 
@@ -80,6 +80,17 @@ Updated 2026-12-16 03:14 UTC · 306 listings · 0 kr–400.000 kr · 1 not score
 <sub>ILVA</sub>
 
 <sub>The sofa has a light cream color, simple clean lines, short wooden legs, and an L-shaped design, matching the relaxed and minimalist aesthetic.</sub>
+
+---
+
+**8/10** · **189.800 kr**
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white-1"><img src="https://www.ilva.is/library/Images/Products/V009686.png?proc=366x366" width="320"></a>
+
+[AIMEE Tungusófi vinstri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white-1)  
+<sub>ILVA</sub>
+
+<sub>The sofa has an off-white color, soft fabric, clean lines, hidden legs, and fits the L-shaped design preference.</sub>
 
 ---
 
@@ -228,23 +239,12 @@ Updated 2026-12-16 03:14 UTC · 306 listings · 0 kr–400.000 kr · 1 not score
 
 **7/10** · **189.800 kr**
 
-<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white"><img src="https://www.ilva.is/library/Images/Products/V009685.png?proc=366x366" width="320"></a>
+<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white-1"><img src="https://www.ilva.is/library/Images/Products/V009685.png?proc=366x366" width="320"></a>
 
-[AIMEE Tungusófi hægri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white)  
+[AIMEE Tungusófi hægri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white-1)  
 <sub>ILVA</sub>
 
-<sub>The sofa matches the color and fabric criteria, with clean lines and a low profile, but the lack of plush back cushions reduces the match score.</sub>
-
----
-
-**7/10** · **189.800 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white"><img src="https://www.ilva.is/library/Images/Products/V009686.png?proc=366x366" width="320"></a>
-
-[AIMEE Tungusófi vinstri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white)  
-<sub>ILVA</sub>
-
-<sub>The sofa has an off-white color and woven fabric that fits the aesthetic, but the design is more minimalist and lacks the plush, relaxed look of the references.</sub>
+<sub>The candidate sofa has a light cream color and soft woven appearance with clean simple lines, matching the target aesthetic, though it lacks the plushness and visible wooden legs of the references.</sub>
 
 ---
 
@@ -281,6 +281,17 @@ Updated 2026-12-16 03:14 UTC · 306 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
+**7/10** · **250.000 kr**
+
+<a href="https://bland.is/til-solu/heimilid/stofa/nyr-friday-hornsofi-til-solu/5312130/"><img src="https://img.bland.is/album/img/76698/m/20261211112104_0.jpg" width="320"></a>
+
+[Nýr Friday hornsófi til sölu](https://bland.is/til-solu/heimilid/stofa/nyr-friday-hornsofi-til-solu/5312130/)  
+<sub>Bland (notað)</sub>
+
+<sub>The sofa has a light neutral tone and soft fabric, matching the relaxed and simple lines, though the base is more visible and the legs are not wood.</sub>
+
+---
+
 **7/10** · **258.930 kr <sub>was 369.900 kr</sub>**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=HEAVEN-Sofi-3ja-saeta-off-white"><img src="https://www.ilva.is/library/Images/Products/V011514.jpg?proc=366x366" width="320"></a>
@@ -314,7 +325,7 @@ Updated 2026-12-16 03:14 UTC · 306 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **286.930 kr** · 🆕
+**7/10** · **286.930 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=HEAVEN-Sofi-3ja-saeta-XL-off-white"><img src="https://www.ilva.is/library/Images/Products/V011179.jpg?proc=366x366" width="320"></a>
 
@@ -369,7 +380,7 @@ Updated 2026-12-16 03:14 UTC · 306 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **319.990 kr** · 🆕
+**7/10** · **319.990 kr**
 
 <a href="https://husgagnahollin.is/vara/friday-hornsofi-haegri-mito-beige-sb/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/10/Friday-hornsofi-haegri-Mito-beige-10.jpg" width="320"></a>
 
@@ -567,6 +578,17 @@ Updated 2026-12-16 03:14 UTC · 306 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
+**6/10** · **150.000 kr**
+
+<a href="https://bland.is/til-solu/heimilid/stofa/nylegur-sofi-ur-husgagnahollinni/5311401/"><img src="https://img.bland.is/album/img/69429/m/20261207224443_0.jpg" width="320"></a>
+
+[Nýlegur sófi úr Húsgagnahöllinni](https://bland.is/til-solu/heimilid/stofa/nylegur-sofi-ur-husgagnahollinni/5311401/)  
+<sub>Bland (notað)</sub>
+
+<sub>The color and fabric are appropriate, but the tufting and modern design language diverge from the relaxed look in the references.</sub>
+
+---
+
 **6/10** · **179.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=CLEVELANDTungusofihaegriantelope-med-reyklitudum-fotum"><img src="https://www.ilva.is/library/Images/Products/V013288.jpg?proc=366x366" width="320"></a>
@@ -641,27 +663,5 @@ Updated 2026-12-16 03:14 UTC · 306 listings · 0 kr–400.000 kr · 1 not score
 <sub>Húsgagnahöllin</sub>
 
 <sub>The sofa has a warm beige color and soft fabric but lacks an L-shape and has visible taller legs.</sub>
-
----
-
-**6/10** · **229.000 kr**
-
-<a href="https://snuran.is/products/furnhouse-maggie-tungusofi-haegri-tunga-tau-grar-serpontun-3-4vikur-1"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/selena-3-seater-sofa-beige.jpg?v=1742138638" width="320"></a>
-
-[SELENA sófi - 3ja sæta](https://snuran.is/products/furnhouse-maggie-tungusofi-haegri-tunga-tau-grar-serpontun-3-4vikur-1)  
-<sub>Snúran</sub>
-
-<sub>The sofa has a light color and simple design but lacks plush loose back cushions and low base, and has visible metal legs.</sub>
-
----
-
-**6/10** · **229.990 kr**
-
-<a href="https://husgagnahollin.is/vara/borg-sofi-3s-akl-638-4-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/Borg-sofi-3s-akl-638-4-beige-MK62553SJYM6384-1-1.webp" width="320"></a>
-
-[Borg sófi 3s ákl 638-4 beige](https://husgagnahollin.is/vara/borg-sofi-3s-akl-638-4-beige/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The candidate is light in color and made of woven fabric, but it features tufting and lacks the loose back cushions and L-shape preferred.</sub>
 
 ---

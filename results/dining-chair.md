@@ -1,6 +1,6 @@
 # Dining chairs
 
-Updated 2026-12-16 03:14 UTC · 118 listings · 0 kr–50.000 kr per piece
+Updated 2026-12-16 18:26 UTC · 130 listings · 0 kr–50.000 kr per piece
 
 [← all categories](../results.md)
 
@@ -193,6 +193,17 @@ Updated 2026-12-16 03:14 UTC · 118 listings · 0 kr–50.000 kr per piece
 
 ---
 
+**6/10** · **no price <sub>free or offer — check</sub>**
+
+<a href="https://bland.is/til-solu/heimilid/stofa/danskir-tekk-stolar/5312635/"><img src="https://img.bland.is/album/img/143588/m/20261212131052_0.jpg" width="320"></a>
+
+[Danskir tekk stólar](https://bland.is/til-solu/heimilid/stofa/danskir-tekk-stolar/5312635/)  
+<sub>Bland (notað)</sub>
+
+<sub>The chairs have a mid-century design with wooden frames and slim tapered legs, but the patterned upholstery detracts from the target minimalist aesthetic.</sub>
+
+---
+
 **6/10** · **12.990 kr**
 
 <a href="https://jysk.is/stok-vara/EJSING-bordstofustoll-brunn-ljos-eik/"><img src="https://jysk.is/library/Images/products/P012994.jpg?proc=366x366" width="320"></a>
@@ -369,6 +380,17 @@ Updated 2026-12-16 03:14 UTC · 118 listings · 0 kr–50.000 kr per piece
 
 ---
 
+**6/10** · **160.000 kr <sub>4 stk · 40.000 kr/stk</sub>**
+
+<a href="https://bland.is/til-solu/heimilid/stofa/tekk-stolar-til-solu/5312603/"><img src="https://img.bland.is/album/img/163027/m/20261212114827_0.jpg" width="320"></a>
+
+[Tekk stólar til sölu](https://bland.is/til-solu/heimilid/stofa/tekk-stolar-til-solu/5312603/)  
+<sub>Bland (notað)</sub>
+
+<sub>The chair has a solid wood frame and a mid-century design, but features a high backrest and dark upholstered seat, which differs from the reference's preferences for a lower, curved backrest and light fabric.</sub>
+
+---
+
 **6/10** · **42.320 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=NEWTON-Bordstofustoll-off-white-reyklitadir-eikarfaetur"><img src="https://www.ilva.is/library/Images/Products/V012584.jpg?proc=366x366" width="320"></a>
@@ -410,6 +432,17 @@ Updated 2026-12-16 03:14 UTC · 118 listings · 0 kr–50.000 kr per piece
 <sub>ILVA</sub>
 
 <sub>The chair has a solid wood frame with slim, tapered legs and a curved back, but the upholstery and seat color do not fully match the target aesthetic.</sub>
+
+---
+
+**5/10** · **2.500 kr**
+
+<a href="https://bland.is/til-solu/heimilid/eldhus-og-badherbergi/stolar-norraryd/5310859/"><img src="https://img.bland.is/album/img/157101/m/20261206095805_0.jpg" width="320"></a>
+
+[Stólar Norraryd](https://bland.is/til-solu/heimilid/eldhus-og-badherbergi/stolar-norraryd/5310859/)  
+<sub>Bland (notað)</sub>
+
+<sub>The chair is a dining chair with a Scandinavian design but lacks the warmth of natural wood tone and textile upholstery, instead featuring a painted finish and different backrest style.</sub>
 
 ---
 
@@ -556,6 +589,17 @@ Updated 2026-12-16 03:14 UTC · 118 listings · 0 kr–50.000 kr per piece
 
 ---
 
+**5/10** · **37.900 kr**
+
+<a href="https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/"><img src="https://modern.is/wp-content/uploads/2020/08/Arper-Aava4leg-300x300.jpg" width="320"></a>
+
+[Aava stóll](https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/)  
+<sub>Módern</sub>
+
+<sub>The candidate chair has a Scandinavian style but features plastic seat shells and metal legs, which don't align with the mid-century wood-only aesthetic and upholstered seat preference.</sub>
+
+---
+
 **5/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=BASTIA-Bordstofustoll-flettad-mattlakkadir-eikarfaetur"><img src="https://www.ilva.is/library/Images/Products/V009188.jpg?proc=366x366" width="320"></a>
@@ -619,49 +663,5 @@ Updated 2026-12-16 03:14 UTC · 118 listings · 0 kr–50.000 kr per piece
 <sub>Epal</sub>
 
 <sub>The chair has a wood back and seat, but the metal legs and simpler design do not fully match the mid-century Scandinavian aesthetic.</sub>
-
----
-
-**4/10** · **9.995 kr**
-
-<a href="https://jysk.is/stok-vara/JONSTRUP-stoll-koniak-PU-eikarlitadir-stalfaetur/"><img src="https://jysk.is/library/Images/products/P002193.jpg?proc=366x366" width="320"></a>
-
-[JONSTRUP stóll koníak/PU eikarlitaðir stálfætur](https://jysk.is/stok-vara/JONSTRUP-stoll-koniak-PU-eikarlitadir-stalfaetur/)  
-<sub>JYSK</sub>
-
-<sub>The candidate chair has metal legs and PU material, diverging from the mid-century Scandinavian aesthetic with wooden legs, warm tones, and textured fabric.</sub>
-
----
-
-**4/10** · **9.995 kr**
-
-<a href="https://jysk.is/stok-vara/BISTRUP-stoll-sand-eik/"><img src="https://jysk.is/library/Images/products/P002410.jpg?proc=366x366" width="320"></a>
-
-[BISTRUP stóll sand/eik](https://jysk.is/stok-vara/BISTRUP-stoll-sand-eik/)  
-<sub>JYSK</sub>
-
-<sub>The chair has slim tapered legs resembling Scandinavian design, but lacks the curved backrest and warmth of the target aesthetic.</sub>
-
----
-
-**4/10** · **9.995 kr**
-
-<a href="https://jysk.is/stok-vara/JONSTRUP-stoll-hvitur-PU-eikarlitadir-stalfaetur/"><img src="https://jysk.is/library/Images/products/P011411.jpg?proc=366x366" width="320"></a>
-
-[JONSTRUP stóll hvítur/PU eikarlitaðir stálfætur](https://jysk.is/stok-vara/JONSTRUP-stoll-hvitur-PU-eikarlitadir-stalfaetur/)  
-<sub>JYSK</sub>
-
-<sub>The chair features metal legs and a smooth plastic seat, which does not match the mid-century Scandinavian aesthetic with wood and fabric detailing.</sub>
-
----
-
-**4/10** · **11.990 kr <sub>was 19.990 kr</sub>**
-
-<a href="https://jysk.is/stok-vara/SALEN-bordstofustoll-beige/"><img src="https://jysk.is/library/Images/products/P012405.jpg?proc=366x366" width="320"></a>
-
-[JÓLAHÁTÍÐ 40% SALEN borðstofustóll beige](https://jysk.is/stok-vara/SALEN-bordstofustoll-beige/)  
-<sub>JYSK</sub>
-
-<sub>The chair has the right upholstery but features metal legs and a bulkier look, deviating from the mid-century Scandinavian style.</sub>
 
 ---
