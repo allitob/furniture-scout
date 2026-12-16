@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not scored yet
+Updated 2026-12-16 03:14 UTC · 306 listings · 0 kr–400.000 kr · 1 not scored yet
 
 [← all categories](../results.md)
 
@@ -10,7 +10,7 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 
 <a href="https://jysk.is/stok-vara/LYBY-tungusofi-sand/"><img src="https://jysk.is/library/Images/products/P009394XXX.jpg?proc=366x366" width="320"></a>
 
-[LYBY tungusófi sand](https://jysk.is/stok-vara/LYBY-tungusofi-sand/)  
+[JÓLAHÁTÍÐ 22% VINSÆL LYBY tungusófi sand](https://jysk.is/stok-vara/LYBY-tungusofi-sand/)  
 <sub>JYSK</sub>
 
 <sub>The candidate sofa is a light greige color with a soft woven fabric, featuring a relaxed and deep design, plush back cushions, and simple lines, matching the aesthetic of the references closely.</sub>
@@ -54,7 +54,7 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 
 <a href="https://jysk.is/stok-vara/LYBY-sofi-3ja-saeta-sand/"><img src="https://jysk.is/library/Images/products/P009393.jpg?proc=366x366" width="320"></a>
 
-[LYBY sófi 3ja sæta sand](https://jysk.is/stok-vara/LYBY-sofi-3ja-saeta-sand/)  
+[JÓLAHÁTÍÐ 23% LYBY sófi 3ja sæta sand](https://jysk.is/stok-vara/LYBY-sofi-3ja-saeta-sand/)  
 <sub>JYSK</sub>
 
 <sub>The sofa matches the aesthetic with its light, warm greige color and soft woven fabric, featuring simple lines and plush cushions.</sub>
@@ -98,7 +98,7 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 
 <a href="https://jysk.is/stok-vara/LYBY-hornsofi-m-opnum-enda-sand/"><img src="https://jysk.is/library/Images/products/P009391.jpg?proc=366x366" width="320"></a>
 
-[LYBY hornsófi m/opnum enda sand](https://jysk.is/stok-vara/LYBY-hornsofi-m-opnum-enda-sand/)  
+[JÓLAHÁTÍÐ 22% LYBY hornsófi m/opnum enda sand](https://jysk.is/stok-vara/LYBY-hornsofi-m-opnum-enda-sand/)  
 <sub>JYSK</sub>
 
 <sub>The sofa features a light cream color, soft fabric appearance, plush cushions, and clean lines. It matches the relaxed style, though slightly more structured than the reference images.</sub>
@@ -109,10 +109,32 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 
 <a href="https://jysk.is/stok-vara/LYBY-hornsofi-sand/"><img src="https://jysk.is/library/Images/products/P009390.jpg?proc=366x366" width="320"></a>
 
-[LYBY hornsófi sand](https://jysk.is/stok-vara/LYBY-hornsofi-sand/)  
+[JÓLAHÁTÍÐ 21% LYBY hornsófi sand](https://jysk.is/stok-vara/LYBY-hornsofi-sand/)  
 <sub>JYSK</sub>
 
 <sub>The sofa matches the desired aesthetic with its light color, soft woven fabric, and modular design, though the legs are visible and slightly detract from the overall match.</sub>
+
+---
+
+**8/10** · **349.990 kr**
+
+<a href="https://jysk.is/stok-vara/VARDO-tungusofi-haegri-beige/"><img src="https://jysk.is/library/Images/products/P013101.jpg?proc=366x366" width="320"></a>
+
+[JÓLAHÁTÍÐ 26% VARDO tungusófi hægri beige](https://jysk.is/stok-vara/VARDO-tungusofi-haegri-beige/)  
+<sub>JYSK</sub>
+
+<sub>The sofa has a light, neutral color, soft fabric, and relaxed design with loose cushions and soft rounded arms, matching the desired aesthetic.</sub>
+
+---
+
+**8/10** · **349.990 kr**
+
+<a href="https://jysk.is/stok-vara/VARDO-tungusofi-vinstri-beige/"><img src="https://jysk.is/library/Images/products/P013100.jpg?proc=366x366" width="320"></a>
+
+[JÓLAHÁTÍÐ 26% VARDO tungusófi vinstri beige](https://jysk.is/stok-vara/VARDO-tungusofi-vinstri-beige/)  
+<sub>JYSK</sub>
+
+<sub>The sofa has a soft woven or linen-look fabric in a light cream color with soft rounded arms, loose-looking cushions, and a relaxed, deep design, which aligns well with the reference.</sub>
 
 ---
 
@@ -124,6 +146,17 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 <sub>Húsgagnahöllin</sub>
 
 <sub>The candidate sofa has a light cream color, soft fabric, plush back cushions, rounded arms, clean lines, and hidden legs, fitting well with the target aesthetic.</sub>
+
+---
+
+**8/10** · **384.900 kr**
+
+<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/"><img src="https://modern.is/wp-content/uploads/2025/08/Photoroom_20250819_014254-2-300x300.png" width="320"></a>
+
+[Bib sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/)  
+<sub>Módern</sub>
+
+<sub>The candidate sofa has a similar off-white woven fabric, with soft rounded arms and clean simple lines, matching the desired aesthetic.</sub>
 
 ---
 
@@ -248,17 +281,6 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **250.000 kr** · 🆕
-
-<a href="https://bland.is/til-solu/heimilid/stofa/nyr-friday-hornsofi-til-solu/5312130/"><img src="https://img.bland.is/album/img/76698/m/20261211112104_0.jpg" width="320"></a>
-
-[Nýr Friday hornsófi til sölu](https://bland.is/til-solu/heimilid/stofa/nyr-friday-hornsofi-til-solu/5312130/)  
-<sub>Bland (notað)</sub>
-
-<sub>The sofa has a light neutral tone and soft fabric, matching the relaxed and simple lines, though the base is more visible and the legs are not wood.</sub>
-
----
-
 **7/10** · **258.930 kr <sub>was 369.900 kr</sub>**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=HEAVEN-Sofi-3ja-saeta-off-white"><img src="https://www.ilva.is/library/Images/Products/V011514.jpg?proc=366x366" width="320"></a>
@@ -292,11 +314,33 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
+**7/10** · **286.930 kr** · 🆕
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=HEAVEN-Sofi-3ja-saeta-XL-off-white"><img src="https://www.ilva.is/library/Images/Products/V011179.jpg?proc=366x366" width="320"></a>
+
+[HEAVEN Sófi 3ja sæta XL off white](https://www.ilva.is/stok-vara/?ProductName=HEAVEN-Sofi-3ja-saeta-XL-off-white)  
+<sub>ILVA</sub>
+
+<sub>The sofa has the desired light color and fabric texture with clean lines, but it lacks the L-shape and looser cushions.</sub>
+
+---
+
+**7/10** · **299.990 kr**
+
+<a href="https://jysk.is/stok-vara/RJUKAN-4-saeta-sofi-260x99x84-cm-beige/"><img src="https://jysk.is/library/Images/products/P012329.jpg?proc=366x366" width="320"></a>
+
+[JÓLAHÁTÍÐ 23% RJUKAN 4 sæta sófi 260x99x84 cm beige](https://jysk.is/stok-vara/RJUKAN-4-saeta-sofi-260x99x84-cm-beige/)  
+<sub>JYSK</sub>
+
+<sub>The candidate sofa has a light color and woven fabric, with clean lines and a minimalist design, but it lacks loose back cushions and the L-shape configuration.</sub>
+
+---
+
 **7/10** · **299.990 kr**
 
 <a href="https://jysk.is/stok-vara/LIDO-tungusofi-vinstri-beige/"><img src="https://jysk.is/library/Images/products/P006677XX.jpg?proc=366x366" width="320"></a>
 
-[LIDO tungusófi vinstri beige](https://jysk.is/stok-vara/LIDO-tungusofi-vinstri-beige/)  
+[JÓLAHÁTÍÐ 30% LIDO tungusófi vinstri beige](https://jysk.is/stok-vara/LIDO-tungusofi-vinstri-beige/)  
 <sub>JYSK</sub>
 
 <sub>The candidate sofa matches the desired aesthetic with its light beige color, soft fabric, and minimalist design, although the visible legs are not short or wooden.</sub>
@@ -307,7 +351,7 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 
 <a href="https://jysk.is/stok-vara/LIDO-tungusofi-haegri-beige/"><img src="https://jysk.is/library/Images/products/P006674.jpg?proc=366x366" width="320"></a>
 
-[LIDO tungusófi hægri beige](https://jysk.is/stok-vara/LIDO-tungusofi-haegri-beige/)  
+[JÓLAHÁTÍÐ 30% LIDO tungusófi hægri beige](https://jysk.is/stok-vara/LIDO-tungusofi-haegri-beige/)  
 <sub>JYSK</sub>
 
 <sub>The sofa has a light color and woven texture, and its clean lines and L-shaped design align with the target aesthetic, but the exposed legs and visible base slightly detract from a perfect match.</sub>
@@ -322,6 +366,17 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 <sub>Húsgagnahöllin</sub>
 
 <sub>The sofa has a light beige color and soft fabric with simple lines, matching the desired relaxed and deep style, but the visible metal legs differ from the hidden wooden legs preferred.</sub>
+
+---
+
+**7/10** · **319.990 kr** · 🆕
+
+<a href="https://husgagnahollin.is/vara/friday-hornsofi-haegri-mito-beige-sb/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/10/Friday-hornsofi-haegri-Mito-beige-10.jpg" width="320"></a>
+
+[Friday hornsófi hægri Mito beige Sb](https://husgagnahollin.is/vara/friday-hornsofi-haegri-mito-beige-sb/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The color and fabric are suitable with clean lines and a low profile, but the legs are not fully hidden and the back cushions are not as plush or loose as desired.</sub>
 
 ---
 
@@ -355,6 +410,28 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 <sub>Húsgagnahöllin</sub>
 
 <sub>The sofa's color and fabric closely match the desired aesthetic, though the minimalist design and visible seams give it a more structured look than the relaxed style preferred.</sub>
+
+---
+
+**7/10** · **349.990 kr**
+
+<a href="https://jysk.is/stok-vara/VARDO-tungusofi-haegri-brunn/"><img src="https://jysk.is/library/Images/products/P013103.jpg?proc=366x366" width="320"></a>
+
+[JÓLAHÁTÍÐ 26% VARDO tungusófi hægri brúnn](https://jysk.is/stok-vara/VARDO-tungusofi-haegri-brunn/)  
+<sub>JYSK</sub>
+
+<sub>The sofa has the L-shape, fabric material, and simple lines that align with the aesthetic, but the color is slightly darker than ideal and the style is more structured.</sub>
+
+---
+
+**7/10** · **349.990 kr**
+
+<a href="https://jysk.is/stok-vara/VARDO-tungusofi-vinstri-brunn/"><img src="https://jysk.is/library/Images/products/P013102.jpg?proc=366x366" width="320"></a>
+
+[JÓLAHÁTÍÐ 26% VARDO tungusófi vinstri brúnn](https://jysk.is/stok-vara/VARDO-tungusofi-vinstri-brunn/)  
+<sub>JYSK</sub>
+
+<sub>The candidate sofa has a soft woven texture and a warm neutral color fitting the aesthetic, but its blocky form and visible modular joints are less relaxed than the references.</sub>
 
 ---
 
@@ -439,7 +516,7 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 
 <a href="https://jysk.is/stok-vara/LYBY-sofi-2ja-saeta-sand/"><img src="https://jysk.is/library/Images/products/P009392.jpg?proc=366x366" width="320"></a>
 
-[LYBY sófi 2ja sæta sand](https://jysk.is/stok-vara/LYBY-sofi-2ja-saeta-sand/)  
+[JÓLAHÁTÍÐ 21% LYBY sófi 2ja sæta sand](https://jysk.is/stok-vara/LYBY-sofi-2ja-saeta-sand/)  
 <sub>JYSK</sub>
 
 <sub>The sofa has a light color, simple lines, and soft cushions, but it's not an L-shaped chaise and the legs are somewhat visible.</sub>
@@ -490,17 +567,6 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **150.000 kr**
-
-<a href="https://bland.is/til-solu/heimilid/stofa/nylegur-sofi-ur-husgagnahollinni/5311401/"><img src="https://img.bland.is/album/img/69429/m/20261207224443_0.jpg" width="320"></a>
-
-[Nýlegur sófi úr Húsgagnahöllinni](https://bland.is/til-solu/heimilid/stofa/nylegur-sofi-ur-husgagnahollinni/5311401/)  
-<sub>Bland (notað)</sub>
-
-<sub>The color and fabric are appropriate, but the tufting and modern design language diverge from the relaxed look in the references.</sub>
-
----
-
 **6/10** · **179.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=CLEVELANDTungusofihaegriantelope-med-reyklitudum-fotum"><img src="https://www.ilva.is/library/Images/Products/V013288.jpg?proc=366x366" width="320"></a>
@@ -538,7 +604,7 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 
 <a href="https://jysk.is/stok-vara/LIDO-3ja-saeta-sofi-beige/"><img src="https://jysk.is/library/Images/products/P008155.jpg?proc=366x366" width="320"></a>
 
-[LIDO 3ja sæta sófi beige](https://jysk.is/stok-vara/LIDO-3ja-saeta-sofi-beige/)  
+[JÓLAHÁTÍÐ 25% LIDO 3ja sæta sófi beige](https://jysk.is/stok-vara/LIDO-3ja-saeta-sofi-beige/)  
 <sub>JYSK</sub>
 
 <sub>The sofa's color and fabric are appropriate, but its exposed metal legs and straight silhouette diverge from the softer, deeper look of the reference images.</sub>
@@ -597,71 +663,5 @@ Updated 2026-12-15 04:05 UTC · 309 listings · 0 kr–400.000 kr · 1 not score
 <sub>Húsgagnahöllin</sub>
 
 <sub>The candidate is light in color and made of woven fabric, but it features tufting and lacks the loose back cushions and L-shape preferred.</sub>
-
----
-
-**6/10** · **239.900 kr**
-
-<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/pixel-sofi/"><img src="https://modern.is/wp-content/uploads/2023/05/5febccea2eeb4269cd913176728f0318-300x300.jpg" width="320"></a>
-
-[Pixel Modular sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/pixel-sofi/)  
-<sub>Módern</sub>
-
-<sub>The candidate sofa has a modular design and woven fabric that fits the broad category, but the tufted cushions and darker tone deviate from the target aesthetic.</sub>
-
----
-
-**6/10** · **239.990 kr**
-
-<a href="https://husgagnahollin.is/vara/nes-sofi-3s-forza-5504-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2022/05/Nes-sofi-sofar-3s-Forza-5504-beige-SOF306943.jpg" width="320"></a>
-
-[Nes sófi 3s Forza 5504 beige](https://husgagnahollin.is/vara/nes-sofi-3s-forza-5504-beige/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The sofa has a woven fabric in a light tone and simple design but lacks the L-shape or chaise and has visible legs, which differ from the reference aesthetics.</sub>
-
----
-
-**6/10** · **299.990 kr**
-
-<a href="https://husgagnahollin.is/vara/willow-sofi-4ja-saeta-hevre-ljos-beige-bm/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/07/Willow-sofi-4ja-saeta-Hevre-ljos-beige-Bm-103234098006-copy-1.webp" width="320"></a>
-
-[Willow sófi 4ja sæta Hevre ljós beige Bm](https://husgagnahollin.is/vara/willow-sofi-4ja-saeta-hevre-ljos-beige-bm/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The sofa has the right color and fabric but lacks the L-shape or chaise preference, and the legs are not hidden or wooden.</sub>
-
----
-
-**6/10** · **299.990 kr**
-
-<a href="https://jysk.is/stok-vara/LIDO-tungusofi-haegri-stone/"><img src="https://jysk.is/library/Images/products/P007672.jpg?proc=366x366" width="320"></a>
-
-[LIDO tungusófi hægri stone](https://jysk.is/stok-vara/LIDO-tungusofi-haegri-stone/)  
-<sub>JYSK</sub>
-
-<sub>The candidate sofa is a light greige color and has a woven look, with clean lines and an L-shape, matching the general style but with visible legs and less plushness.</sub>
-
----
-
-**6/10** · **299.990 kr** · uppselt
-
-<a href="https://jysk.is/stok-vara/LIDO-tungusofi-vinstri-stone/"><img src="https://jysk.is/library/Images/products/P007673.jpg?proc=366x366" width="320"></a>
-
-[LIDO tungusófi vinstri stone](https://jysk.is/stok-vara/LIDO-tungusofi-vinstri-stone/)  
-<sub>JYSK</sub>
-
-<sub>The sofa has a suitable color and fabric but features more angular lines and visible legs, differing from the desired relaxed, rounded style.</sub>
-
----
-
-**6/10** · **319.990 kr**
-
-<a href="https://husgagnahollin.is/vara/kos-sofi-3s-jump-beige-bm/"><img src="https://husgagnahollin.is/wp-content/uploads/2019/09/Kos-sofi-3s-Jump-beige-Bm-scaled.jpg" width="320"></a>
-
-[Kos sófi 3s Jump beige Bm](https://husgagnahollin.is/vara/kos-sofi-3s-jump-beige-bm/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The sofa has a light, neutral color and a simple, modern design, but has visible metal legs and lacks the corner or chaise shape preferred.</sub>
 
 ---

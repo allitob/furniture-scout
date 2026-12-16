@@ -1,34 +1,37 @@
-Epal: 9588 products in catalog
-Snúran: 713 products in catalog
-Bland: 630 listings scanned
-Húsgagnahöllin: 105 matching products
+Epal: 9592 products in catalog
+Snúran: 711 products in catalog
+Bland: failed https://bland.is/solutorg/heimilid/stofa-sofi/?categoryId=29: HTTPSConnectionPool(host='bland.is', port=443): Max retries exceeded with url: /solutorg/heimilid/stofa-sofi/?categoryId=29 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bland.is', port=443) at 0x76fe890a8800>, 'Connection to bland.is timed out. (connect timeout=30)'))
+Bland: failed https://bland.is/solutorg/heimilid/eldhus-badherbergi/?categoryId=30: HTTPSConnectionPool(host='bland.is', port=443): Max retries exceeded with url: /solutorg/heimilid/eldhus-badherbergi/?categoryId=30 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bland.is', port=443) at 0x76fe89371ee0>, 'Connection to bland.is timed out. (connect timeout=30)'))
+Bland: failed https://bland.is/solutorg/heimilid/antik-husgogn/?categoryId=114: HTTPSConnectionPool(host='bland.is', port=443): Max retries exceeded with url: /solutorg/heimilid/antik-husgogn/?categoryId=114 (Caused by ConnectTimeoutError(<HTTPSConnection(host='bland.is', port=443) at 0x76fe88679e20>, 'Connection to bland.is timed out. (connect timeout=30)'))
+Bland: 0 listings scanned
+Húsgagnahöllin: 106 matching products
 Módern: 46 listings parsed from HTML
 Línan: 0 listings parsed from HTML
 ILVA: 87 listings parsed from HTML
 JYSK: 63 listings parsed from HTML
-[dining-table] 209 candidates within budget (from 11232 listings)
+[dining-table] 209 candidates within budget (from 10605 listings)
 [dining-table] Opened 71 listing pages for details
 [dining-table] 85 pass price/size filters
-[dining-table] Scored 1 listings with gpt-4o
-[dining-table] Notify: posted 1 new matches to issue #1
+[dining-table] Scored 0 listings with gpt-4o
+[dining-table] Notify: 0 new strong matches
 Húsgagnahöllin: 62 matching products
-Módern: 73 listings parsed from HTML
+Módern: 78 listings parsed from HTML
 Línan: 0 listings parsed from HTML
 ILVA: 80 listings parsed from HTML
 JYSK: 120 listings parsed from HTML
-[dining-chair] 213 candidates within budget (from 11266 listings)
-[dining-chair] Opened 4 listing pages for details
-[dining-chair] 212 pass price/size filters
-[dining-chair] Scored 3 listings with gpt-4o
+[dining-chair] 182 candidates within budget (from 10643 listings)
+[dining-chair] Opened 0 listing pages for details
+[dining-chair] 182 pass price/size filters
+[dining-chair] Scored 0 listings with gpt-4o
 [dining-chair] Notify: 0 new strong matches
-Húsgagnahöllin: 154 matching products
-Módern: 113 listings parsed from HTML
+Húsgagnahöllin: 156 matching products
+Módern: 106 listings parsed from HTML
 Línan: 0 listings parsed from HTML
-ILVA: 163 listings parsed from HTML
+ILVA: 170 listings parsed from HTML
 JYSK: 126 listings parsed from HTML
-[sofa] 342 candidates within budget (from 11487 listings)
-[sofa] Opened 2 listing pages for details
-[sofa] 342 pass price/size filters
+[sofa] 324 candidates within budget (from 10861 listings)
+[sofa] Opened 4 listing pages for details
+[sofa] 324 pass price/size filters
 [sofa] score failed for https://www.ilva.is/stok-vara/?ProductName=CANTON-Sofi-3ja-saeta-taupe-med-16-cm-keilulaga-svortum-vidarfotum: 404 Client Error: Not Found for url: https://www.ilva.is/lisalib/getfile.aspx?itemid=&proc=366x366
-[sofa] Scored 2 listings with gpt-4o
-[sofa] Notify: posted 1 new matches to issue #1
+[sofa] Scored 6 listings with gpt-4o
+[sofa] Notify: posted 2 new matches to issue #1
