@@ -1,6 +1,6 @@
 # Dining tables
 
-Updated 2026-12-17 14:39 UTC · 85 listings · 5.000 kr–400.000 kr
+Updated 2026-12-18 14:27 UTC · 84 listings · 5.000 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -589,17 +589,6 @@ Updated 2026-12-17 14:39 UTC · 85 listings · 5.000 kr–400.000 kr
 
 ---
 
-**3/10** · **5.000 kr <sub>was 10.000 kr</sub>**
-
-<a href="https://bland.is/til-solu/heimilid/stofa/bord/5312164/"><img src="https://img.bland.is/album/img/183897/m/20261210143433_0.jpg" width="320"></a>
-
-[Borð](https://bland.is/til-solu/heimilid/stofa/bord/5312164/)  
-<sub>Bland (notað) · size?</sub>
-
-<sub>The candidate table has a veneered wood surface but features a square shape and patterned design which do not align with the mid-century Scandinavian style of the references.</sub>
-
----
-
 **3/10** · **29.990 kr**
 
 <a href="https://jysk.is/stok-vara/AABENRAA-bord-80x120-cm-eik-svart-3/"><img src="https://jysk.is/library/Images/products/P002111.jpg?proc=366x366" width="320"></a>
@@ -663,5 +652,16 @@ Updated 2026-12-17 14:39 UTC · 85 listings · 5.000 kr–400.000 kr
 <sub>JYSK · 160/200/220 cm</sub>
 
 <sub>The table has a wood veneer top, but its metal legs and industrial style diverge from the targeted mid-century Scandinavian aesthetic with wooden tapered legs.</sub>
+
+---
+
+**3/10** · **99.900 kr**
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=SINGLE-Bordstofubord-120-217x80cm-hvitt-svart"><img src="https://www.ilva.is/library/Images/Products/V003022.jpg?proc=366x366" width="320"></a>
+
+[SINGLE Borðstofuborð 120/217x80cm hvítt/svart](https://www.ilva.is/stok-vara/?ProductName=SINGLE-Bordstofubord-120-217x80cm-hvitt-svart)  
+<sub>ILVA · 120/217 cm</sub>
+
+<sub>The candidate table has a modern look with black and white contrast, straight edges, and lacks the warm wood tones and mid-century Scandinavian aesthetic desired.</sub>
 
 ---

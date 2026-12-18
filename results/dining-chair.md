@@ -1,6 +1,6 @@
 # Dining chairs
 
-Updated 2026-12-17 14:39 UTC · 131 listings · 0 kr–50.000 kr per piece
+Updated 2026-12-18 14:27 UTC · 129 listings · 0 kr–50.000 kr per piece
 
 [← all categories](../results.md)
 
@@ -589,17 +589,6 @@ Updated 2026-12-17 14:39 UTC · 131 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**5/10** · **37.900 kr**
-
-<a href="https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/"><img src="https://modern.is/wp-content/uploads/2020/08/Arper-Aava4leg-300x300.jpg" width="320"></a>
-
-[Aava stóll](https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/)  
-<sub>Módern</sub>
-
-<sub>The candidate chair has a Scandinavian style but features plastic seat shells and metal legs, which don't align with the mid-century wood-only aesthetic and upholstered seat preference.</sub>
-
----
-
 **5/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=BASTIA-Bordstofustoll-flettad-mattlakkadir-eikarfaetur"><img src="https://www.ilva.is/library/Images/Products/V009188.jpg?proc=366x366" width="320"></a>
@@ -644,7 +633,7 @@ Updated 2026-12-17 14:39 UTC · 131 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**4/10** · **no price <sub>free or offer — check</sub>** · 🆕
+**4/10** · **no price <sub>free or offer — check</sub>**
 
 <a href="https://bland.is/til-solu/heimilid/stofa/gtdanskir-tekk-stolar/5313898/"><img src="https://img.bland.is/album/img/143588/m/20261216204901_0.jpg" width="320"></a>
 
@@ -663,5 +652,16 @@ Updated 2026-12-17 14:39 UTC · 131 listings · 0 kr–50.000 kr per piece
 <sub>Húsgagnahöllin</sub>
 
 <sub>The chair has metal legs and a quilted back, which deviates from the mid-century Scandinavian aesthetic with wood elements and light fabric seat.</sub>
+
+---
+
+**4/10** · **9.995 kr**
+
+<a href="https://jysk.is/stok-vara/JONSTRUP-stoll-koniak-PU-eikarlitadir-stalfaetur/"><img src="https://jysk.is/library/Images/products/P002193.jpg?proc=366x366" width="320"></a>
+
+[JONSTRUP stóll koníak/PU eikarlitaðir stálfætur](https://jysk.is/stok-vara/JONSTRUP-stoll-koniak-PU-eikarlitadir-stalfaetur/)  
+<sub>JYSK</sub>
+
+<sub>The candidate chair has metal legs and PU material, diverging from the mid-century Scandinavian aesthetic with wooden legs, warm tones, and textured fabric.</sub>
 
 ---
