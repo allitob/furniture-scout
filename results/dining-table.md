@@ -1,6 +1,6 @@
 # Dining tables
 
-Updated 2026-12-20 13:49 UTC · 84 listings · 5.000 kr–400.000 kr
+Updated 2026-12-21 17:15 UTC · 85 listings · 5.000 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -234,6 +234,17 @@ Updated 2026-12-20 13:49 UTC · 84 listings · 5.000 kr–400.000 kr
 <sub>Húsgagnahöllin · size?</sub>
 
 <sub>The candidate table features wood elements and softly rounded edges, but the ceramic top and pedestal legs give it a more modern look, which differs slightly from the mid-century aesthetic.</sub>
+
+---
+
+**6/10** · **120.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/bordstofusett-fra-um-1955/5314962/"><img src="https://img.bland.is/album/img/297504/m/20261221125232_0.jpg" width="320"></a>
+
+[Borðstofusett frá um 1955](https://bland.is/til-solu/heimilid/stofa/bordstofusett-fra-um-1955/5314962/)  
+<sub>Bland (notað) · 126/228 cm</sub>
+
+<sub>The table has a warm wood tone and matches the mid-century Scandinavian style, but the finish appears more glossy than the matte/oiled preferred look.</sub>
 
 ---
 
@@ -600,7 +611,7 @@ Updated 2026-12-20 13:49 UTC · 84 listings · 5.000 kr–400.000 kr
 
 ---
 
-**3/10** · **34.990 kr** · uppselt
+**3/10** · **34.990 kr**
 
 <a href="https://jysk.is/stok-vara/JUNGEN-bordstofubord-80x80-160-cm-ljos-eik/"><img src="https://jysk.is/library/Images/products/P011136.jpg?proc=366x366" width="320"></a>
 
@@ -652,16 +663,5 @@ Updated 2026-12-20 13:49 UTC · 84 listings · 5.000 kr–400.000 kr
 <sub>JYSK · 160/200/220 cm</sub>
 
 <sub>The table has a wood veneer top, but its metal legs and industrial style diverge from the targeted mid-century Scandinavian aesthetic with wooden tapered legs.</sub>
-
----
-
-**3/10** · **99.900 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=SINGLE-Bordstofubord-120-217x80cm-hvitt-svart"><img src="https://www.ilva.is/library/Images/Products/V003022.jpg?proc=366x366" width="320"></a>
-
-[SINGLE Borðstofuborð 120/217x80cm hvítt/svart](https://www.ilva.is/stok-vara/?ProductName=SINGLE-Bordstofubord-120-217x80cm-hvitt-svart)  
-<sub>ILVA · 120/217 cm</sub>
-
-<sub>The candidate table has a modern look with black and white contrast, straight edges, and lacks the warm wood tones and mid-century Scandinavian aesthetic desired.</sub>
 
 ---

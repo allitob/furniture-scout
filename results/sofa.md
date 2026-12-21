@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-20 13:49 UTC · 359 listings · 0 kr–400.000 kr · 1 not scored yet
+Updated 2026-12-21 17:15 UTC · 359 listings · 0 kr–400.000 kr · 1 not scored yet
 
 [← all categories](../results.md)
 
@@ -157,17 +157,6 @@ Updated 2026-12-20 13:49 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 <sub>JYSK</sub>
 
 <sub>The sofa has a soft woven or linen-look fabric in a light cream color with soft rounded arms, loose-looking cushions, and a relaxed, deep design, which aligns well with the reference.</sub>
-
----
-
-**8/10** · **384.900 kr**
-
-<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/"><img src="https://modern.is/wp-content/uploads/2025/08/Photoroom_20250819_014254-2-300x300.png" width="320"></a>
-
-[Bib sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/)  
-<sub>Módern</sub>
-
-<sub>The candidate sofa has a similar off-white woven fabric, with soft rounded arms and clean simple lines, matching the desired aesthetic.</sub>
 
 ---
 
@@ -663,5 +652,16 @@ Updated 2026-12-20 13:49 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 <sub>Snúran</sub>
 
 <sub>The candidate sofa has a soft fabric and rounded arms, but it's darker and lacks the preferred corner or chaise design.</sub>
+
+---
+
+**6/10** · **199.990 kr** · uppselt
+
+<a href="https://jysk.is/stok-vara/LIDO-3ja-saeta-sofi-beige/"><img src="https://jysk.is/library/Images/products/P008155.jpg?proc=366x366" width="320"></a>
+
+[JÓLAHÁTÍÐ 25% LIDO 3ja sæta sófi beige](https://jysk.is/stok-vara/LIDO-3ja-saeta-sofi-beige/)  
+<sub>JYSK</sub>
+
+<sub>The sofa's color and fabric are appropriate, but its exposed metal legs and straight silhouette diverge from the softer, deeper look of the reference images.</sub>
 
 ---

@@ -1,6 +1,6 @@
 # Dining chairs
 
-Updated 2026-12-20 13:49 UTC · 132 listings · 0 kr–50.000 kr per piece
+Updated 2026-12-21 17:15 UTC · 132 listings · 0 kr–50.000 kr per piece
 
 [← all categories](../results.md)
 
