@@ -1,6 +1,6 @@
 # Dining chairs
 
-Updated 2026-12-22 15:20 UTC · 126 listings · 0 kr–50.000 kr per piece
+Updated 2026-12-23 15:14 UTC · 126 listings · 0 kr–50.000 kr per piece
 
 [← all categories](../results.md)
 
@@ -391,6 +391,17 @@ Updated 2026-12-22 15:20 UTC · 126 listings · 0 kr–50.000 kr per piece
 
 ---
 
+**6/10** · **49.990 kr** · 🆕
+
+<a href="https://husgagnahollin.is/vara/leo-bordstofustoll-med-ormum-monza-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/09/Leo-bordstofustoll-med-ormum-Monza-beige-0000113571.webp" width="320"></a>
+
+[Leo borðstofustóll með örmum Monza beige](https://husgagnahollin.is/vara/leo-bordstofustoll-med-ormum-monza-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The chair has a wooden frame with tapered legs and upholstered seating but includes armrests and a darker wood tone.</sub>
+
+---
+
 **5/10** · **2.500 kr**
 
 <a href="https://bland.is/til-solu/heimilid/eldhus-og-badherbergi/stolar-norraryd/5310859/"><img src="https://img.bland.is/album/img/157101/m/20261206095805_0.jpg" width="320"></a>
@@ -652,16 +663,5 @@ Updated 2026-12-22 15:20 UTC · 126 listings · 0 kr–50.000 kr per piece
 <sub>JYSK</sub>
 
 <sub>The chair features metal legs and a smooth plastic seat, which does not match the mid-century Scandinavian aesthetic with wood and fabric detailing.</sub>
-
----
-
-**4/10** · **11.990 kr <sub>was 19.990 kr</sub>**
-
-<a href="https://jysk.is/stok-vara/SALEN-bordstofustoll-beige/"><img src="https://jysk.is/library/Images/products/P012405.jpg?proc=366x366" width="320"></a>
-
-[JÓLAHÁTÍÐ 40% SALEN borðstofustóll beige](https://jysk.is/stok-vara/SALEN-bordstofustoll-beige/)  
-<sub>JYSK</sub>
-
-<sub>The chair has the right upholstery but features metal legs and a bulkier look, deviating from the mid-century Scandinavian style.</sub>
 
 ---

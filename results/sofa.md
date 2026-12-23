@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-22 15:20 UTC · 353 listings · 0 kr–400.000 kr · 1 not scored yet
+Updated 2026-12-23 15:14 UTC · 350 listings · 0 kr–400.000 kr · 1 not scored yet
 
 [← all categories](../results.md)
 
@@ -545,7 +545,7 @@ Updated 2026-12-22 15:20 UTC · 353 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **109.800 kr** · 🆕
+**6/10** · **109.800 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=HALDUR-Sofi-2ja-saeta"><img src="https://www.ilva.is/library/Images/Products/V014865.jpg?proc=366x366" width="320"></a>
 
@@ -589,17 +589,6 @@ Updated 2026-12-22 15:20 UTC · 353 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **179.900 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=CLEVELANDTungusofihaegriantelope-med-reyklitudum-fotum"><img src="https://www.ilva.is/library/Images/Products/V013288.jpg?proc=366x366" width="320"></a>
-
-[CLEVELAND Tungusófi hægri antelope með reyklituðum fótum](https://www.ilva.is/stok-vara/?ProductName=CLEVELANDTungusofihaegriantelope-med-reyklitudum-fotum)  
-<sub>ILVA</sub>
-
-<sub>The candidate sofa is modern and minimal with a woven fabric, but it is darker and more structured than the reference images' soft, light aesthetics.</sub>
-
----
-
 **6/10** · **189.990 kr**
 
 <a href="https://husgagnahollin.is/vara/vilde-sofi-2s-hevre-ljos-beige-bb/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/07/Vilde-sofi-2ja-saeta-Hevre-ljos-beige-Bb-107312098002.webp" width="320"></a>
@@ -622,7 +611,7 @@ Updated 2026-12-22 15:20 UTC · 353 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **199.990 kr** · uppselt
+**6/10** · **199.990 kr**
 
 <a href="https://jysk.is/stok-vara/LIDO-3ja-saeta-sofi-beige/"><img src="https://jysk.is/library/Images/products/P008155.jpg?proc=366x366" width="320"></a>
 
@@ -663,5 +652,16 @@ Updated 2026-12-22 15:20 UTC · 353 listings · 0 kr–400.000 kr · 1 not score
 <sub>Húsgagnahöllin</sub>
 
 <sub>The sofa has a warm beige color and soft fabric but lacks an L-shape and has visible taller legs.</sub>
+
+---
+
+**6/10** · **229.000 kr**
+
+<a href="https://snuran.is/products/furnhouse-maggie-tungusofi-haegri-tunga-tau-grar-serpontun-3-4vikur-1"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/selena-3-seater-sofa-beige.jpg?v=1742138638" width="320"></a>
+
+[SELENA sófi - 3ja sæta](https://snuran.is/products/furnhouse-maggie-tungusofi-haegri-tunga-tau-grar-serpontun-3-4vikur-1)  
+<sub>Snúran</sub>
+
+<sub>The sofa has a light color and simple design but lacks plush loose back cushions and low base, and has visible metal legs.</sub>
 
 ---
