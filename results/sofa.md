@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-23 15:14 UTC · 350 listings · 0 kr–400.000 kr · 1 not scored yet
+Updated 2026-12-24 15:08 UTC · 353 listings · 0 kr–400.000 kr · 1 not scored yet
 
 [← all categories](../results.md)
 

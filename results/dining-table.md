@@ -1,6 +1,6 @@
 # Dining tables
 
-Updated 2026-12-23 15:14 UTC · 86 listings · 5.000 kr–400.000 kr
+Updated 2026-12-24 15:08 UTC · 87 listings · 5.000 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -83,7 +83,7 @@ Updated 2026-12-23 15:14 UTC · 86 listings · 5.000 kr–400.000 kr
 
 ---
 
-**8/10** · **149.990 kr** · 🆕
+**8/10** · **149.990 kr**
 
 <a href="https://husgagnahollin.is/vara/gemini-bordstofubord-spologd-lokkud-hnota/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/06/Gemini-bordstofubord-spologd-lokkud-hnota-1-fded4262.webp" width="320"></a>
 
@@ -358,17 +358,6 @@ Updated 2026-12-23 15:14 UTC · 86 listings · 5.000 kr–400.000 kr
 
 ---
 
-**5/10** · **89.900 kr** · 🆕
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=SINGLE-Bordstofubord-90x90cm-eik-eik"><img src="https://www.ilva.is/library/Images/Products/V009720.jpg?proc=366x366" width="320"></a>
-
-[SINGLE Borðstofuborð 90x90cm eik/eik](https://www.ilva.is/stok-vara/?ProductName=SINGLE-Bordstofubord-90x90cm-eik-eik)  
-<sub>ILVA · 90/127/164 cm</sub>
-
-<sub>The table has a slim top and tapered legs, but the lighter wood and sharper edges do not fully match the mid-century Scandinavian aesthetic.</sub>
-
----
-
 **5/10** · **99.990 kr**
 
 <a href="https://jysk.is/stok-vara/LYNGVIG-bordstofubord-95x180-260-cm-eik/"><img src="https://jysk.is/library/Images/products/P012987.jpg?proc=366x366" width="320"></a>
@@ -410,6 +399,17 @@ Updated 2026-12-23 15:14 UTC · 86 listings · 5.000 kr–400.000 kr
 <sub>ILVA · 142/182 cm</sub>
 
 <sub>The table has a slim top with softly rounded edges and a simple wooden pedestal, but the wood tone is lighter than the warm woods usually seen in mid-century aesthetics.</sub>
+
+---
+
+**4/10** · **10.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/staekkanlegt-bordstofubord/5315223/"><img src="https://img.bland.is/album/img/54922/m/20261222183510_0.jpg" width="320"></a>
+
+[Stækkanlegt borðstofuborð](https://bland.is/til-solu/heimilid/stofa/staekkanlegt-bordstofubord/5315223/)  
+<sub>Bland (notað) · 130/140 cm</sub>
+
+<sub>The table has a solid wood finish but features a traditional pedestal base and high gloss finish, diverging from the Scandinavian mid-century style.</sub>
 
 ---
 
@@ -622,7 +622,7 @@ Updated 2026-12-23 15:14 UTC · 86 listings · 5.000 kr–400.000 kr
 
 ---
 
-**3/10** · **69.990 kr** · uppselt
+**3/10** · **69.990 kr**
 
 <a href="https://jysk.is/stok-vara/VIMMERBY-bordstofubord-80x140-cm-gratt-ceramik/"><img src="https://jysk.is/library/Images/products/P010686.Jpg?proc=366x366" width="320"></a>
 
@@ -633,7 +633,7 @@ Updated 2026-12-23 15:14 UTC · 86 listings · 5.000 kr–400.000 kr
 
 ---
 
-**3/10** · **80.000 kr** · 🆕
+**3/10** · **80.000 kr**
 
 <a href="https://bland.is/til-solu/heimilid/antik/bordstofusett-fra-um-1955/5314962/"><img src="https://img.bland.is/album/img/297504/m/20261221125232_0.jpg" width="320"></a>
 
