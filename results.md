@@ -1,30 +1,30 @@
 # Furniture matches
 
-Updated 2026-12-24 15:08 UTC. Sorted by style match (gpt-4o).
+Updated 2026-12-25 15:15 UTC. Sorted by style match (gpt-4o).
 
 ## [Dining tables →](results/dining-table.md)
 
-87 in budget (5.000 kr–400.000 kr) · 2 new today
+74 in budget (5.000 kr–400.000 kr)
 
 Top: **9/10** [Wave borð](https://modern.is/shop/husgogn/bord/bordstofubord/wave-bord/) — 224.900 kr
 
 ## [Dining chairs →](results/dining-chair.md)
 
-127 in budget (0 kr–50.000 kr per piece)
+126 in budget (0 kr–50.000 kr per piece)
 
-Top: **9/10** [JÓLAHÁTÍÐ 24% VINSÆL EJSING borðstofustóll beige/eik](https://jysk.is/stok-vara/EJSING-bordstofustoll-beige-eik/) — 12.990 kr
+Top: **9/10** [EJSING borðstofustóll beige/eik](https://jysk.is/stok-vara/EJSING-bordstofustoll-beige-eik/) — 16.990 kr
 
 ## [Sofas →](results/sofa.md)
 
-353 in budget (0 kr–400.000 kr)
+316 in budget (0 kr–400.000 kr) · 15 new today
 
-Top: **9/10** [JÓLAHÁTÍÐ 22% VINSÆL LYBY tungusófi sand](https://jysk.is/stok-vara/LYBY-tungusofi-sand/) — 199.890 kr
+Top: **9/10** [AIMEE Tungusófi vinstri off white með miðjueiningu](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white-med-midjueiningu) — 249.700 kr
 
 <details><summary>Source status</summary>
 
 - Epal: 9477
 - Snúran: 709
-- Bland: 635
+- Bland: 633
 - Húsgagnahöllin [dining-table]: 119
 - Módern [dining-table]: 46
 - Línan [dining-table]: 36
@@ -36,7 +36,7 @@ Top: **9/10** [JÓLAHÁTÍÐ 22% VINSÆL LYBY tungusófi sand](https://jysk.is/s
 - ILVA [dining-chair]: 80
 - JYSK [dining-chair]: 120
 - Húsgagnahöllin [sofa]: 170
-- Módern [sofa]: 109
+- Módern [sofa]: 111
 - Línan [sofa]: 36
 - ILVA [sofa]: 174
 - JYSK [sofa]: 126
