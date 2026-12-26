@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-25 15:15 UTC · 316 listings · 0 kr–400.000 kr · 1 not scored yet
+Updated 2026-12-26 14:28 UTC · 316 listings · 0 kr–400.000 kr · 1 not scored yet
 
 [← all categories](../results.md)
 
@@ -58,6 +58,17 @@ Updated 2026-12-25 15:15 UTC · 316 listings · 0 kr–400.000 kr · 1 not score
 <sub>ILVA</sub>
 
 <sub>The sofa has a light cream color, simple clean lines, short wooden legs, and an L-shaped design, matching the relaxed and minimalist aesthetic.</sub>
+
+---
+
+**8/10** · **189.800 kr**
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white-1"><img src="https://www.ilva.is/library/Images/Products/V009686.png?proc=366x366" width="320"></a>
+
+[AIMEE Tungusófi vinstri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white-1)  
+<sub>ILVA</sub>
+
+<sub>The sofa has an off-white color, soft fabric, clean lines, hidden legs, and fits the L-shaped design preference.</sub>
 
 ---
 
@@ -162,23 +173,12 @@ Updated 2026-12-25 15:15 UTC · 316 listings · 0 kr–400.000 kr · 1 not score
 
 **7/10** · **189.800 kr**
 
-<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white"><img src="https://www.ilva.is/library/Images/Products/V009685.png?proc=366x366" width="320"></a>
+<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white-1"><img src="https://www.ilva.is/library/Images/Products/V009685.png?proc=366x366" width="320"></a>
 
-[AIMEE Tungusófi hægri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white)  
+[AIMEE Tungusófi hægri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white-1)  
 <sub>ILVA</sub>
 
-<sub>The sofa matches the color and fabric criteria, with clean lines and a low profile, but the lack of plush back cushions reduces the match score.</sub>
-
----
-
-**7/10** · **189.800 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white"><img src="https://www.ilva.is/library/Images/Products/V009686.png?proc=366x366" width="320"></a>
-
-[AIMEE Tungusófi vinstri off white](https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-vinstri-off-white)  
-<sub>ILVA</sub>
-
-<sub>The sofa has an off-white color and woven fabric that fits the aesthetic, but the design is more minimalist and lacks the plush, relaxed look of the references.</sub>
+<sub>The candidate sofa has a light cream color and soft woven appearance with clean simple lines, matching the target aesthetic, though it lacks the plushness and visible wooden legs of the references.</sub>
 
 ---
 
@@ -336,7 +336,7 @@ Updated 2026-12-25 15:15 UTC · 316 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **52.000 kr** · 🆕
+**6/10** · **52.000 kr**
 
 <a href="https://bland.is/til-solu/heimilid/stofa/sofa-ilva-140x200x300cm/5315522/"><img src="https://img.bland.is/album/img/434301/m/20261225115301_0.jpg" width="320"></a>
 
@@ -344,6 +344,17 @@ Updated 2026-12-25 15:15 UTC · 316 listings · 0 kr–400.000 kr · 1 not score
 <sub>Bland (notað)</sub>
 
 <sub>The sofa matches the L-shaped style, has clean simple lines, and a relaxed look, but is a cooler grey rather than the warm greige tone desired.</sub>
+
+---
+
+**6/10** · **55.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/sofi/5315578/"><img src="https://img.bland.is/album/img/256114/m/20261225172543_0.jpg" width="320"></a>
+
+[Sofi](https://bland.is/til-solu/heimilid/stofa/sofi/5315578/)  
+<sub>Bland (notað)</sub>
+
+<sub>The sofa's fabric and color fit the aesthetic, but the shape and visible legs are not a perfect match.</sub>
 
 ---
 
@@ -410,17 +421,6 @@ Updated 2026-12-25 15:15 UTC · 316 listings · 0 kr–400.000 kr · 1 not score
 <sub>JYSK</sub>
 
 <sub>The sofa has a blocky, modern design and is covered in a woven fabric. However, it lacks the relaxed, deep look and plush loose back cushions of the references. The color is slightly darker and cooler than desired.</sub>
-
----
-
-**6/10** · **109.800 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=HALDUR-Sofi-2ja-saeta"><img src="https://www.ilva.is/library/Images/Products/V014865.jpg?proc=366x366" width="320"></a>
-
-[HALDUR Sófi 2ja sæta](https://www.ilva.is/stok-vara/?ProductName=HALDUR-Sofi-2ja-saeta)  
-<sub>ILVA</sub>
-
-<sub>The sofa is in a light color and fabric is woven, but its blocky shape and lack of loose cushions diverge from the relaxed look of the references.</sub>
 
 ---
 
@@ -523,6 +523,17 @@ Updated 2026-12-25 15:15 UTC · 316 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
+**6/10** · **239.900 kr**
+
+<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/pixel-sofi/"><img src="https://modern.is/wp-content/uploads/2023/05/5febccea2eeb4269cd913176728f0318-300x300.jpg" width="320"></a>
+
+[Pixel Modular sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/pixel-sofi/)  
+<sub>Módern</sub>
+
+<sub>The candidate sofa has a modular design and woven fabric that fits the broad category, but the tufted cushions and darker tone deviate from the target aesthetic.</sub>
+
+---
+
 **6/10** · **239.990 kr**
 
 <a href="https://husgagnahollin.is/vara/nes-sofi-3s-forza-5504-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2022/05/Nes-sofi-sofar-3s-Forza-5504-beige-SOF306943.jpg" width="320"></a>
@@ -597,17 +608,6 @@ Updated 2026-12-25 15:15 UTC · 316 listings · 0 kr–400.000 kr · 1 not score
 <sub>Húsgagnahöllin</sub>
 
 <sub>The sofa has a warm beige color and soft fabric but lacks an L-shape and has visible taller legs.</sub>
-
----
-
-**6/10** · **309.900 kr**
-
-<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/panorama-sofaeiningar/"><img src="https://modern.is/wp-content/uploads/2023/02/22-0182192-300x300.jpg" width="320"></a>
-
-[Panorama sófaeiningar](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/panorama-sofaeiningar/)  
-<sub>Módern</sub>
-
-<sub>The candidate sofa has a woven fabric and a modern design, but the color is darker than the reference and lacks the soft, relaxed look with back cushions.</sub>
 
 ---
 
