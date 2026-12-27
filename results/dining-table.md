@@ -1,6 +1,6 @@
 # Dining tables
 
-Updated 2026-12-26 14:28 UTC · 88 listings · 5.000 kr–400.000 kr
+Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -91,17 +91,6 @@ Updated 2026-12-26 14:28 UTC · 88 listings · 5.000 kr–400.000 kr
 <sub>Húsgagnahöllin · size?</sub>
 
 <sub>The table has a warm wood tone, a softly rounded top, and a simple wooden pedestal, matching the mid-century Scandinavian aesthetic.</sub>
-
----
-
-**7/10** · **60.000 kr**
-
-<a href="https://bland.is/til-solu/heimilid/stofa/hay-bord-120-cm-i-thvermal/5313384/"><img src="https://img.bland.is/album/img/299151/m/20261214203207_0.jpg" width="320"></a>
-
-[HAY Borð 120 cm í þvermál](https://bland.is/til-solu/heimilid/stofa/hay-bord-120-cm-i-thvermal/5313384/)  
-<sub>Bland (notað) · size?</sub>
-
-<sub>The table shows a slim, rounded top and a matte, warm wood tone, fitting the style, but the photo doesn't reveal details of the legs or base.</sub>
 
 ---
 
@@ -347,14 +336,14 @@ Updated 2026-12-26 14:28 UTC · 88 listings · 5.000 kr–400.000 kr
 
 ---
 
-**5/10** · **40.000 kr**
+**5/10** · **97.930 kr <sub>was 139.900 kr</sub>**
 
-<a href="https://bland.is/til-solu/heimilid/stofa/bordstofubord/5312723/"><img src="https://img.bland.is/album/img/219922/m/20261212163725_0.jpg" width="320"></a>
+<a href="https://www.ilva.is/stok-vara/?ProductName=LANDHOLM-Bordstofubord-180x95cm-mattlakkadur-eikarsponn"><img src="https://www.ilva.is/library/Images/Products/V009031.jpg?proc=366x366" width="320"></a>
 
-[Borðstofuborð](https://bland.is/til-solu/heimilid/stofa/bordstofubord/5312723/)  
-<sub>Bland (notað) · 184/228 cm</sub>
+[LANDHOLM Borðstofuborð 180x95cm mattlakkaður eikarspónn](https://www.ilva.is/stok-vara/?ProductName=LANDHOLM-Bordstofubord-180x95cm-mattlakkadur-eikarsponn)  
+<sub>ILVA · 180 cm</sub>
 
-<sub>The table has a slim top with softly rounded corners and a pedestal base, but the wood tone and finish are slightly darker and glossier than the reference images.</sub>
+<sub>The table is a simple wooden design with a matte finish but lacks the tapered or splayed legs characteristic of mid-century Scandinavian style.</sub>
 
 ---
 
@@ -366,17 +355,6 @@ Updated 2026-12-26 14:28 UTC · 88 listings · 5.000 kr–400.000 kr
 <sub>JYSK · 180/200/220 cm</sub>
 
 <sub>The candidate table has a solid wood design with rounded edges, but its pedestal legs and lighter wood tone differ from the mid-century Scandinavian style.</sub>
-
----
-
-**5/10** · **139.900 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=LANDHOLM-Bordstofubord-180x95cm-mattlakkadur-eikarsponn"><img src="https://www.ilva.is/library/Images/Products/V009031.jpg?proc=366x366" width="320"></a>
-
-[LANDHOLM Borðstofuborð 180x95cm mattlakkaður eikarspónn](https://www.ilva.is/stok-vara/?ProductName=LANDHOLM-Bordstofubord-180x95cm-mattlakkadur-eikarsponn)  
-<sub>ILVA · 180 cm</sub>
-
-<sub>The table is a simple wooden design with a matte finish but lacks the tapered or splayed legs characteristic of mid-century Scandinavian style.</sub>
 
 ---
 
@@ -402,17 +380,6 @@ Updated 2026-12-26 14:28 UTC · 88 listings · 5.000 kr–400.000 kr
 
 ---
 
-**4/10** · **34.000 kr** · 🆕
-
-<a href="https://bland.is/til-solu/heimilid/stofa/staekkanlegt-bordstofu-bord-og-6-stolar/5315589/"><img src="https://img.bland.is/album/img/426589/m/20261225175431_0.jpg" width="320"></a>
-
-[stækkanlegt borðstofu borð og 6 stólar](https://bland.is/til-solu/heimilid/stofa/staekkanlegt-bordstofu-bord-og-6-stolar/5315589/)  
-<sub>Bland (notað) · 140 cm</sub>
-
-<sub>The table has a simple design with light wood, but lacks the mid-century Scandinavian details like rounded edges and tapered legs.</sub>
-
----
-
 **4/10** · **39.992 kr <sub>was 49.990 kr</sub>**
 
 <a href="https://jysk.is/stok-vara/ALSTED-bordstofubord-90x160-cm-dokk-eikarlitad/"><img src="https://jysk.is/library/Images/products/P012995.jpg?proc=366x366" width="320"></a>
@@ -435,6 +402,17 @@ Updated 2026-12-26 14:28 UTC · 88 listings · 5.000 kr–400.000 kr
 
 ---
 
+**4/10** · **71.940 kr <sub>was 119.900 kr</sub>** · uppselt
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=SINGLE-Bordstofubord-180-277x90cm-hvitt-eik"><img src="https://www.ilva.is/library/Images/Products/V003025.jpg?proc=366x366" width="320"></a>
+
+[SINGLE Borðstofuborð 180/277x90cm hvítt/eik](https://www.ilva.is/stok-vara/?ProductName=SINGLE-Bordstofubord-180-277x90cm-hvitt-eik)  
+<sub>ILVA · 180/277 cm</sub>
+
+<sub>The table has a minimalist Scandinavian design with tapered legs, but the white top and lack of warm wood tone do not match the mid-century aesthetic of the references.</sub>
+
+---
+
 **4/10** · **74.990 kr <sub>was 94.990 kr</sub>**
 
 <a href="https://jysk.is/stok-vara/SKOVLUNDE-bordstofubord-90x160-cm-dokk-eik/"><img src="https://jysk.is/library/Images/products/P002317.jpg?proc=366x366" width="320"></a>
@@ -446,14 +424,14 @@ Updated 2026-12-26 14:28 UTC · 88 listings · 5.000 kr–400.000 kr
 
 ---
 
-**4/10** · **119.900 kr** · uppselt
+**4/10** · **97.930 kr <sub>was 139.900 kr</sub>**
 
-<a href="https://www.ilva.is/stok-vara/?ProductName=SINGLE-Bordstofubord-180-277x90cm-hvitt-eik"><img src="https://www.ilva.is/library/Images/Products/V003025.jpg?proc=366x366" width="320"></a>
+<a href="https://www.ilva.is/stok-vara/?ProductName=LANDHOLM-Bordstofubord-180x95cm-reyklitadur-eikarsponn"><img src="https://www.ilva.is/library/Images/Products/V010238.jpg?proc=366x366" width="320"></a>
 
-[SINGLE Borðstofuborð 180/277x90cm hvítt/eik](https://www.ilva.is/stok-vara/?ProductName=SINGLE-Bordstofubord-180-277x90cm-hvitt-eik)  
-<sub>ILVA · 180/277 cm</sub>
+[LANDHOLM Borðstofuborð 180x95cm reyklitaður eikarspónn](https://www.ilva.is/stok-vara/?ProductName=LANDHOLM-Bordstofubord-180x95cm-reyklitadur-eikarsponn)  
+<sub>ILVA · 180 cm</sub>
 
-<sub>The table has a minimalist Scandinavian design with tapered legs, but the white top and lack of warm wood tone do not match the mid-century aesthetic of the references.</sub>
+<sub>The table is made of veneered wood with a dark tone, but its flat top, straight edges, and boxy pedestal base diverge from the mid-century Scandinavian aesthetic with rounded features and tapered legs.</sub>
 
 ---
 
@@ -465,17 +443,6 @@ Updated 2026-12-26 14:28 UTC · 88 listings · 5.000 kr–400.000 kr
 <sub>ILVA · 180 cm</sub>
 
 <sub>The candidate table has a simple wooden look but lacks the mid-century details like tapered legs or a pedestal base seen in the references.</sub>
-
----
-
-**4/10** · **139.900 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=LANDHOLM-Bordstofubord-180x95cm-reyklitadur-eikarsponn"><img src="https://www.ilva.is/library/Images/Products/V010238.jpg?proc=366x366" width="320"></a>
-
-[LANDHOLM Borðstofuborð 180x95cm reyklitaður eikarspónn](https://www.ilva.is/stok-vara/?ProductName=LANDHOLM-Bordstofubord-180x95cm-reyklitadur-eikarsponn)  
-<sub>ILVA · 180 cm</sub>
-
-<sub>The table is made of veneered wood with a dark tone, but its flat top, straight edges, and boxy pedestal base diverge from the mid-century Scandinavian aesthetic with rounded features and tapered legs.</sub>
 
 ---
 
@@ -622,17 +589,6 @@ Updated 2026-12-26 14:28 UTC · 88 listings · 5.000 kr–400.000 kr
 
 ---
 
-**3/10** · **25.000 kr** · 🆕
-
-<a href="https://bland.is/til-solu/heimilid/stofa/bordstofubord/5315667/"><img src="https://img.bland.is/album/img/25347/m/20261226130309_0.jpg" width="320"></a>
-
-[Borðstofuborð](https://bland.is/til-solu/heimilid/stofa/bordstofubord/5315667/)  
-<sub>Bland (notað) · size?</sub>
-
-<sub>The table is a wooden veneer but lacks the mid-century Scandinavian features, such as tapered legs and rounded edges.</sub>
-
----
-
 **3/10** · **49.990 kr <sub>was 69.990 kr</sub>**
 
 <a href="https://jysk.is/stok-vara/VIMMERBY-bordstofubord-80x140-cm-gratt-ceramik/"><img src="https://jysk.is/library/Images/products/P010686.Jpg?proc=366x366" width="320"></a>
@@ -641,6 +597,17 @@ Updated 2026-12-26 14:28 UTC · 88 listings · 5.000 kr–400.000 kr
 <sub>JYSK · 140/200/220 cm</sub>
 
 <sub>The table lacks warm wood tones and uses a ceramic top and metal legs, which do not match the mid-century Scandinavian aesthetic.</sub>
+
+---
+
+**3/10** · **59.940 kr <sub>was 99.900 kr</sub>**
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=SINGLE-Bordstofubord-120-217x80cm-hvitt-svart"><img src="https://www.ilva.is/library/Images/Products/V003022.jpg?proc=366x366" width="320"></a>
+
+[SINGLE Borðstofuborð 120/217x80cm hvítt/svart](https://www.ilva.is/stok-vara/?ProductName=SINGLE-Bordstofubord-120-217x80cm-hvitt-svart)  
+<sub>ILVA · 120/217 cm</sub>
+
+<sub>The candidate table has a modern look with black and white contrast, straight edges, and lacks the warm wood tones and mid-century Scandinavian aesthetic desired.</sub>
 
 ---
 
@@ -655,13 +622,46 @@ Updated 2026-12-26 14:28 UTC · 88 listings · 5.000 kr–400.000 kr
 
 ---
 
-**3/10** · **80.000 kr**
+**3/10** · **95.992 kr**
 
-<a href="https://bland.is/til-solu/heimilid/antik/bordstofusett-fra-um-1955/5314962/"><img src="https://img.bland.is/album/img/297504/m/20261221125232_0.jpg" width="320"></a>
+<a href="https://jysk.is/stok-vara/SANDBY-bordstofubord-100x160-cm-natur-svart/"><img src="https://jysk.is/library/Images/products/P004050.jpg?proc=366x366" width="320"></a>
 
-[Borðstofusett frá um 1955](https://bland.is/til-solu/heimilid/antik/bordstofusett-fra-um-1955/5314962/)  
-<sub>Bland (notað) · 126/228 cm</sub>
+[SANDBY borðstofuborð 100x160 cm natur/svart](https://jysk.is/stok-vara/SANDBY-bordstofubord-100x160-cm-natur-svart/)  
+<sub>JYSK · 160/200/220 cm</sub>
 
-<sub>The table features a medium wood tone but lacks the slim top and sculpted design of mid-century Scandinavian style.</sub>
+<sub>The table has a metal base and a light wood top, which does not align with the mid-century Scandinavian aesthetic of warm wood tones and wooden legs.</sub>
+
+---
+
+**3/10** · **95.992 kr**
+
+<a href="https://jysk.is/stok-vara/SANDBY-bordstofubord-100x160-cm-dokk-eik/"><img src="https://jysk.is/library/Images/products/P006956.jpg?proc=366x366" width="320"></a>
+
+[SANDBY borðstofuborð 100x160 cm dökk eik](https://jysk.is/stok-vara/SANDBY-bordstofubord-100x160-cm-dokk-eik/)  
+<sub>JYSK · 160/200/220 cm</sub>
+
+<sub>The table has a wood veneer top, but its metal legs and industrial style diverge from the targeted mid-century Scandinavian aesthetic with wooden tapered legs.</sub>
+
+---
+
+**3/10** · **139.990 kr**
+
+<a href="https://jysk.is/stok-vara/ROSLEV-bordstofubord-95x160-cm-dokk-eik-svart/"><img src="https://jysk.is/library/Images/products/P002086.jpg?proc=366x366" width="320"></a>
+
+[ROSLEV borðstofuborð 95x160 cm dökk eik/svart](https://jysk.is/stok-vara/ROSLEV-bordstofubord-95x160-cm-dokk-eik-svart/)  
+<sub>JYSK · 160/200/220 cm</sub>
+
+<sub>The table features a metal base and darker wood finish, lacking the warm wood tone, slim top, and wooden legs typical of mid-century Scandinavian style.</sub>
+
+---
+
+**3/10** · **139.990 kr**
+
+<a href="https://jysk.is/stok-vara/ROSLEV-bordstofubord-95x160-cm-ljos-eik-svart/"><img src="https://jysk.is/library/Images/products/P011573.jpg?proc=366x366" width="320"></a>
+
+[ROSLEV borðstofuborð 95x160 cm ljós eik/svart](https://jysk.is/stok-vara/ROSLEV-bordstofubord-95x160-cm-ljos-eik-svart/)  
+<sub>JYSK · 160/200/220 cm</sub>
+
+<sub>The table features a light wood top and metal legs, which does not fit the mid-century Scandinavian style of warm wood tones and wooden legs.</sub>
 
 ---
