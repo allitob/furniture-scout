@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not scored yet
+Updated 2026-12-28 18:13 UTC · 355 listings · 0 kr–400.000 kr · 1 not scored yet
 
 [← all categories](../results.md)
 
@@ -17,18 +17,7 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**9/10** · **309.950 kr** · 🆕
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=HEAVEN-Tungusofi-vinstri-off-white"><img src="https://www.ilva.is/library/Images/Products/V010472.jpg?proc=366x366" width="320"></a>
-
-[HEAVEN Tungusófi vinstri off white](https://www.ilva.is/stok-vara/?ProductName=HEAVEN-Tungusofi-vinstri-off-white)  
-<sub>ILVA</sub>
-
-<sub>It is a light cream L-shaped sofa with soft, loose back cushions, rounded arms, simple lines, and short hidden legs, fitting well into the aesthetic.</sub>
-
----
-
-**9/10** · **349.990 kr**
+**9/10** · **262.493 kr <sub>was 349.990 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/vesta-tungusofi-haegri-mito-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/04/Vesta-tungusofi-haegri-Mito-beige-haegri-6.webp" width="320"></a>
 
@@ -39,7 +28,7 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**9/10** · **349.990 kr**
+**9/10** · **262.493 kr <sub>was 349.990 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/vesta-tungusofi-vinstri-mito-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/12/Vesta-tungusofi-haegri-Mito-beige-vinstri-6.jpg" width="320"></a>
 
@@ -47,6 +36,17 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 <sub>Húsgagnahöllin</sub>
 
 <sub>Matches the aesthetic with its light color, soft fabric, rounded arms, and low, generous proportions.</sub>
+
+---
+
+**9/10** · **309.950 kr** · uppselt
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=HEAVEN-Tungusofi-vinstri-off-white"><img src="https://www.ilva.is/library/Images/Products/V010472.jpg?proc=366x366" width="320"></a>
+
+[HEAVEN Tungusófi vinstri off white](https://www.ilva.is/stok-vara/?ProductName=HEAVEN-Tungusofi-vinstri-off-white)  
+<sub>ILVA</sub>
+
+<sub>It is a light cream L-shaped sofa with soft, loose back cushions, rounded arms, simple lines, and short hidden legs, fitting well into the aesthetic.</sub>
 
 ---
 
@@ -116,29 +116,7 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **299.950 kr** · 🆕
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=NORSBERG-Tungusofi-haegri-off-white"><img src="https://www.ilva.is/library/Images/Products/V011658.jpg?proc=366x366" width="320"></a>
-
-[NORSBERG Tungusófi hægri off white](https://www.ilva.is/stok-vara/?ProductName=NORSBERG-Tungusofi-haegri-off-white)  
-<sub>ILVA</sub>
-
-<sub>The candidate sofa has a light off-white woven fabric, relaxed and deep with loose back cushions, soft rounded arms, and simple lines; legs are not prominent, fitting the desired aesthetic.</sub>
-
----
-
-**8/10** · **299.950 kr** · 🆕
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=NORSBERG-Tungusofi-vinstri-off-white"><img src="https://www.ilva.is/library/Images/Products/V011657.jpg?proc=366x366" width="320"></a>
-
-[NORSBERG Tungusófi vinstri off white](https://www.ilva.is/stok-vara/?ProductName=NORSBERG-Tungusofi-vinstri-off-white)  
-<sub>ILVA</sub>
-
-<sub>The sofa matches the desired aesthetic with its off-white woven fabric, soft lines, and relaxed feel; hidden legs contribute to the clean look.</sub>
-
----
-
-**8/10** · **359.990 kr**
+**8/10** · **269.993 kr <sub>was 359.990 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/enjoy-hornsofi-vinstri-mito-01-sand/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/09/Enjoy-hornsofi-vinstri-Mito-01-Sand-KSO018834.webp" width="320"></a>
 
@@ -149,14 +127,58 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **384.900 kr**
+**8/10** · **299.950 kr**
 
-<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/"><img src="https://modern.is/wp-content/uploads/2025/08/Photoroom_20250819_014254-2-300x300.png" width="320"></a>
+<a href="https://www.ilva.is/stok-vara/?ProductName=NORSBERG-Tungusofi-haegri-off-white"><img src="https://www.ilva.is/library/Images/Products/V011658.jpg?proc=366x366" width="320"></a>
 
-[Bib sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/)  
-<sub>Módern</sub>
+[NORSBERG Tungusófi hægri off white](https://www.ilva.is/stok-vara/?ProductName=NORSBERG-Tungusofi-haegri-off-white)  
+<sub>ILVA</sub>
 
-<sub>The candidate sofa has a similar off-white woven fabric, with soft rounded arms and clean simple lines, matching the desired aesthetic.</sub>
+<sub>The candidate sofa has a light off-white woven fabric, relaxed and deep with loose back cushions, soft rounded arms, and simple lines; legs are not prominent, fitting the desired aesthetic.</sub>
+
+---
+
+**8/10** · **299.950 kr**
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=NORSBERG-Tungusofi-vinstri-off-white"><img src="https://www.ilva.is/library/Images/Products/V011657.jpg?proc=366x366" width="320"></a>
+
+[NORSBERG Tungusófi vinstri off white](https://www.ilva.is/stok-vara/?ProductName=NORSBERG-Tungusofi-vinstri-off-white)  
+<sub>ILVA</sub>
+
+<sub>The sofa matches the desired aesthetic with its off-white woven fabric, soft lines, and relaxed feel; hidden legs contribute to the clean look.</sub>
+
+---
+
+**8/10** · **374.993 kr <sub>was 399.992 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/vesta-hornsofi-haegri-mito-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/05/49682799079299151562-Vesta-hornsofi-haegri-Mito-beige-1.webp" width="320"></a>
+
+[Vesta hornsófi hægri Mito beige](https://husgagnahollin.is/vara/vesta-hornsofi-haegri-mito-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The sofa matches the color and material preferences and has clean lines and a relaxed look, although slightly more minimalistic than the references.</sub>
+
+---
+
+**8/10** · **374.993 kr** · 🆕
+
+<a href="https://husgagnahollin.is/vara/vesta-hornsofi-vinstri-mito-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/05/49682699079199151562-Vesta-hornsofi-vinstri-Mito-beige.webp" width="320"></a>
+
+[Vesta hornsófi vinstri Mito beige](https://husgagnahollin.is/vara/vesta-hornsofi-vinstri-mito-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The sofa is light beige with soft fabric, relaxed cushions, and a clean design, matching the target aesthetic closely except for the visible metal legs.</sub>
+
+---
+
+**8/10** · **391.992 kr <sub>was 395.177 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/nelson-hornsofi-vinstri-hevre-beige-bb/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/01/104835098002-Nelson-hornsofi-haegri-Hevre-beige-Bb-1-copy.webp" width="320"></a>
+
+[Nelson hornsófi vinstri Hevre beige Bb](https://husgagnahollin.is/vara/nelson-hornsofi-vinstri-hevre-beige-bb/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The Nelson sofa has a light woven fabric, soft rounded arms, loose back cushions, and a low, L-shaped design that matches the desired aesthetic.</sub>
 
 ---
 
@@ -215,6 +237,17 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
+**7/10** · **187.493 kr <sub>was 249.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/friday-tungusofi-a-mito-beige-sb/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/10/Friday-tungusofi-A-Mito-beige-vinstri-1.webp" width="320"></a>
+
+[Friday tungusófi (A) Mito beige Sb](https://husgagnahollin.is/vara/friday-tungusofi-a-mito-beige-sb/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The sofa is a light greige color with a woven fabric, has rounded arms and clean lines, but its back cushions are more structured and the legs are metallic, slightly differing from the target style.</sub>
+
+---
+
 **7/10** · **189.800 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-Tungusofi-haegri-off-white-1"><img src="https://www.ilva.is/library/Images/Products/V009685.png?proc=366x366" width="320"></a>
@@ -237,14 +270,25 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **204.950 kr <sub>was 286.930 kr</sub>**
+**7/10** · **239.993 kr <sub>was 319.990 kr</sub>**
 
-<a href="https://www.ilva.is/stok-vara/?ProductName=HEAVEN-Sofi-3ja-saeta-XL-off-white"><img src="https://www.ilva.is/library/Images/Products/V011179.jpg?proc=366x366" width="320"></a>
+<a href="https://husgagnahollin.is/vara/friday-hornsofi-vinstri-mito-beige-sb/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/10/Friday-hornsofi-vinstri-Mito-beige-10.jpg" width="320"></a>
 
-[HEAVEN Sófi 3ja sæta XL off white](https://www.ilva.is/stok-vara/?ProductName=HEAVEN-Sofi-3ja-saeta-XL-off-white)  
-<sub>ILVA</sub>
+[Friday hornsófi vinstri Mito beige Sb](https://husgagnahollin.is/vara/friday-hornsofi-vinstri-mito-beige-sb/)  
+<sub>Húsgagnahöllin</sub>
 
-<sub>The sofa has the desired light color and fabric texture with clean lines, but it lacks the L-shape and looser cushions.</sub>
+<sub>The sofa has a light beige color and soft fabric with simple lines, matching the desired relaxed and deep style, but the visible metal legs differ from the hidden wooden legs preferred.</sub>
+
+---
+
+**7/10** · **239.993 kr <sub>was 319.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/friday-hornsofi-haegri-mito-beige-sb/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/10/Friday-hornsofi-haegri-Mito-beige-10.jpg" width="320"></a>
+
+[Friday hornsófi hægri Mito beige Sb](https://husgagnahollin.is/vara/friday-hornsofi-haegri-mito-beige-sb/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The color and fabric are suitable with clean lines and a low profile, but the legs are not fully hidden and the back cushions are not as plush or loose as desired.</sub>
 
 ---
 
@@ -259,14 +303,14 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **249.990 kr**
+**7/10** · **250.000 kr**
 
-<a href="https://husgagnahollin.is/vara/friday-tungusofi-a-mito-beige-sb/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/10/Friday-tungusofi-A-Mito-beige-vinstri-1.webp" width="320"></a>
+<a href="https://bland.is/til-solu/heimilid/stofa/nyr-friday-hornsofi-til-solu/5312130/"><img src="https://img.bland.is/album/img/76698/m/20261211112104_0.jpg" width="320"></a>
 
-[Friday tungusófi (A) Mito beige Sb](https://husgagnahollin.is/vara/friday-tungusofi-a-mito-beige-sb/)  
-<sub>Húsgagnahöllin</sub>
+[Nýr Friday hornsófi til sölu](https://bland.is/til-solu/heimilid/stofa/nyr-friday-hornsofi-til-solu/5312130/)  
+<sub>Bland (notað)</sub>
 
-<sub>The sofa is a light greige color with a woven fabric, has rounded arms and clean lines, but its back cushions are more structured and the legs are metallic, slightly differing from the target style.</sub>
+<sub>The sofa has a light neutral tone and soft fabric, matching the relaxed and simple lines, though the base is more visible and the legs are not wood.</sub>
 
 ---
 
@@ -292,25 +336,47 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **319.990 kr**
+**7/10** · **292.493 kr <sub>was 389.990 kr</sub>**
 
-<a href="https://husgagnahollin.is/vara/friday-hornsofi-vinstri-mito-beige-sb/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/10/Friday-hornsofi-vinstri-Mito-beige-10.jpg" width="320"></a>
+<a href="https://husgagnahollin.is/vara/friday-u-sofi-m-tungu-vinstri-mito-beige-sb/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/10/Friday-u-sofi-m_tungu-vinstri-Mito-beige.webp" width="320"></a>
 
-[Friday hornsófi vinstri Mito beige Sb](https://husgagnahollin.is/vara/friday-hornsofi-vinstri-mito-beige-sb/)  
+[Friday u-sófi m/tungu vinstri Mito beige Sb](https://husgagnahollin.is/vara/friday-u-sofi-m-tungu-vinstri-mito-beige-sb/)  
 <sub>Húsgagnahöllin</sub>
 
-<sub>The sofa has a light beige color and soft fabric with simple lines, matching the desired relaxed and deep style, but the visible metal legs differ from the hidden wooden legs preferred.</sub>
+<sub>The sofa has a light greige color and simple lines that match the desired aesthetic, but the visible metal legs and firm-looking back cushions slightly detract from the relaxed look.</sub>
 
 ---
 
-**7/10** · **319.990 kr**
+**7/10** · **314.993 kr <sub>was 335.992 kr</sub>**
 
-<a href="https://husgagnahollin.is/vara/friday-hornsofi-haegri-mito-beige-sb/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/10/Friday-hornsofi-haegri-Mito-beige-10.jpg" width="320"></a>
+<a href="https://husgagnahollin.is/vara/augusta-tungusofi-haegri-m-rafmagni-aklaedi-grar/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/01/Augusta-tungusofi-haegri-mrafmagni-aklaedi-grar-KM605815E15CH0500920.webp" width="320"></a>
 
-[Friday hornsófi hægri Mito beige Sb](https://husgagnahollin.is/vara/friday-hornsofi-haegri-mito-beige-sb/)  
+[Augusta tungusófi hægri m/rafmagni Wales 170 beige](https://husgagnahollin.is/vara/augusta-tungusofi-haegri-m-rafmagni-aklaedi-grar/)  
 <sub>Húsgagnahöllin</sub>
 
-<sub>The color and fabric are suitable with clean lines and a low profile, but the legs are not fully hidden and the back cushions are not as plush or loose as desired.</sub>
+<sub>The sofa is a warm greige color in a woven fabric with clean, simple lines and soft arms, fitting the desired style, though the base is more visible than preferred.</sub>
+
+---
+
+**7/10** · **335.992 kr**
+
+<a href="https://husgagnahollin.is/vara/paso-doble-night-tungusofi-vinstri-mito-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/10/Paso-Doble-Night-tungusofi-vinstri-Mito-beige-262525001099151562.webp" width="320"></a>
+
+[Paso Doble Night tungusófi vinstri Mito beige](https://husgagnahollin.is/vara/paso-doble-night-tungusofi-vinstri-mito-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The candidate sofa has a light warm greige color with soft fabric, loose back cushions, and a relaxed L-shape; however, the visible chrome legs are a mismatch.</sub>
+
+---
+
+**7/10** · **335.992 kr <sub>was 338.722 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/paso-doble-night-tungusofi-haegri-mito-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/10/Paso-Doble-Night-tungusofi-haegri-Mito-beige-262255001099151562.webp" width="320"></a>
+
+[Paso Doble Night tungusófi hægri Mito beige](https://husgagnahollin.is/vara/paso-doble-night-tungusofi-haegri-mito-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The sofa's light beige color, soft fabric, and relaxed, generous design align with the desired aesthetic, though the visible metal base slightly deviates from the preferred hidden wooden legs.</sub>
 
 ---
 
@@ -325,17 +391,6 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **349.990 kr**
-
-<a href="https://husgagnahollin.is/vara/columbia-hvildarsofi-vinstri-caso-03-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/11/Columbia-hvildarsofi-vinstri-Caso-03-beige-H000024541.png" width="320"></a>
-
-[Columbia sófi m/vinstri hvíld Caso 03 beige](https://husgagnahollin.is/vara/columbia-hvildarsofi-vinstri-caso-03-beige/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The sofa's color and fabric closely match the desired aesthetic, though the minimalist design and visible seams give it a more structured look than the relaxed style preferred.</sub>
-
----
-
 **7/10** · **388.000 kr**
 
 <a href="https://snuran.is/products/furnhouse-maggie-tungusofi-haegri-tunga-tau-grar-serpontun-3-4vikur"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/maggie-l-shape-sofa-right-grey.jpg?v=1742137991" width="320"></a>
@@ -347,14 +402,25 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **389.990 kr**
+**7/10** · **391.992 kr <sub>was 395.177 kr</sub>**
 
-<a href="https://husgagnahollin.is/vara/friday-u-sofi-m-tungu-vinstri-mito-beige-sb/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/10/Friday-u-sofi-m_tungu-vinstri-Mito-beige.webp" width="320"></a>
+<a href="https://husgagnahollin.is/vara/nelson-hornsofi-haegri-hevre-beige-bb/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/11/104835098002-Nelson-hornsofi-haegri-Hevre-beige-Bb.jpg" width="320"></a>
 
-[Friday u-sófi m/tungu vinstri Mito beige Sb](https://husgagnahollin.is/vara/friday-u-sofi-m-tungu-vinstri-mito-beige-sb/)  
+[Nelson hornsófi hægri Hevre beige Bb](https://husgagnahollin.is/vara/nelson-hornsofi-haegri-hevre-beige-bb/)  
 <sub>Húsgagnahöllin</sub>
 
-<sub>The sofa has a light greige color and simple lines that match the desired aesthetic, but the visible metal legs and firm-looking back cushions slightly detract from the relaxed look.</sub>
+<sub>Matches the target with similar color and fabric, clean lines, but has visible legs and firmer cushions.</sub>
+
+---
+
+**6/10** · **40.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/fallegur-thriggja-saeta-tungusofi/5315814/"><img src="https://img.bland.is/album/img/95690/m/20261227131610_0.jpg" width="320"></a>
+
+[Fallegur þriggja sæta tungusófi](https://bland.is/til-solu/heimilid/stofa/fallegur-thriggja-saeta-tungusofi/5315814/)  
+<sub>Bland (notað)</sub>
+
+<sub>The candidate sofa has a modern style with clean lines and a neutral color, but it has a slightly darker tone and visible legs, which differ from the preferred hidden or short wooden legs.</sub>
 
 ---
 
@@ -366,6 +432,28 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 <sub>JYSK</sub>
 
 <sub>The color and fabric are suitable, but the blocky style and lack of cushioned look do not fully match the relaxed aesthetic.</sub>
+
+---
+
+**6/10** · **52.000 kr**
+
+<a href="https://bland.is/til-solu/heimilid/stofa/sofa-ilva-140x200x300cm/5315522/"><img src="https://img.bland.is/album/img/434301/m/20261225115301_0.jpg" width="320"></a>
+
+[Sofa ilva 140x200x300cm](https://bland.is/til-solu/heimilid/stofa/sofa-ilva-140x200x300cm/5315522/)  
+<sub>Bland (notað)</sub>
+
+<sub>The sofa matches the L-shaped style, has clean simple lines, and a relaxed look, but is a cooler grey rather than the warm greige tone desired.</sub>
+
+---
+
+**6/10** · **55.000 kr**
+
+<a href="https://bland.is/til-solu/heimilid/stofa/sofi/5315578/"><img src="https://img.bland.is/album/img/256114/m/20261225172543_0.jpg" width="320"></a>
+
+[Sofi](https://bland.is/til-solu/heimilid/stofa/sofi/5315578/)  
+<sub>Bland (notað)</sub>
+
+<sub>The sofa's fabric and color fit the aesthetic, but the shape and visible legs are not a perfect match.</sub>
 
 ---
 
@@ -435,6 +523,17 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
+**6/10** · **109.800 kr**
+
+<a href="https://www.ilva.is/stok-vara/?ProductName=HALDUR-Sofi-2ja-saeta"><img src="https://www.ilva.is/library/Images/Products/V014865.jpg?proc=366x366" width="320"></a>
+
+[HALDUR Sófi 2ja sæta](https://www.ilva.is/stok-vara/?ProductName=HALDUR-Sofi-2ja-saeta)  
+<sub>ILVA</sub>
+
+<sub>The sofa is in a light color and fabric is woven, but its blocky shape and lack of loose cushions diverge from the relaxed look of the references.</sub>
+
+---
+
 **6/10** · **139.800 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=AIMEE-2ja-saeta-sofi-off-white"><img src="https://www.ilva.is/library/Images/Products/V013984.jpg?proc=366x366" width="320"></a>
@@ -443,6 +542,17 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 <sub>ILVA</sub>
 
 <sub>The color and fabric are suitable, but the style is more blocky and structured than the relaxed look desired.</sub>
+
+---
+
+**6/10** · **142.493 kr <sub>was 189.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/vilde-sofi-2s-hevre-ljos-beige-bb/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/07/Vilde-sofi-2ja-saeta-Hevre-ljos-beige-Bb-107312098002.webp" width="320"></a>
+
+[Vilde sófi 2s Hevre ljós beige Bb](https://husgagnahollin.is/vara/vilde-sofi-2s-hevre-ljos-beige-bb/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The colour and fabric texture are suitable, but the shape lacks the deep, relaxed design and loose cushions of the references.</sub>
 
 ---
 
@@ -457,14 +567,58 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **189.990 kr**
+**6/10** · **164.993 kr <sub>was 219.990 kr</sub>**
 
-<a href="https://husgagnahollin.is/vara/vilde-sofi-2s-hevre-ljos-beige-bb/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/07/Vilde-sofi-2ja-saeta-Hevre-ljos-beige-Bb-107312098002.webp" width="320"></a>
+<a href="https://husgagnahollin.is/vara/eugene-sofi-3s-hip-10-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/03/690332AHIP10-∙-Eugene-sofi-3s-Hip-10-beige-1.webp" width="320"></a>
 
-[Vilde sófi 2s Hevre ljós beige Bb](https://husgagnahollin.is/vara/vilde-sofi-2s-hevre-ljos-beige-bb/)  
+[Eugene sófi 3s Hip 10 beige](https://husgagnahollin.is/vara/eugene-sofi-3s-hip-10-beige/)  
 <sub>Húsgagnahöllin</sub>
 
-<sub>The colour and fabric texture are suitable, but the shape lacks the deep, relaxed design and loose cushions of the references.</sub>
+<sub>The sofa has a light color and soft fabric but contrasting metal legs and straight lines give it a more structured style.</sub>
+
+---
+
+**6/10** · **179.993 kr <sub>was 239.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/nes-sofi-3s-forza-5504-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2022/05/Nes-sofi-sofar-3s-Forza-5504-beige-SOF306943.jpg" width="320"></a>
+
+[Nes sófi 3s Forza 5504 beige](https://husgagnahollin.is/vara/nes-sofi-3s-forza-5504-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The sofa has a woven fabric in a light tone and simple design but lacks the L-shape or chaise and has visible legs, which differ from the reference aesthetics.</sub>
+
+---
+
+**6/10** · **183.992 kr <sub>was 229.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/borg-sofi-3s-akl-638-4-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/Borg-sofi-3s-akl-638-4-beige-MK62553SJYM6384-1-1.webp" width="320"></a>
+
+[Borg sófi 3s ákl 638-4 beige](https://husgagnahollin.is/vara/borg-sofi-3s-akl-638-4-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The candidate is light in color and made of woven fabric, but it features tufting and lacks the loose back cushions and L-shape preferred.</sub>
+
+---
+
+**6/10** · **187.493 kr <sub>was 249.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/bern-hornsofi-vinstri-legacy-2-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/05/KSO022828-Bern-hornsofi-vinstri-Legacy-2-beige-1.webp" width="320"></a>
+
+[Bern hornsófi vinstri Legacy 2 beige](https://husgagnahollin.is/vara/bern-hornsofi-vinstri-legacy-2-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The sofa has a similar color and fabric texture but lacks plush loose back cushions and has visible legs, which are not consistent with the target aesthetic.</sub>
+
+---
+
+**6/10** · **187.493 kr <sub>was 249.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/bern-hornsofi-haegri-legacy-2-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/05/KSO022827-Bern-hornsofi-haegri-Legacy-2-beige-1-1.webp" width="320"></a>
+
+[Bern hornsófi hægri Legacy 2 beige](https://husgagnahollin.is/vara/bern-hornsofi-haegri-legacy-2-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The candidate sofa is a light-colored L-shaped sofa with clean lines and soft rounded arms, but it has exposed legs that do not match the aesthetic preferences of hidden or wooden legs.</sub>
 
 ---
 
@@ -479,106 +633,18 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **219.990 kr**
+**6/10** · **203.994 kr <sub>was 339.990 kr</sub>**
 
-<a href="https://husgagnahollin.is/vara/eugene-sofi-3s-hip-10-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/03/690332AHIP10-∙-Eugene-sofi-3s-Hip-10-beige-1.webp" width="320"></a>
+<a href="https://husgagnahollin.is/vara/altari-hornsofi-vinstri-alloy/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/04/Altari-hornsofi-vinstri-Alloy-87214168721467.webp" width="320"></a>
 
-[Eugene sófi 3s Hip 10 beige](https://husgagnahollin.is/vara/eugene-sofi-3s-hip-10-beige/)  
+[Altari hornsófi vinstri Alloy](https://husgagnahollin.is/vara/altari-hornsofi-vinstri-alloy/)  
 <sub>Húsgagnahöllin</sub>
 
-<sub>The sofa has a light color and soft fabric but contrasting metal legs and straight lines give it a more structured style.</sub>
+<sub>The sofa is similar in shape and function, but the color is slightly darker and the arms are less rounded.</sub>
 
 ---
 
-**6/10** · **229.000 kr**
-
-<a href="https://snuran.is/products/furnhouse-maggie-tungusofi-haegri-tunga-tau-grar-serpontun-3-4vikur-1"><img src="https://cdn.shopify.com/s/files/1/0582/7693/7904/files/selena-3-seater-sofa-beige.jpg?v=1742138638" width="320"></a>
-
-[SELENA sófi - 3ja sæta](https://snuran.is/products/furnhouse-maggie-tungusofi-haegri-tunga-tau-grar-serpontun-3-4vikur-1)  
-<sub>Snúran</sub>
-
-<sub>The sofa has a light color and simple design but lacks plush loose back cushions and low base, and has visible metal legs.</sub>
-
----
-
-**6/10** · **229.900 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=CLEVELAND-hornsofi-vinstri-antelope-med-reyklitudum-fotum"><img src="https://www.ilva.is/library/Images/Products/V013472.jpg?proc=366x366" width="320"></a>
-
-[CLEVELAND hornsófi vinstri antelope með reyklituðum fótum](https://www.ilva.is/stok-vara/?ProductName=CLEVELAND-hornsofi-vinstri-antelope-med-reyklitudum-fotum)  
-<sub>ILVA</sub>
-
-<sub>The sofa's shape and L-design align with the aesthetic, but its darker color and more structured cushions do not match the light, relaxed, and plush reference style.</sub>
-
----
-
-**6/10** · **229.990 kr**
-
-<a href="https://husgagnahollin.is/vara/borg-sofi-3s-akl-638-4-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/Borg-sofi-3s-akl-638-4-beige-MK62553SJYM6384-1-1.webp" width="320"></a>
-
-[Borg sófi 3s ákl 638-4 beige](https://husgagnahollin.is/vara/borg-sofi-3s-akl-638-4-beige/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The candidate is light in color and made of woven fabric, but it features tufting and lacks the loose back cushions and L-shape preferred.</sub>
-
----
-
-**6/10** · **239.900 kr**
-
-<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/pixel-sofi/"><img src="https://modern.is/wp-content/uploads/2023/05/5febccea2eeb4269cd913176728f0318-300x300.jpg" width="320"></a>
-
-[Pixel Modular sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/pixel-sofi/)  
-<sub>Módern</sub>
-
-<sub>The candidate sofa has a modular design and woven fabric that fits the broad category, but the tufted cushions and darker tone deviate from the target aesthetic.</sub>
-
----
-
-**6/10** · **239.990 kr**
-
-<a href="https://husgagnahollin.is/vara/nes-sofi-3s-forza-5504-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2022/05/Nes-sofi-sofar-3s-Forza-5504-beige-SOF306943.jpg" width="320"></a>
-
-[Nes sófi 3s Forza 5504 beige](https://husgagnahollin.is/vara/nes-sofi-3s-forza-5504-beige/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The sofa has a woven fabric in a light tone and simple design but lacks the L-shape or chaise and has visible legs, which differ from the reference aesthetics.</sub>
-
----
-
-**6/10** · **244.500 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=HALDUR-Hornsofi"><img src="https://www.ilva.is/library/Images/Products/V014866.jpg?proc=366x366" width="320"></a>
-
-[HALDUR Hornsófi](https://www.ilva.is/stok-vara/?ProductName=HALDUR-Hornsofi)  
-<sub>ILVA</sub>
-
-<sub>The sofa has a simple design and soft fabric, but its boxy shape and visible seams differ from the relaxed and rounded style of the reference images.</sub>
-
----
-
-**6/10** · **249.990 kr**
-
-<a href="https://husgagnahollin.is/vara/bern-hornsofi-vinstri-legacy-2-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/05/KSO022828-Bern-hornsofi-vinstri-Legacy-2-beige-1.webp" width="320"></a>
-
-[Bern hornsófi vinstri Legacy 2 beige](https://husgagnahollin.is/vara/bern-hornsofi-vinstri-legacy-2-beige/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The sofa has a similar color and fabric texture but lacks plush loose back cushions and has visible legs, which are not consistent with the target aesthetic.</sub>
-
----
-
-**6/10** · **249.990 kr**
-
-<a href="https://husgagnahollin.is/vara/bern-hornsofi-haegri-legacy-2-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/05/KSO022827-Bern-hornsofi-haegri-Legacy-2-beige-1-1.webp" width="320"></a>
-
-[Bern hornsófi hægri Legacy 2 beige](https://husgagnahollin.is/vara/bern-hornsofi-haegri-legacy-2-beige/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The candidate sofa is a light-colored L-shaped sofa with clean lines and soft rounded arms, but it has exposed legs that do not match the aesthetic preferences of hidden or wooden legs.</sub>
-
----
-
-**6/10** · **299.990 kr**
+**6/10** · **224.993 kr <sub>was 299.990 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/willow-sofi-4ja-saeta-hevre-ljos-beige-bm/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/07/Willow-sofi-4ja-saeta-Hevre-ljos-beige-Bm-103234098006-copy-1.webp" width="320"></a>
 
@@ -589,7 +655,7 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **299.990 kr**
+**6/10** · **224.993 kr <sub>was 299.990 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/kare-brink-sofi-3s-ottawa-464-brunn/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/Kare-Brink-sofi-3s-Ottawa-464-brunn-28920464-5-be922298.webp" width="320"></a>
 
@@ -597,71 +663,5 @@ Updated 2026-12-27 14:51 UTC · 278 listings · 0 kr–400.000 kr · 1 not score
 <sub>Húsgagnahöllin</sub>
 
 <sub>The sofa has a soft woven fabric and rounded arms, but is not L-shaped and the color is darker than desired.</sub>
-
----
-
-**6/10** · **299.990 kr**
-
-<a href="https://husgagnahollin.is/vara/kare-brink-sofi-3s-ottawa-120-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/Kare-Brink-sofi-3s-Ottawa-120-beige-28920120-2-987ca90d.webp" width="320"></a>
-
-[Kare Brink sófi 3s Ottawa 120 beige](https://husgagnahollin.is/vara/kare-brink-sofi-3s-ottawa-120-beige/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The sofa has a warm beige color and soft fabric but lacks an L-shape and has visible taller legs.</sub>
-
----
-
-**6/10** · **309.900 kr**
-
-<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/panorama-sofaeiningar/"><img src="https://modern.is/wp-content/uploads/2023/02/22-0182192-300x300.jpg" width="320"></a>
-
-[Panorama sófaeiningar](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/panorama-sofaeiningar/)  
-<sub>Módern</sub>
-
-<sub>The candidate sofa has a woven fabric and a modern design, but the color is darker than the reference and lacks the soft, relaxed look with back cushions.</sub>
-
----
-
-**6/10** · **319.990 kr**
-
-<a href="https://husgagnahollin.is/vara/kos-sofi-3s-jump-beige-bm/"><img src="https://husgagnahollin.is/wp-content/uploads/2019/09/Kos-sofi-3s-Jump-beige-Bm-scaled.jpg" width="320"></a>
-
-[Kos sófi 3s Jump beige Bm](https://husgagnahollin.is/vara/kos-sofi-3s-jump-beige-bm/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The sofa has a light, neutral color and a simple, modern design, but has visible metal legs and lacks the corner or chaise shape preferred.</sub>
-
----
-
-**6/10** · **329.900 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=ZARZA-Tungusofi-vinstri-brunn"><img src="https://www.ilva.is/library/Images/Products/V014598.jpg?proc=366x366" width="320"></a>
-
-[ZARZA Tungusófi vinstri brúnn](https://www.ilva.is/stok-vara/?ProductName=ZARZA-Tungusofi-vinstri-brunn)  
-<sub>ILVA</sub>
-
-<sub>The sofa has a modern, simple design with soft rounded arms and plush back cushions, but the dark brown color does not match the light, neutral shades of the reference images.</sub>
-
----
-
-**6/10** · **329.900 kr**
-
-<a href="https://www.ilva.is/stok-vara/?ProductName=ZARZA-Tungusofi-haegri-brunn"><img src="https://www.ilva.is/library/Images/Products/V014790.jpg?proc=366x366" width="320"></a>
-
-[ZARZA Tungusófi hægri brúnn](https://www.ilva.is/stok-vara/?ProductName=ZARZA-Tungusofi-haegri-brunn)  
-<sub>ILVA</sub>
-
-<sub>The candidate sofa has a relaxed, deep design with rounded arms and loose back cushions, but its dark brown color and visible stitching differ from the lighter, seamless look of the reference images.</sub>
-
----
-
-**6/10** · **339.990 kr**
-
-<a href="https://husgagnahollin.is/vara/altari-hornsofi-vinstri-alloy/"><img src="https://husgagnahollin.is/wp-content/uploads/2024/04/Altari-hornsofi-vinstri-Alloy-87214168721467.webp" width="320"></a>
-
-[Altari hornsófi vinstri Alloy](https://husgagnahollin.is/vara/altari-hornsofi-vinstri-alloy/)  
-<sub>Húsgagnahöllin</sub>
-
-<sub>The sofa is similar in shape and function, but the color is slightly darker and the arms are less rounded.</sub>
 
 ---

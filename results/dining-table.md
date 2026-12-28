@@ -1,6 +1,6 @@
 # Dining tables
 
-Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
+Updated 2026-12-28 18:13 UTC · 90 listings · 5.000 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -39,6 +39,17 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
+**8/10** · **104.993 kr <sub>was 149.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/gemini-bordstofubord-spologd-lokkud-hnota/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/06/Gemini-bordstofubord-spologd-lokkud-hnota-1-fded4262.webp" width="320"></a>
+
+[Gemini borðstofuborð, spólögð lökkuð hnota](https://husgagnahollin.is/vara/gemini-bordstofubord-spologd-lokkud-hnota/)  
+<sub>Húsgagnahöllin · size?</sub>
+
+<sub>The table has a warm wood tone, a softly rounded top, and a simple wooden pedestal, matching the mid-century Scandinavian aesthetic.</sub>
+
+---
+
 **8/10** · **109.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=LAKE-Bordstofubord-150x90cm-oliuborin-gegnheil-eik"><img src="https://www.ilva.is/library/Images/Products/V000189.jpg?proc=366x366" width="320"></a>
@@ -50,14 +61,14 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
-**8/10** · **115.900 kr**
+**8/10** · **112.493 kr <sub>was 149.990 kr</sub>**
 
-<a href="https://www.ilva.is/stok-vara/?ProductName=RICHMONT-Bordstofubord-med-fiskibeinamynstri-160x95cm-oliuborinn-eikarsponn"><img src="https://www.ilva.is/library/Images/Products/V013192.jpg?proc=366x366" width="320"></a>
+<a href="https://husgagnahollin.is/vara/nola-bordstofubord-95x180-oval-reykt-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2023/09/Nola-bordstofubord-95x180-oval-reykt-eik-48302930.jpg" width="320"></a>
 
-[RICHMONT Borðstofuborð með fiskibeinamynstri 160x95cm olíuborinn eikarspónn](https://www.ilva.is/stok-vara/?ProductName=RICHMONT-Bordstofubord-med-fiskibeinamynstri-160x95cm-oliuborinn-eikarsponn)  
-<sub>ILVA · 160 cm</sub>
+[Nola borðstofuborð 95×180 oval reykt eik](https://husgagnahollin.is/vara/nola-bordstofubord-95x180-oval-reykt-eik/)  
+<sub>Húsgagnahöllin · 180 cm</sub>
 
-<sub>The table features a warm, oiled oak finish with a slim top, softly rounded edges, and tapered legs, aligning well with the mid-century Scandinavian aesthetic.</sub>
+<sub>The table features a warm wood tone, oval shape with softly rounded edges, a wooden pedestal base, and an overall mid-century Scandinavian design.</sub>
 
 ---
 
@@ -72,25 +83,25 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
-**8/10** · **149.990 kr**
+**7/10** · **60.000 kr**
 
-<a href="https://husgagnahollin.is/vara/nola-bordstofubord-95x180-oval-reykt-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2023/09/Nola-bordstofubord-95x180-oval-reykt-eik-48302930.jpg" width="320"></a>
+<a href="https://bland.is/til-solu/heimilid/stofa/hay-bord-120-cm-i-thvermal/5313384/"><img src="https://img.bland.is/album/img/299151/m/20261214203207_0.jpg" width="320"></a>
 
-[Nola borðstofuborð 95×180 oval reykt eik](https://husgagnahollin.is/vara/nola-bordstofubord-95x180-oval-reykt-eik/)  
-<sub>Húsgagnahöllin · 180 cm</sub>
+[HAY Borð 120 cm í þvermál](https://bland.is/til-solu/heimilid/stofa/hay-bord-120-cm-i-thvermal/5313384/)  
+<sub>Bland (notað) · size?</sub>
 
-<sub>The table features a warm wood tone, oval shape with softly rounded edges, a wooden pedestal base, and an overall mid-century Scandinavian design.</sub>
+<sub>The table shows a slim, rounded top and a matte, warm wood tone, fitting the style, but the photo doesn't reveal details of the legs or base.</sub>
 
 ---
 
-**8/10** · **149.990 kr**
+**7/10** · **104.993 kr <sub>was 149.990 kr</sub>**
 
-<a href="https://husgagnahollin.is/vara/gemini-bordstofubord-spologd-lokkud-hnota/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/06/Gemini-bordstofubord-spologd-lokkud-hnota-1-fded4262.webp" width="320"></a>
+<a href="https://husgagnahollin.is/vara/gemini-bordstofubord-lakkadur-askur/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/11/UDT24038W01-Gemini-bordstofubord-lakkadur-askur.jpg" width="320"></a>
 
-[Gemini borðstofuborð, spólögð lökkuð hnota](https://husgagnahollin.is/vara/gemini-bordstofubord-spologd-lokkud-hnota/)  
+[Gemini borðstofuborð, spónlagður lakkaður askur](https://husgagnahollin.is/vara/gemini-bordstofubord-lakkadur-askur/)  
 <sub>Húsgagnahöllin · size?</sub>
 
-<sub>The table has a warm wood tone, a softly rounded top, and a simple wooden pedestal, matching the mid-century Scandinavian aesthetic.</sub>
+<sub>The table features a warm wood tone with a simple pedestal base and softly rounded edges, fitting well with the mid-century Scandinavian aesthetic.</sub>
 
 ---
 
@@ -105,18 +116,7 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
-**7/10** · **149.990 kr**
-
-<a href="https://husgagnahollin.is/vara/gemini-bordstofubord-lakkadur-askur/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/11/UDT24038W01-Gemini-bordstofubord-lakkadur-askur.jpg" width="320"></a>
-
-[Gemini borðstofuborð, spónlagður lakkaður askur](https://husgagnahollin.is/vara/gemini-bordstofubord-lakkadur-askur/)  
-<sub>Húsgagnahöllin · size?</sub>
-
-<sub>The table features a warm wood tone with a simple pedestal base and softly rounded edges, fitting well with the mid-century Scandinavian aesthetic.</sub>
-
----
-
-**7/10** · **159.990 kr**
+**7/10** · **119.993 kr <sub>was 159.990 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/arun-bordstofubord-95x180cm-espresso/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/10/Arun-bordstofubord-95x180cm-espresso-50164710-1.webp" width="320"></a>
 
@@ -127,7 +127,7 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
-**7/10** · **189.990 kr**
+**7/10** · **142.493 kr <sub>was 189.990 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/kare-cono-bordstofubord-120-cm-hnota/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/07/87812-Kare-Cono-bordstofubord-120-cm-hnota-1.webp" width="320"></a>
 
@@ -138,7 +138,7 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
-**7/10** · **219.990 kr**
+**7/10** · **164.993 kr <sub>was 219.990 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/nola-bordstofubord-95x180-230-oval-natur-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/01/51552780-NOLA-TABLE-95x180-230-CM-OVAL-SHAPE_2.webp" width="320"></a>
 
@@ -193,11 +193,22 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
+**6/10** · **40.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/bordstofubord-til-solu-med-tveimur-staekkunum/5315819/"><img src="https://img.bland.is/album/img/12695/m/20261227132835_0.jpg" width="320"></a>
+
+[Borðstofuborð til sölu með tveimur stækkunum](https://bland.is/til-solu/heimilid/stofa/bordstofubord-til-solu-med-tveimur-staekkunum/5315819/)  
+<sub>Bland (notað) · 140 cm</sub>
+
+<sub>The table has a warm wood tone and a mid-century modern design with a slim top and tapered legs, though the corners could be softer.</sub>
+
+---
+
 **6/10** · **99.990 kr**
 
 <a href="https://jysk.is/stok-vara/LYNGVIG-bordstofubord-95x180-260-cm-dokk-eik/"><img src="https://jysk.is/library/Images/products/P012986.jpg?proc=366x366" width="320"></a>
 
-[LYNGVIG borðstofuborð 95x180/260 cm dökk eik](https://jysk.is/stok-vara/LYNGVIG-bordstofubord-95x180-260-cm-dokk-eik/)  
+[GAMLÁRSPARTÝ 23% LYNGVIG borðstofuborð 95x180/260 cm dökk eik](https://jysk.is/stok-vara/LYNGVIG-bordstofubord-95x180-260-cm-dokk-eik/)  
 <sub>JYSK · 180/200/220 cm</sub>
 
 <sub>The table has a warm wood tone and softly rounded edges, but its double pedestal base and vertical slat details differ from the tapered legs typical of mid-century Scandinavian style.</sub>
@@ -215,7 +226,7 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
-**6/10** · **149.990 kr**
+**6/10** · **112.493 kr <sub>was 149.990 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/nola-bordstofubord-95x180-oval-natur-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/01/Nola-bordstofubord-95x180-oval-natur-eik-48302780.jpg" width="320"></a>
 
@@ -226,7 +237,7 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
-**6/10** · **149.990 kr**
+**6/10** · **112.493 kr <sub>was 149.990 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/alexandra-bordstofubord-hnota-madrid-keramik-ljost/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/04/A3071922393-∙-Alexandra-bordstofubord-hnotaMadrid-keramik-ljost-1-1.webp" width="320"></a>
 
@@ -241,25 +252,14 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 <a href="https://jysk.is/stok-vara/OREBRO-bordstofubord-o120-120x160-200-H75-cm-eikaraferd/"><img src="https://jysk.is/library/Images/products/P008212.jpg?proc=366x366" width="320"></a>
 
-[ÖREBRO borðstofuborð ø120 (120x160/200) H75 cm eikaráferð](https://jysk.is/stok-vara/OREBRO-bordstofubord-o120-120x160-200-H75-cm-eikaraferd/)  
+[GAMLÁRSPARTÝ 20% VINSÆL ÖREBRO borðstofuborð ø120 (120x160/200) H75 cm eikaráferð](https://jysk.is/stok-vara/OREBRO-bordstofubord-o120-120x160-200-H75-cm-eikaraferd/)  
 <sub>JYSK · 160/200/220 cm</sub>
 
 <sub>The table has a warm wood tone and softly rounded edges, but the pedestal base deviates from the tapered leg design typical of mid-century Scandinavian style.</sub>
 
 ---
 
-**6/10** · **199.990 kr** · uppselt
-
-<a href="https://jysk.is/stok-vara/OREBRO-bordstofubord-o120-120x160-200-H75-cm-dokk-eikaraferd/"><img src="https://jysk.is/library/Images/products/P008213.jpg?proc=366x366" width="320"></a>
-
-[ÖREBRO borðstofuborð ø120 (120x160/200) H75 cm dökk eikaráferð](https://jysk.is/stok-vara/OREBRO-bordstofubord-o120-120x160-200-H75-cm-dokk-eikaraferd/)  
-<sub>JYSK · 160/200/220 cm</sub>
-
-<sub>The table features a warm wood tone and a slender top with softly rounded edges. However, the base design deviates slightly from typical Scandinavian tapered legs, leaning more towards a modern aesthetic.</sub>
-
----
-
-**6/10** · **219.990 kr**
+**6/10** · **164.993 kr <sub>was 219.990 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/nola-bordstofubord-95x180-230-oval-reykt-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2025/06/Nola-bordstofubord-95x180-230-oval-reykt-eik-51552930.webp" width="320"></a>
 
@@ -267,6 +267,17 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 <sub>Húsgagnahöllin · 180 cm</sub>
 
 <sub>The table has a warm wood tone and a modern wooden pedestal, but its bulkier design and vertical slats differ from the more refined, mid-century Scandinavian aesthetic.</sub>
+
+---
+
+**6/10** · **199.990 kr** · uppselt
+
+<a href="https://jysk.is/stok-vara/OREBRO-bordstofubord-o120-120x160-200-H75-cm-dokk-eikaraferd/"><img src="https://jysk.is/library/Images/products/P008213.jpg?proc=366x366" width="320"></a>
+
+[GAMLÁRSPARTÝ 20% VINSÆL ÖREBRO borðstofuborð ø120 (120x160/200) H75 cm dökk eikaráferð](https://jysk.is/stok-vara/OREBRO-bordstofubord-o120-120x160-200-H75-cm-dokk-eikaraferd/)  
+<sub>JYSK · 160/200/220 cm</sub>
+
+<sub>The table features a warm wood tone and a slender top with softly rounded edges. However, the base design deviates slightly from typical Scandinavian tapered legs, leaning more towards a modern aesthetic.</sub>
 
 ---
 
@@ -292,6 +303,17 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
+**6/10** · **315.999 kr <sub>was 394.999 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/skovby-bordstofubord-sm33-oliuborinn-hnota/"><img src="https://husgagnahollin.is/wp-content/uploads/2022/11/Skovby-bordstofubord-SM33-oliuborinn-hnota-SM33NO.jpg" width="320"></a>
+
+[Skovby borðstofuborð 33 olíuborin hnota](https://husgagnahollin.is/vara/skovby-bordstofubord-sm33-oliuborinn-hnota/)  
+<sub>Húsgagnahöllin · size?</sub>
+
+<sub>The table has a warm wood tone with a matte finish and a simple pedestal base, fitting the mid-century Scandinavian style, though the geometric top pattern adds a slight deviation from classic designs.</sub>
+
+---
+
 **6/10** · **379.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=SKOVBY-SM11-Bordstofubord-183-275x100cm-muskat-laminat-og-mokkalakkadir-eikarfaetur"><img src="https://www.ilva.is/library/Images/Products/V012993.jpg?proc=366x366" width="320"></a>
@@ -303,22 +325,11 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
-**6/10** · **394.999 kr**
-
-<a href="https://husgagnahollin.is/vara/skovby-bordstofubord-sm33-oliuborinn-hnota/"><img src="https://husgagnahollin.is/wp-content/uploads/2022/11/Skovby-bordstofubord-SM33-oliuborinn-hnota-SM33NO.jpg" width="320"></a>
-
-[Skovby borðstofuborð 33 olíuborin hnota](https://husgagnahollin.is/vara/skovby-bordstofubord-sm33-oliuborinn-hnota/)  
-<sub>Húsgagnahöllin · size?</sub>
-
-<sub>The table has a warm wood tone with a matte finish and a simple pedestal base, fitting the mid-century Scandinavian style, though the geometric top pattern adds a slight deviation from classic designs.</sub>
-
----
-
 **5/10** · **17.990 kr <sub>was 29.990 kr</sub>**
 
 <a href="https://jysk.is/stok-vara/JEGIND-bordstofubord-80x130-cm-eik-svart/"><img src="https://jysk.is/library/Images/products/P007358.jpg?proc=366x366" width="320"></a>
 
-[JEGIND borðstofuborð 80x130 cm eik/svart](https://jysk.is/stok-vara/JEGIND-bordstofubord-80x130-cm-eik-svart/)  
+[GAMLÁRSPARTÝ 40% JEGIND borðstofuborð 80x130 cm eik/svart](https://jysk.is/stok-vara/JEGIND-bordstofubord-80x130-cm-eik-svart/)  
 <sub>JYSK · 130/200/220 cm</sub>
 
 <sub>The candidate table has a slim wooden top with softly rounded edges but includes metal legs, which does not align with the fully wooden style of the references.</sub>
@@ -329,10 +340,21 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 <a href="https://jysk.is/stok-vara/ALLING-bordstofubord-80x100-163-cm-eikarlitad/"><img src="https://jysk.is/library/Images/products/P009218.jpg?proc=366x366" width="320"></a>
 
-[ALLING borðstofuborð 80x100/163 cm eikarlitað](https://jysk.is/stok-vara/ALLING-bordstofubord-80x100-163-cm-eikarlitad/)  
+[GAMLÁRSPARTÝ 20% ALLING borðstofuborð 80x100/163 cm eikarlitað](https://jysk.is/stok-vara/ALLING-bordstofubord-80x100-163-cm-eikarlitad/)  
 <sub>JYSK · 100/200/220 cm</sub>
 
 <sub>The table has a warm wood tone and rounded edges, but the base is more modern and lacks the tapered legs typical of mid-century Scandinavian style.</sub>
+
+---
+
+**5/10** · **40.000 kr**
+
+<a href="https://bland.is/til-solu/heimilid/stofa/bordstofubord/5312723/"><img src="https://img.bland.is/album/img/219922/m/20261212163725_0.jpg" width="320"></a>
+
+[Borðstofuborð](https://bland.is/til-solu/heimilid/stofa/bordstofubord/5312723/)  
+<sub>Bland (notað) · 184/228 cm</sub>
+
+<sub>The table has a slim top with softly rounded corners and a pedestal base, but the wood tone and finish are slightly darker and glossier than the reference images.</sub>
 
 ---
 
@@ -351,14 +373,14 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 <a href="https://jysk.is/stok-vara/LYNGVIG-bordstofubord-95x180-260-cm-eik/"><img src="https://jysk.is/library/Images/products/P012987.jpg?proc=366x366" width="320"></a>
 
-[LYNGVIG borðstofuborð 95x180/260 cm eik](https://jysk.is/stok-vara/LYNGVIG-bordstofubord-95x180-260-cm-eik/)  
+[GAMLÁRSPARTÝ 20% LYNGVIG borðstofuborð 95x180/260 cm eik](https://jysk.is/stok-vara/LYNGVIG-bordstofubord-95x180-260-cm-eik/)  
 <sub>JYSK · 180/200/220 cm</sub>
 
 <sub>The candidate table has a solid wood design with rounded edges, but its pedestal legs and lighter wood tone differ from the mid-century Scandinavian style.</sub>
 
 ---
 
-**5/10** · **259.990 kr**
+**5/10** · **194.993 kr <sub>was 259.990 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/galveston-bordstofubord-reykt-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/09/0000114686.webp" width="320"></a>
 
@@ -380,14 +402,47 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
+**4/10** · **20.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/fallegt-bordstofubord/5315667/"><img src="https://img.bland.is/album/img/25347/m/20261226130309_0.jpg" width="320"></a>
+
+[Fallegt Borðstofuborð](https://bland.is/til-solu/heimilid/stofa/fallegt-bordstofubord/5315667/)  
+<sub>Bland (notað) · size?</sub>
+
+<sub>The table has a wood veneer but with squared edges and a boxy design, lacking the mid-century Scandinavian style's softness and tapered legs.</sub>
+
+---
+
+**4/10** · **30.000 kr <sub>was 34.000 kr</sub>**
+
+<a href="https://bland.is/til-solu/heimilid/stofa/staekkanlegt-bordstofu-bord-og-6-stolar/5315589/"><img src="https://img.bland.is/album/img/426589/m/20261225175431_0.jpg" width="320"></a>
+
+[stækkanlegt borðstofu borð og 6 stólar](https://bland.is/til-solu/heimilid/stofa/staekkanlegt-bordstofu-bord-og-6-stolar/5315589/)  
+<sub>Bland (notað) · 140 cm</sub>
+
+<sub>The table has a simple design with light wood, but lacks the mid-century Scandinavian details like rounded edges and tapered legs.</sub>
+
+---
+
 **4/10** · **39.992 kr <sub>was 49.990 kr</sub>**
 
 <a href="https://jysk.is/stok-vara/ALSTED-bordstofubord-90x160-cm-dokk-eikarlitad/"><img src="https://jysk.is/library/Images/products/P012995.jpg?proc=366x366" width="320"></a>
 
-[ALSTED borðstofuborð 90x160 cm dökk eikarlitað](https://jysk.is/stok-vara/ALSTED-bordstofubord-90x160-cm-dokk-eikarlitad/)  
+[GAMLÁRSPARTÝ 20% ALSTED borðstofuborð 90x160 cm dökk eikarlitað](https://jysk.is/stok-vara/ALSTED-bordstofubord-90x160-cm-dokk-eikarlitad/)  
 <sub>JYSK · 160/200/220 cm</sub>
 
 <sub>The table has a slim top and warm wood tone but lacks the tapered legs and softly rounded edges typical of mid-century Scandinavian design.</sub>
+
+---
+
+**4/10** · **40.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/bordstofubord/5315901/"><img src="https://img.bland.is/album/img/435064/m/20261227190815_0.jpg" width="320"></a>
+
+[Borðstofuborð](https://bland.is/til-solu/heimilid/stofa/bordstofubord/5315901/)  
+<sub>Bland (notað) · size?</sub>
+
+<sub>The table has a dark wood tone and a pedestal base, but it lacks the mid-century Scandinavian design elements, such as tapered legs and a warm wood finish.</sub>
 
 ---
 
@@ -417,7 +472,7 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 <a href="https://jysk.is/stok-vara/SKOVLUNDE-bordstofubord-90x160-cm-dokk-eik/"><img src="https://jysk.is/library/Images/products/P002317.jpg?proc=366x366" width="320"></a>
 
-[SKOVLUNDE borðstofuborð 90x160 cm dökk eik](https://jysk.is/stok-vara/SKOVLUNDE-bordstofubord-90x160-cm-dokk-eik/)  
+[GAMLÁRSPARTÝ 21% VINSÆL SKOVLUNDE borðstofuborð 90x160 cm dökk eik](https://jysk.is/stok-vara/SKOVLUNDE-bordstofubord-90x160-cm-dokk-eik/)  
 <sub>JYSK · 160/200/220 cm</sub>
 
 <sub>The table has a wooden top but incorporates metal legs, which deviates from the mid-century Scandinavian style emphasizing fully wooden construction with tapered legs.</sub>
@@ -435,6 +490,61 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
+**4/10** · **99.996 kr <sub>was 249.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/ritz-bordstofubord-marmari-bursa-espresso-oliuborin-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/01/48704711-Ritz-bordstofubord-marmari-Bursa-espresso-oliuborin-eik-1.webp" width="320"></a>
+
+[Ritz borðstofuborð 120 marmari Bursa](https://husgagnahollin.is/vara/ritz-bordstofubord-marmari-bursa-espresso-oliuborin-eik/)  
+<sub>Húsgagnahöllin · size?</sub>
+
+<sub>The table has a marble top and a dark wood pedestal base, which does not align with the light, warm wood and tapered leg style of the target mid-century Scandinavian aesthetic.</sub>
+
+---
+
+**4/10** · **99.996 kr <sub>was 249.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/ritz-bordstofubord-120-marmari-emperador/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/Ritz-bordstofubord-120-marmari-Emperador-48703011.webp" width="320"></a>
+
+[Ritz borðstofuborð 120 marmari Emperador](https://husgagnahollin.is/vara/ritz-bordstofubord-120-marmari-emperador/)  
+<sub>Húsgagnahöllin · size?</sub>
+
+<sub>The round marble top with a dark wooden base is modern and minimalist but lacks the mid-century Scandinavian warmth and wood-focused design.</sub>
+
+---
+
+**4/10** · **112.493 kr <sub>was 149.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/nola-bordstofubord-95x180-oval-svort-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2023/09/Nola-bordstofubord-95x180-oval-svort-eik-48304640-1.jpg" width="320"></a>
+
+[Nola borðstofuborð 95×180 oval svört eik](https://husgagnahollin.is/vara/nola-bordstofubord-95x180-oval-svort-eik/)  
+<sub>Húsgagnahöllin · 180 cm</sub>
+
+<sub>The table has an oval shape and a matte finish but lacks the warm wood tone and tapered legs typical of mid-century Scandinavian design.</sub>
+
+---
+
+**4/10** · **118.993 kr <sub>was 169.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/dinex-eldhusbord-90x140-hvitoliuborin-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2019/08/Dinex-eldhusbord-90x140-hvitoliuborin-eik.jpg" width="320"></a>
+
+[Dinex eldhúsborð 90×140 hvítolíuborin eik](https://husgagnahollin.is/vara/dinex-eldhusbord-90x140-hvitoliuborin-eik/)  
+<sub>Húsgagnahöllin · 140 cm</sub>
+
+<sub>The table is made of oiled oak which aligns with the material requirement, but its straight legs, boxy top, and lack of soft curves diverge from the mid-century Scandinavian aesthetic.</sub>
+
+---
+
+**4/10** · **119.996 kr <sub>was 299.990 kr</sub>**
+
+<a href="https://husgagnahollin.is/vara/ritz-bordstofubord-135-marmari-bursa/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/Ritz-bordstofubord-135-marmari-Bursa-52704711.webp" width="320"></a>
+
+[Ritz borðstofuborð 135 marmari Bursa](https://husgagnahollin.is/vara/ritz-bordstofubord-135-marmari-bursa/)  
+<sub>Húsgagnahöllin · size?</sub>
+
+<sub>The table has a marble top and a dark wood base, contrasting with the target warm wood and slim top style.</sub>
+
+---
+
 **4/10** · **129.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/?ProductName=SESSIA-Bordstofubord-180x95x75cm-mattlakkadur-eikarsponn"><img src="https://www.ilva.is/library/Images/Products/V014195.jpg?proc=366x366" width="320"></a>
@@ -443,17 +553,6 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 <sub>ILVA · 180 cm</sub>
 
 <sub>The candidate table has a simple wooden look but lacks the mid-century details like tapered legs or a pedestal base seen in the references.</sub>
-
----
-
-**4/10** · **149.990 kr**
-
-<a href="https://husgagnahollin.is/vara/nola-bordstofubord-95x180-oval-svort-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2023/09/Nola-bordstofubord-95x180-oval-svort-eik-48304640-1.jpg" width="320"></a>
-
-[Nola borðstofuborð 95×180 oval svört eik](https://husgagnahollin.is/vara/nola-bordstofubord-95x180-oval-svort-eik/)  
-<sub>Húsgagnahöllin · 180 cm</sub>
-
-<sub>The table has an oval shape and a matte finish but lacks the warm wood tone and tapered legs typical of mid-century Scandinavian design.</sub>
 
 ---
 
@@ -468,14 +567,14 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
-**4/10** · **169.990 kr**
+**4/10** · **174.649 kr <sub>was 249.499 kr</sub>**
 
-<a href="https://husgagnahollin.is/vara/dinex-eldhusbord-90x140-hvitoliuborin-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2019/08/Dinex-eldhusbord-90x140-hvitoliuborin-eik.jpg" width="320"></a>
+<a href="https://husgagnahollin.is/vara/oakville-bordstofubord-106-lokkud-eik-mokka/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/06/SM106EJ-Oakville-bordstofubord-106-lokkud-eik-mokka-1.webp" width="320"></a>
 
-[Dinex eldhúsborð 90×140 hvítolíuborin eik](https://husgagnahollin.is/vara/dinex-eldhusbord-90x140-hvitoliuborin-eik/)  
-<sub>Húsgagnahöllin · 140 cm</sub>
+[Oakville borðstofuborð 106 lökkuð eik mokka](https://husgagnahollin.is/vara/oakville-bordstofubord-106-lokkud-eik-mokka/)  
+<sub>Húsgagnahöllin · size?</sub>
 
-<sub>The table is made of oiled oak which aligns with the material requirement, but its straight legs, boxy top, and lack of soft curves diverge from the mid-century Scandinavian aesthetic.</sub>
+<sub>The table's wood tone and matte finish are appropriate, but the angular edges and geometric legs diverge from the mid-century Scandinavian style.</sub>
 
 ---
 
@@ -487,39 +586,6 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 <sub>ILVA · 160 cm</sub>
 
 <sub>The table has a wooden material and simple design, but its rustic and heavier style, along with the straighter legs, doesn't align with the mid-century Scandinavian aesthetic of the references.</sub>
-
----
-
-**4/10** · **249.499 kr**
-
-<a href="https://husgagnahollin.is/vara/oakville-bordstofubord-106-lokkud-eik-mokka/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/06/SM106EJ-Oakville-bordstofubord-106-lokkud-eik-mokka-1.webp" width="320"></a>
-
-[Oakville borðstofuborð 106 lökkuð eik mokka](https://husgagnahollin.is/vara/oakville-bordstofubord-106-lokkud-eik-mokka/)  
-<sub>Húsgagnahöllin · size?</sub>
-
-<sub>The table's wood tone and matte finish are appropriate, but the angular edges and geometric legs diverge from the mid-century Scandinavian style.</sub>
-
----
-
-**4/10** · **249.990 kr**
-
-<a href="https://husgagnahollin.is/vara/ritz-bordstofubord-marmari-bursa-espresso-oliuborin-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/01/48704711-Ritz-bordstofubord-marmari-Bursa-espresso-oliuborin-eik-1.webp" width="320"></a>
-
-[Ritz borðstofuborð 120 marmari Bursa](https://husgagnahollin.is/vara/ritz-bordstofubord-marmari-bursa-espresso-oliuborin-eik/)  
-<sub>Húsgagnahöllin · size?</sub>
-
-<sub>The table has a marble top and a dark wood pedestal base, which does not align with the light, warm wood and tapered leg style of the target mid-century Scandinavian aesthetic.</sub>
-
----
-
-**4/10** · **249.990 kr**
-
-<a href="https://husgagnahollin.is/vara/ritz-bordstofubord-120-marmari-emperador/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/Ritz-bordstofubord-120-marmari-Emperador-48703011.webp" width="320"></a>
-
-[Ritz borðstofuborð 120 marmari Emperador](https://husgagnahollin.is/vara/ritz-bordstofubord-120-marmari-emperador/)  
-<sub>Húsgagnahöllin · size?</sub>
-
-<sub>The round marble top with a dark wooden base is modern and minimalist but lacks the mid-century Scandinavian warmth and wood-focused design.</sub>
 
 ---
 
@@ -556,17 +622,6 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 ---
 
-**4/10** · **299.990 kr**
-
-<a href="https://husgagnahollin.is/vara/ritz-bordstofubord-135-marmari-bursa/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/08/Ritz-bordstofubord-135-marmari-Bursa-52704711.webp" width="320"></a>
-
-[Ritz borðstofuborð 135 marmari Bursa](https://husgagnahollin.is/vara/ritz-bordstofubord-135-marmari-bursa/)  
-<sub>Húsgagnahöllin · size?</sub>
-
-<sub>The table has a marble top and a dark wood base, contrasting with the target warm wood and slim top style.</sub>
-
----
-
 **3/10** · **19.980 kr <sub>was 34.990 kr</sub>**
 
 <a href="https://jysk.is/stok-vara/JUNGEN-bordstofubord-80x80-160-cm-ljos-eik/"><img src="https://jysk.is/library/Images/products/P011136.jpg?proc=366x366" width="320"></a>
@@ -582,7 +637,7 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 
 <a href="https://jysk.is/stok-vara/AABENRAA-bord-80x120-cm-eik-svart-3/"><img src="https://jysk.is/library/Images/products/P002111.jpg?proc=366x366" width="320"></a>
 
-[AABENRAA borð 80x120 cm eik/svart](https://jysk.is/stok-vara/AABENRAA-bord-80x120-cm-eik-svart-3/)  
+[GAMLÁRSPARTÝ 20% AABENRAA borð 80x120 cm eik/svart](https://jysk.is/stok-vara/AABENRAA-bord-80x120-cm-eik-svart-3/)  
 <sub>JYSK · 120/200/220 cm</sub>
 
 <sub>The candidate table has metal legs and a simple oak top, which contrasts with the warm wood and mid-century style seen in the references.</sub>
@@ -608,60 +663,5 @@ Updated 2026-12-27 14:51 UTC · 81 listings · 5.000 kr–400.000 kr
 <sub>ILVA · 120/217 cm</sub>
 
 <sub>The candidate table has a modern look with black and white contrast, straight edges, and lacks the warm wood tones and mid-century Scandinavian aesthetic desired.</sub>
-
----
-
-**3/10** · **74.990 kr <sub>was 94.990 kr</sub>**
-
-<a href="https://jysk.is/stok-vara/SKOVLUNDE-bordstofubord-90x160-cm-ljos-eik/"><img src="https://jysk.is/library/Images/products/P002382.jpg?proc=366x366" width="320"></a>
-
-[SKOVLUNDE borðstofuborð 90x160 cm ljós eik](https://jysk.is/stok-vara/SKOVLUNDE-bordstofubord-90x160-cm-ljos-eik/)  
-<sub>JYSK · 160/200/220 cm</sub>
-
-<sub>The table features a light wood top, but the black metal legs and pronounced angles deviate from the Scandinavian mid-century aesthetic.</sub>
-
----
-
-**3/10** · **95.992 kr**
-
-<a href="https://jysk.is/stok-vara/SANDBY-bordstofubord-100x160-cm-natur-svart/"><img src="https://jysk.is/library/Images/products/P004050.jpg?proc=366x366" width="320"></a>
-
-[SANDBY borðstofuborð 100x160 cm natur/svart](https://jysk.is/stok-vara/SANDBY-bordstofubord-100x160-cm-natur-svart/)  
-<sub>JYSK · 160/200/220 cm</sub>
-
-<sub>The table has a metal base and a light wood top, which does not align with the mid-century Scandinavian aesthetic of warm wood tones and wooden legs.</sub>
-
----
-
-**3/10** · **95.992 kr**
-
-<a href="https://jysk.is/stok-vara/SANDBY-bordstofubord-100x160-cm-dokk-eik/"><img src="https://jysk.is/library/Images/products/P006956.jpg?proc=366x366" width="320"></a>
-
-[SANDBY borðstofuborð 100x160 cm dökk eik](https://jysk.is/stok-vara/SANDBY-bordstofubord-100x160-cm-dokk-eik/)  
-<sub>JYSK · 160/200/220 cm</sub>
-
-<sub>The table has a wood veneer top, but its metal legs and industrial style diverge from the targeted mid-century Scandinavian aesthetic with wooden tapered legs.</sub>
-
----
-
-**3/10** · **139.990 kr**
-
-<a href="https://jysk.is/stok-vara/ROSLEV-bordstofubord-95x160-cm-dokk-eik-svart/"><img src="https://jysk.is/library/Images/products/P002086.jpg?proc=366x366" width="320"></a>
-
-[ROSLEV borðstofuborð 95x160 cm dökk eik/svart](https://jysk.is/stok-vara/ROSLEV-bordstofubord-95x160-cm-dokk-eik-svart/)  
-<sub>JYSK · 160/200/220 cm</sub>
-
-<sub>The table features a metal base and darker wood finish, lacking the warm wood tone, slim top, and wooden legs typical of mid-century Scandinavian style.</sub>
-
----
-
-**3/10** · **139.990 kr**
-
-<a href="https://jysk.is/stok-vara/ROSLEV-bordstofubord-95x160-cm-ljos-eik-svart/"><img src="https://jysk.is/library/Images/products/P011573.jpg?proc=366x366" width="320"></a>
-
-[ROSLEV borðstofuborð 95x160 cm ljós eik/svart](https://jysk.is/stok-vara/ROSLEV-bordstofubord-95x160-cm-ljos-eik-svart/)  
-<sub>JYSK · 160/200/220 cm</sub>
-
-<sub>The table features a light wood top and metal legs, which does not fit the mid-century Scandinavian style of warm wood tones and wooden legs.</sub>
 
 ---
