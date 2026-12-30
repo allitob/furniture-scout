@@ -1,6 +1,6 @@
 # Dining chairs
 
-Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 not scored yet
+Updated 2026-12-30 15:35 UTC · 141 listings · 0 kr–50.000 kr per piece
 
 [← all categories](../results.md)
 
@@ -39,7 +39,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**8/10** · **29.900 kr** · 🆕
+**8/10** · **29.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/EMILA-Bordstofustoll-off-white-reyklitadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V012372.jpg?proc=366x366" width="320"></a>
 
@@ -50,7 +50,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**8/10** · **29.900 kr** · 🆕
+**8/10** · **29.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/EMILA-Bordstofustoll-off-white-mattlakkadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V009288.jpg?proc=366x366" width="320"></a>
 
@@ -61,7 +61,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**8/10** · **37.900 kr** · 🆕
+**8/10** · **37.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/SWAN-Bordstofustoll-off-white-lakkadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V010453.jpg?proc=366x366" width="320"></a>
 
@@ -72,7 +72,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**8/10** · **37.900 kr** · 🆕
+**8/10** · **37.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/RAVELLO-Bordstofustoll-off-white-mattlakkadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V012539.jpg?proc=366x366" width="320"></a>
 
@@ -83,7 +83,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**8/10** · **39.900 kr** · 🆕
+**8/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/ADLER-Bordstofustoll-brunn-oliubornir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V010111.jpg?proc=366x366" width="320"></a>
 
@@ -94,7 +94,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**8/10** · **44.900 kr** · 🆕
+**8/10** · **44.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/NORRLAND-Bordstofustoll-flettad-oliubornir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V009899.jpg?proc=366x366" width="320"></a>
 
@@ -105,7 +105,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**8/10** · **49.900 kr** · 🆕 · uppselt
+**8/10** · **49.900 kr** · uppselt
 
 <a href="https://www.ilva.is/stok-vara/LYSTRA-Bordstofustoll-off-white/"><img src="https://www.ilva.is/library/Images/Products/V014107.jpg?proc=366x366" width="320"></a>
 
@@ -138,7 +138,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**7/10** · **29.900 kr** · 🆕
+**7/10** · **29.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/EMILA-Bordstofustoll-graenn-mattlakkadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V009289.jpg?proc=366x366" width="320"></a>
 
@@ -149,7 +149,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**7/10** · **37.900 kr** · 🆕
+**7/10** · **37.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/RAVELLO-Bordstofustoll-taupe-mattlakkadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V012540.jpg?proc=366x366" width="320"></a>
 
@@ -193,6 +193,17 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
+**6/10** · **19.493 kr**
+
+<a href="https://husgagnahollin.is/vara/lean-bordstofustoll-brunn-carson-beige/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/04/Luna-bordstofustoll-brunnCarson-beige-C3455BL111-2.webp" width="320"></a>
+
+[Lean borðstofustóll brúnn/Carson beige](https://husgagnahollin.is/vara/lean-bordstofustoll-brunn-carson-beige/)  
+<sub>Húsgagnahöllin</sub>
+
+<sub>The chair has a mid-century design with a wood frame and upholstered seat, but the wood tone and fabric texture are slightly off from the target aesthetic.</sub>
+
+---
+
 **6/10** · **19.990 kr <sub>was 24.990 kr</sub>**
 
 <a href="https://jysk.is/stok-vara/LARVIK-bordstofustoll-stal-krem/"><img src="https://jysk.is/library/Images/products/P012348.jpg?proc=366x366" width="320"></a>
@@ -215,7 +226,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**6/10** · **22.450 kr** · 🆕 · uppselt
+**6/10** · **22.450 kr** · uppselt
 
 <a href="https://www.ilva.is/stok-vara/NORRLAND-Bordstofustoll-flettad-svartlakkadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V011118.jpg?proc=366x366" width="320"></a>
 
@@ -303,7 +314,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**6/10** · **37.900 kr** · 🆕
+**6/10** · **37.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/SWAN-Bordstofustoll-taupe-lakkadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V010454.jpg?proc=366x366" width="320"></a>
 
@@ -314,7 +325,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**6/10** · **39.900 kr** · 🆕
+**6/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/ADLER-Bordstofustoll-brunn-reyklitadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V013327.jpg?proc=366x366" width="320"></a>
 
@@ -325,7 +336,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**6/10** · **39.900 kr** · 🆕
+**6/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/ADLER-Bordstofustoll-graenn-oliubornir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V013326.jpg?proc=366x366" width="320"></a>
 
@@ -336,7 +347,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**6/10** · **39.900 kr** · 🆕
+**6/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/NORRLAND-Bordstofustoll-koniaksbrunt-ledurliki-oliubornir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V010052.jpg?proc=366x366" width="320"></a>
 
@@ -347,7 +358,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**6/10** · **39.900 kr** · 🆕
+**6/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/ADLER-Bordstofustoll-koniaksbrunt-ledurliki-oliubornir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V010110.jpg?proc=366x366" width="320"></a>
 
@@ -358,7 +369,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**6/10** · **39.900 kr** · 🆕
+**6/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/BASTIA-Bordstofustoll-flettad-mattlakkadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V009188.jpg?proc=366x366" width="320"></a>
 
@@ -413,7 +424,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**6/10** · **44.900 kr** · 🆕
+**6/10** · **44.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/NORRLAND-Bordstofustoll-flettad-hvittadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V010469.jpg?proc=366x366" width="320"></a>
 
@@ -523,7 +534,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**5/10** · **22.900 kr** · 🆕
+**5/10** · **22.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/ALLY-Bordstofustoll-svart-ledurliki-oliubornir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V001287.jpg?proc=366x366" width="320"></a>
 
@@ -534,7 +545,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**5/10** · **23.940 kr** · 🆕
+**5/10** · **23.940 kr**
 
 <a href="https://www.ilva.is/stok-vara/NORRLAND-Bordstofustoll-svart-flettad-svartlakkadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V007971.jpg?proc=366x366" width="320"></a>
 
@@ -556,7 +567,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**5/10** · **24.900 kr** · 🆕
+**5/10** · **24.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/ALLY-Bordstofustoll-brunn-reyklitadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V013329.jpg?proc=366x366" width="320"></a>
 
@@ -567,7 +578,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**5/10** · **24.900 kr** · 🆕 · uppselt
+**5/10** · **24.900 kr** · uppselt
 
 <a href="https://www.ilva.is/stok-vara/ALLY-Bordstofustoll-graenn-oliubornir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V013328.jpg?proc=366x366" width="320"></a>
 
@@ -589,7 +600,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**5/10** · **29.900 kr** · 🆕
+**5/10** · **29.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/WISE-Bordstofustoll-ljos-sandlitadur-svartir-malmfaetur/"><img src="https://www.ilva.is/library/Images/Products/V007704.jpg?proc=366x366" width="320"></a>
 
@@ -611,7 +622,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**5/10** · **39.900 kr** · 🆕
+**5/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/ADLER-Bordstofustoll-svart-ledurliki-svartir-vidarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V010114.jpg?proc=366x366" width="320"></a>
 
@@ -622,7 +633,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**5/10** · **39.900 kr** · 🆕
+**5/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/NORRLAND-Bordstofustoll-svart-ledurliki-svartlakkadir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V007970.jpg?proc=366x366" width="320"></a>
 
@@ -633,7 +644,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**5/10** · **39.900 kr** · 🆕
+**5/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/VILO-Bordstofustoll-svart-ledurliki-med-gegnheilum-eikarfotum/"><img src="https://www.ilva.is/library/Images/Products/V014200.jpg?proc=366x366" width="320"></a>
 
@@ -644,7 +655,7 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 
 ---
 
-**5/10** · **39.900 kr** · 🆕
+**5/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/VILO-Bordstofustoll-brunn-med-gegnheilum-eikarfotum/"><img src="https://www.ilva.is/library/Images/Products/V014199.jpg?proc=366x366" width="320"></a>
 
@@ -652,16 +663,5 @@ Updated 2026-12-29 15:59 UTC · 140 listings · 0 kr–50.000 kr per piece · 1 
 <sub>ILVA</sub>
 
 <sub>The chair has a solid wood frame and upholstered seat, but the wood tone is lighter and the design is less curved and refined compared to the reference images.</sub>
-
----
-
-**5/10** · **44.900 kr** · 🆕
-
-<a href="https://www.ilva.is/stok-vara/NORRLAND-Bordstofustoll-svart-ledurliki-oliubornir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V009026.jpg?proc=366x366" width="320"></a>
-
-[NORRLAND Borðstofustóll svart leðurlíki/olíubornir eikarfætur](https://www.ilva.is/stok-vara/NORRLAND-Bordstofustoll-svart-ledurliki-oliubornir-eikarfaetur/)  
-<sub>ILVA</sub>
-
-<sub>The chair has a solid wood frame with a warm tone and slim tapered legs, but the back rest is more spindly and the seat is dark and not upholstered in a light fabric.</sub>
 
 ---

@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not scored yet
+Updated 2026-12-30 15:35 UTC · 358 listings · 0 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -28,7 +28,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**9/10** · **299.950 kr** · 🆕
+**9/10** · **299.950 kr**
 
 <a href="https://www.ilva.is/stok-vara/NORSBERG-Tungusofi-vinstri-off-white/"><img src="https://www.ilva.is/library/Images/Products/V011657.jpg?proc=366x366" width="320"></a>
 
@@ -39,18 +39,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**9/10** · **309.950 kr** · 🆕 · uppselt
-
-<a href="https://www.ilva.is/stok-vara/HEAVEN-Tungusofi-vinstri-off-white/"><img src="https://www.ilva.is/library/Images/Products/V010472.jpg?proc=366x366" width="320"></a>
-
-[HEAVEN Tungusófi vinstri off white](https://www.ilva.is/stok-vara/HEAVEN-Tungusofi-vinstri-off-white/)  
-<sub>ILVA</sub>
-
-<sub>The sofa meets the aesthetic with its light cream color, soft fabric, loose back cushions, clean lines, and L-shaped design.</sub>
-
----
-
-**8/10** · **169.900 kr** · 🆕
+**8/10** · **169.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/CANTON-Tungusofi-vinstri-hvitur-med-16-cm-keilulaga-eikarfotum/"><img src="https://www.ilva.is/library/Images/Products/V014327.jpg?proc=366x366" width="320"></a>
 
@@ -61,7 +50,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **169.900 kr** · 🆕
+**8/10** · **169.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/CANTON-Tungusofi-vinstri-hvitur-med-16-cm-keilulaga-reyklitudum-eikarfotum/"><img src="https://www.ilva.is/library/Images/Products/V014338.jpg?proc=366x366" width="320"></a>
 
@@ -72,7 +61,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **184.950 kr** · 🆕
+**8/10** · **184.950 kr**
 
 <a href="https://www.ilva.is/stok-vara/HEAVEN-Sofi-3ja-saeta-off-white/"><img src="https://www.ilva.is/library/Images/Products/V011514.jpg?proc=366x366" width="320"></a>
 
@@ -83,7 +72,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **189.800 kr** · 🆕
+**8/10** · **189.800 kr**
 
 <a href="https://www.ilva.is/stok-vara/AIMEE-Tungusofi-haegri-off-white-1/"><img src="https://www.ilva.is/library/Images/Products/V009685.png?proc=productListThumbnail" width="320"></a>
 
@@ -94,7 +83,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **189.800 kr** · 🆕
+**8/10** · **189.800 kr**
 
 <a href="https://www.ilva.is/stok-vara/AIMEE-Tungusofi-vinstri-off-white-1/"><img src="https://www.ilva.is/library/Images/Products/V009686.png?proc=productListThumbnail" width="320"></a>
 
@@ -105,7 +94,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **204.950 kr** · 🆕
+**8/10** · **204.950 kr**
 
 <a href="https://www.ilva.is/stok-vara/HEAVEN-Sofi-3ja-saeta-XL-off-white/"><img src="https://www.ilva.is/library/Images/Products/V011179.jpg?proc=366x366" width="320"></a>
 
@@ -116,7 +105,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **239.940 kr** · 🆕
+**8/10** · **239.940 kr**
 
 <a href="https://www.ilva.is/stok-vara/RUNAR-Hornsofi-haegri-natural/"><img src="https://www.ilva.is/library/Images/Products/V011275.jpg?proc=366x366" width="320"></a>
 
@@ -127,7 +116,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **239.940 kr** · 🆕
+**8/10** · **239.940 kr**
 
 <a href="https://www.ilva.is/stok-vara/RUNAR-Hornsofi-vinstri-natural/"><img src="https://www.ilva.is/library/Images/Products/V011274.jpg?proc=366x366" width="320"></a>
 
@@ -138,7 +127,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **249.700 kr** · 🆕
+**8/10** · **249.700 kr**
 
 <a href="https://www.ilva.is/stok-vara/AIMEE-Tungusofi-vinstri-off-white-med-midjueiningu/"><img src="https://www.ilva.is/library/Images/Products/V011413.jpg?proc=366x366" width="320"></a>
 
@@ -149,7 +138,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **249.700 kr** · 🆕
+**8/10** · **249.700 kr**
 
 <a href="https://www.ilva.is/stok-vara/AIMEE-Tungusofi-haegri-off-white-med-midjueiningu/"><img src="https://www.ilva.is/library/Images/Products/V011412.jpg?proc=366x366" width="320"></a>
 
@@ -171,7 +160,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **299.950 kr** · 🆕
+**8/10** · **299.950 kr**
 
 <a href="https://www.ilva.is/stok-vara/NORSBERG-Tungusofi-haegri-off-white/"><img src="https://www.ilva.is/library/Images/Products/V011658.jpg?proc=366x366" width="320"></a>
 
@@ -204,17 +193,6 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**8/10** · **384.900 kr**
-
-<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/"><img src="https://modern.is/wp-content/uploads/2025/08/Photoroom_20250819_014254-2-300x300.png" width="320"></a>
-
-[Bib sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/)  
-<sub>Módern</sub>
-
-<sub>The candidate sofa has a similar off-white woven fabric, with soft rounded arms and clean simple lines, matching the desired aesthetic.</sub>
-
----
-
 **8/10** · **391.992 kr <sub>was 395.177 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/nelson-hornsofi-vinstri-hevre-beige-bb/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/01/104835098002-Nelson-hornsofi-haegri-Hevre-beige-Bb-1-copy.webp" width="320"></a>
@@ -226,7 +204,18 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **169.900 kr** · 🆕
+**7/10** · **90.000 kr** · 🆕
+
+<a href="https://bland.is/til-solu/heimilid/stofa/portland-hornsofi/5316294/"><img src="https://img.bland.is/album/img/373932/m/20261229211921_0.jpg" width="320"></a>
+
+[Portland hornsófi](https://bland.is/til-solu/heimilid/stofa/portland-hornsofi/5316294/)  
+<sub>Bland (notað)</sub>
+
+<sub>The sofa is L-shaped with simple lines and a woven fabric, fitting the overall aesthetic, but its color is slightly darker and arms are more angular than the reference.</sub>
+
+---
+
+**7/10** · **169.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/CANTON-Tungusofi-haegri-hvitur-med-16-cm-keilulaga-eikarfotum/"><img src="https://www.ilva.is/library/Images/Products/V014328.jpg?proc=366x366" width="320"></a>
 
@@ -248,7 +237,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **199.800 kr** · 🆕 · uppselt
+**7/10** · **199.800 kr** · uppselt
 
 <a href="https://www.ilva.is/stok-vara/AIMEE-4ra-saeta-sofi-off-white/"><img src="https://www.ilva.is/library/Images/Products/V013982.jpg?proc=366x366" width="320"></a>
 
@@ -303,7 +292,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **259.900 kr** · 🆕 · uppselt
+**7/10** · **259.900 kr** · uppselt
 
 <a href="https://www.ilva.is/stok-vara/CLEVELANDHorntungusofivinstritungasandlitadurmed-eikarfotum/"><img src="https://www.ilva.is/library/Images/Products/V014288.jpg?proc=366x366" width="320"></a>
 
@@ -369,7 +358,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**7/10** · **349.900 kr** · 🆕
+**7/10** · **349.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/KINGSTON-Sofi-3ja-saeta-sandlitadur/"><img src="https://www.ilva.is/library/Images/Products/V008964.jpg?proc=366x366" width="320"></a>
 
@@ -490,7 +479,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **99.900 kr** · 🆕
+**6/10** · **99.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/AIMEE-2ja-saeta-eining-haegri-off-white/"><img src="https://www.ilva.is/library/Images/Products/V012722.jpg?proc=366x366" width="320"></a>
 
@@ -501,7 +490,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **99.900 kr** · 🆕 · uppselt
+**6/10** · **99.900 kr** · uppselt
 
 <a href="https://www.ilva.is/stok-vara/AIMEE-2ja-saeta-eining-vinstri-off-white/"><img src="https://www.ilva.is/library/Images/Products/V012720.jpg?proc=366x366" width="320"></a>
 
@@ -523,7 +512,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **139.800 kr** · 🆕
+**6/10** · **139.800 kr**
 
 <a href="https://www.ilva.is/stok-vara/AIMEE-2ja-saeta-sofi-off-white/"><img src="https://www.ilva.is/library/Images/Products/V013984.jpg?proc=366x366" width="320"></a>
 
@@ -556,7 +545,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **169.900 kr** · 🆕
+**6/10** · **169.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/CANTON-Tungusofi-haegri-hvitur-med-16-cm-keilulaga-reyklitudum-eikarfotum/"><img src="https://www.ilva.is/library/Images/Products/V014339.jpg?proc=366x366" width="320"></a>
 
@@ -567,7 +556,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **169.900 kr** · 🆕
+**6/10** · **169.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/CANTON-Tungusofi-haegri-hvitur-med-16-cm-keilulaga-svortum-vidarfotum/"><img src="https://www.ilva.is/library/Images/Products/V014337.jpg?proc=366x366" width="320"></a>
 
@@ -578,7 +567,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **169.900 kr** · 🆕
+**6/10** · **169.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/CANTON-Tungusofi-vinstri-hvitur-med-16-cm-keilulaga-svortum-vidarfotum/"><img src="https://www.ilva.is/library/Images/Products/V014336.jpg?proc=366x366" width="320"></a>
 
@@ -644,7 +633,7 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 
 ---
 
-**6/10** · **199.900 kr** · 🆕 · uppselt
+**6/10** · **199.900 kr** · uppselt
 
 <a href="https://www.ilva.is/stok-vara/CLEVELANDHornsofivinstrisandlitadurmed-eikarfotum/"><img src="https://www.ilva.is/library/Images/Products/V014285.jpg?proc=366x366" width="320"></a>
 
@@ -663,5 +652,16 @@ Updated 2026-12-29 15:59 UTC · 359 listings · 0 kr–400.000 kr · 1 not score
 <sub>Húsgagnahöllin</sub>
 
 <sub>The sofa is similar in shape and function, but the color is slightly darker and the arms are less rounded.</sub>
+
+---
+
+**6/10** · **215.940 kr**
+
+<a href="https://www.ilva.is/stok-vara/NYLAND-Sofi-3ja-saeta-natural/"><img src="https://www.ilva.is/library/Images/Products/V010674.jpg?proc=366x366" width="320"></a>
+
+[NYLAND Sófi 3ja sæta natural](https://www.ilva.is/stok-vara/NYLAND-Sofi-3ja-saeta-natural/)  
+<sub>ILVA</sub>
+
+<sub>The sofa has a light color and woven fabric that aligns with the target aesthetic, but lacks the relaxed deep cushions and L-shaped design of the reference images.</sub>
 
 ---

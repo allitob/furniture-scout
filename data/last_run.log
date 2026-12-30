@@ -1,35 +1,33 @@
-Epal: 9478 products in catalog
+Epal: 9481 products in catalog
 Snúran: 709 products in catalog
 Bland: 635 listings scanned
 Húsgagnahöllin: 119 matching products
 Módern: 46 listings parsed from HTML
 Línan: 36 listings parsed from HTML
 ILVA: 86 listings parsed from HTML
-JYSK: 63 listings parsed from HTML
-[dining-table] 249 candidates within budget (from 11172 listings)
-[dining-table] Opened 113 listing pages for details
-[dining-table] 121 pass price/size filters
-[dining-table] Scored 32 listings with gpt-4o
-[dining-table] Notify: posted 8 new matches to issue #1
-Húsgagnahöllin: 67 matching products
-Módern: 75 listings parsed from HTML
+JYSK: 60 listings parsed from HTML
+[dining-table] 245 candidates within budget (from 11172 listings)
+[dining-table] Opened 80 listing pages for details
+[dining-table] 105 pass price/size filters
+[dining-table] Scored 2 listings with gpt-4o
+[dining-table] Notify: 0 new strong matches
+Húsgagnahöllin: 68 matching products
+Módern: 76 listings parsed from HTML
 Línan: 33 listings parsed from HTML
 ILVA: 80 listings parsed from HTML
 JYSK: 120 listings parsed from HTML
-[dining-chair] 227 candidates within budget (from 11197 listings)
-[dining-chair] Opened 71 listing pages for details
-[dining-chair] 225 pass price/size filters
-[dining-chair] score failed for https://www.ilva.is/stok-vara/ALLY-Bordstofustoll-koniaksbrunt-ledurliki-oliubornir-eikarfaetur/: the JSON object must be str, bytes or bytearray, not NoneType
-[dining-chair] Scored 68 listings with gpt-4o
-[dining-chair] Notify: posted 9 new matches to issue #1
-Húsgagnahöllin: 169 matching products
-Módern: 104 listings parsed from HTML
+[dining-chair] 229 candidates within budget (from 11202 listings)
+[dining-chair] Opened 2 listing pages for details
+[dining-chair] 227 pass price/size filters
+[dining-chair] Scored 1 listings with gpt-4o
+[dining-chair] Notify: 0 new strong matches
+Húsgagnahöllin: 168 matching products
+Módern: 107 listings parsed from HTML
 Línan: 36 listings parsed from HTML
 ILVA: 175 listings parsed from HTML
 JYSK: 126 listings parsed from HTML
-[sofa] 388 candidates within budget (from 11432 listings)
-[sofa] Opened 134 listing pages for details
-[sofa] 388 pass price/size filters
-[sofa] score failed for https://www.ilva.is/stok-vara/SCOTT-Hornsofi-vinstri-koniaksbrunn/: the JSON object must be str, bytes or bytearray, not NoneType
-[sofa] Scored 133 listings with gpt-4o
-[sofa] Notify: posted 17 new matches to issue #1
+[sofa] 387 candidates within budget (from 11437 listings)
+[sofa] Opened 6 listing pages for details
+[sofa] 387 pass price/size filters
+[sofa] Scored 7 listings with gpt-4o
+[sofa] Notify: posted 1 new matches to issue #1
