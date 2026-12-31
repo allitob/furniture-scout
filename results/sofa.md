@@ -1,6 +1,6 @@
 # Sofas
 
-Updated 2026-12-30 15:35 UTC · 358 listings · 0 kr–400.000 kr
+Updated 2026-12-31 15:47 UTC · 362 listings · 0 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -193,6 +193,17 @@ Updated 2026-12-30 15:35 UTC · 358 listings · 0 kr–400.000 kr
 
 ---
 
+**8/10** · **384.900 kr**
+
+<a href="https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/"><img src="https://modern.is/wp-content/uploads/2025/08/Photoroom_20250819_014254-2-300x300.png" width="320"></a>
+
+[Bib sófi](https://modern.is/shop/husgogn/sofar-og-legubekkir/beinir-sofar/bib-sofi/)  
+<sub>Módern</sub>
+
+<sub>The candidate sofa has a similar off-white woven fabric, with soft rounded arms and clean simple lines, matching the desired aesthetic.</sub>
+
+---
+
 **8/10** · **391.992 kr <sub>was 395.177 kr</sub>**
 
 <a href="https://husgagnahollin.is/vara/nelson-hornsofi-vinstri-hevre-beige-bb/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/01/104835098002-Nelson-hornsofi-haegri-Hevre-beige-Bb-1-copy.webp" width="320"></a>
@@ -204,7 +215,7 @@ Updated 2026-12-30 15:35 UTC · 358 listings · 0 kr–400.000 kr
 
 ---
 
-**7/10** · **90.000 kr** · 🆕
+**7/10** · **90.000 kr**
 
 <a href="https://bland.is/til-solu/heimilid/stofa/portland-hornsofi/5316294/"><img src="https://img.bland.is/album/img/373932/m/20261229211921_0.jpg" width="320"></a>
 
@@ -652,16 +663,5 @@ Updated 2026-12-30 15:35 UTC · 358 listings · 0 kr–400.000 kr
 <sub>Húsgagnahöllin</sub>
 
 <sub>The sofa is similar in shape and function, but the color is slightly darker and the arms are less rounded.</sub>
-
----
-
-**6/10** · **215.940 kr**
-
-<a href="https://www.ilva.is/stok-vara/NYLAND-Sofi-3ja-saeta-natural/"><img src="https://www.ilva.is/library/Images/Products/V010674.jpg?proc=366x366" width="320"></a>
-
-[NYLAND Sófi 3ja sæta natural](https://www.ilva.is/stok-vara/NYLAND-Sofi-3ja-saeta-natural/)  
-<sub>ILVA</sub>
-
-<sub>The sofa has a light color and woven fabric that aligns with the target aesthetic, but lacks the relaxed deep cushions and L-shaped design of the reference images.</sub>
 
 ---

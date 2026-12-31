@@ -1,6 +1,6 @@
 # Dining chairs
 
-Updated 2026-12-30 15:35 UTC · 141 listings · 0 kr–50.000 kr per piece
+Updated 2026-12-31 15:47 UTC · 138 listings · 0 kr–50.000 kr per piece
 
 [← all categories](../results.md)
 
@@ -380,17 +380,6 @@ Updated 2026-12-30 15:35 UTC · 141 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**6/10** · **160.000 kr <sub>4 stk · 40.000 kr/stk</sub>**
-
-<a href="https://bland.is/til-solu/heimilid/stofa/tekk-stolar-til-solu/5312603/"><img src="https://img.bland.is/album/img/163027/m/20261212114827_0.jpg" width="320"></a>
-
-[Tekk stólar til sölu](https://bland.is/til-solu/heimilid/stofa/tekk-stolar-til-solu/5312603/)  
-<sub>Bland (notað)</sub>
-
-<sub>The chair has a solid wood frame and a mid-century design, but features a high backrest and dark upholstered seat, which differs from the reference's preferences for a lower, curved backrest and light fabric.</sub>
-
----
-
 **6/10** · **41.940 kr**
 
 <a href="https://husgagnahollin.is/vara/atlas-bordstofustoll-m-ormum-natur-eik/"><img src="https://husgagnahollin.is/wp-content/uploads/2026/11/Atlas-bordstofustoll-m-ormum-natur-eik-MC35104NA-2-1.webp" width="320"></a>
@@ -611,17 +600,6 @@ Updated 2026-12-30 15:35 UTC · 141 listings · 0 kr–50.000 kr per piece
 
 ---
 
-**5/10** · **37.900 kr**
-
-<a href="https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/"><img src="https://modern.is/wp-content/uploads/2020/08/Arper-Aava4leg-300x300.jpg" width="320"></a>
-
-[Aava stóll](https://modern.is/shop/husgogn/stolar/bordstofustolar/aava-stoll/)  
-<sub>Módern</sub>
-
-<sub>The candidate chair has a Scandinavian style but features plastic seat shells and metal legs, which don't align with the mid-century wood-only aesthetic and upholstered seat preference.</sub>
-
----
-
 **5/10** · **39.900 kr**
 
 <a href="https://www.ilva.is/stok-vara/ADLER-Bordstofustoll-svart-ledurliki-svartir-vidarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V010114.jpg?proc=366x366" width="320"></a>
@@ -663,5 +641,27 @@ Updated 2026-12-30 15:35 UTC · 141 listings · 0 kr–50.000 kr per piece
 <sub>ILVA</sub>
 
 <sub>The chair has a solid wood frame and upholstered seat, but the wood tone is lighter and the design is less curved and refined compared to the reference images.</sub>
+
+---
+
+**5/10** · **44.900 kr**
+
+<a href="https://www.ilva.is/stok-vara/NORRLAND-Bordstofustoll-svart-ledurliki-oliubornir-eikarfaetur/"><img src="https://www.ilva.is/library/Images/Products/V009026.jpg?proc=366x366" width="320"></a>
+
+[NORRLAND Borðstofustóll svart leðurlíki/olíubornir eikarfætur](https://www.ilva.is/stok-vara/NORRLAND-Bordstofustoll-svart-ledurliki-oliubornir-eikarfaetur/)  
+<sub>ILVA</sub>
+
+<sub>The chair has a solid wood frame with a warm tone and slim tapered legs, but the back rest is more spindly and the seat is dark and not upholstered in a light fabric.</sub>
+
+---
+
+**5/10** · **45.800 kr**
+
+<a href="https://www.epal.is/products/stoll-herman-dining-eik-hvitolia"><img src="https://cdn.shopify.com/s/files/1/0817/4167/6800/files/a9bf1906-44ed-4dfc-8647-2e339b3409e9.jpg?v=1771259684" width="320"></a>
+
+[Stóll HERMAN DINING eik/hvítolía](https://www.epal.is/products/stoll-herman-dining-eik-hvitolia)  
+<sub>Epal</sub>
+
+<sub>The chair has a wood back and seat, but the metal legs and simpler design do not fully match the mid-century Scandinavian aesthetic.</sub>
 
 ---

@@ -1,6 +1,6 @@
 # Dining tables
 
-Updated 2026-12-30 15:35 UTC · 92 listings · 5.000 kr–400.000 kr
+Updated 2026-12-31 15:47 UTC · 91 listings · 5.000 kr–400.000 kr
 
 [← all categories](../results.md)
 
@@ -457,17 +457,6 @@ Updated 2026-12-30 15:35 UTC · 92 listings · 5.000 kr–400.000 kr
 
 ---
 
-**4/10** · **40.000 kr** · 🆕
-
-<a href="https://bland.is/til-solu/heimilid/stofa/bordstofubord/5316140/"><img src="https://img.bland.is/album/img/10612/m/20261229020902_0.jpg" width="320"></a>
-
-[Borðstofuborð](https://bland.is/til-solu/heimilid/stofa/bordstofubord/5316140/)  
-<sub>Bland (notað) · 110/230/290 cm</sub>
-
-<sub>The table's dark wood and round shape fit the category, but the color and finish are darker and less warm than the mid-century Scandinavian style sought.</sub>
-
----
-
 **4/10** · **55.992 kr <sub>was 69.990 kr</sub>**
 
 <a href="https://jysk.is/stok-vara/VIMMERBY-bordstofubord-80x140-cm-brunt-ceramik/"><img src="https://jysk.is/library/Images/products/P010687.Jpg?proc=366x366" width="320"></a>
@@ -644,7 +633,7 @@ Updated 2026-12-30 15:35 UTC · 92 listings · 5.000 kr–400.000 kr
 
 ---
 
-**3/10** · **19.980 kr <sub>was 34.990 kr</sub>** · uppselt
+**3/10** · **19.980 kr <sub>was 34.990 kr</sub>**
 
 <a href="https://jysk.is/stok-vara/JUNGEN-bordstofubord-80x80-160-cm-ljos-eik/"><img src="https://jysk.is/library/Images/products/P011136.jpg?proc=366x366" width="320"></a>
 
@@ -663,5 +652,16 @@ Updated 2026-12-30 15:35 UTC · 92 listings · 5.000 kr–400.000 kr
 <sub>JYSK · 120/200/220 cm</sub>
 
 <sub>The candidate table has metal legs and a simple oak top, which contrasts with the warm wood and mid-century style seen in the references.</sub>
+
+---
+
+**3/10** · **49.990 kr <sub>was 69.990 kr</sub>**
+
+<a href="https://jysk.is/stok-vara/VIMMERBY-bordstofubord-80x140-cm-gratt-ceramik/"><img src="https://jysk.is/library/Images/products/P010686.Jpg?proc=366x366" width="320"></a>
+
+[VIMMERBY borðstofuborð 80x140 cm grátt ceramik](https://jysk.is/stok-vara/VIMMERBY-bordstofubord-80x140-cm-gratt-ceramik/)  
+<sub>JYSK · 140/200/220 cm</sub>
+
+<sub>The table lacks warm wood tones and uses a ceramic top and metal legs, which do not match the mid-century Scandinavian aesthetic.</sub>
 
 ---
